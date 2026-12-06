@@ -12,7 +12,7 @@ writers: "Al Ewing (a listing also names Charles Soule)"
 store: "Walt's"
 regular_price: 20
 price_seen: 17
-cart: ""
+cart: "2027-09"
 price_note: "Walt's 17 (regular 20), releases Nov 17, 2026, no FOC left. Retailers list it at 19.99 US, 168 pages (checked 2026-11-11)."
 order: 3010
 seq: 3010

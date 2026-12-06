@@ -3,16 +3,16 @@ line: "Spider-Man"
 type: "Omnibus"
 number: 4
 title: "The Amazing Spider-Man Omnibus Vol 4"
-cart: "2027-06"
+cart: "2027-10"
 status: "wanted"
 read: false
 issues: "Amazing Spider-Man #105-142; Annual #9 (cover only); Giant-Size Super-Heroes #1; Marvel Super-Heroes #14"
 pages: "976"
 release_date: "8 Aug 2023"
 editions: ["22 May 2019", "8 Aug 2023"]
-price_seen: 115
+price_seen: 149
 store: "Walt's"
-price_note: "Covers Epic 7 (owned) and Epic 8 exactly. Only route to Epic 8."
+price_note: "Walt's 149 (New Printing, OOP), was 115; check Vinted first (checked 2026-12-06)"
 covers: ["[[SM Epic 07 - The Goblin's Last Stand]]", "[[SM Epic 08 - Man-Wolf at Midnight]]"]
 urgency: "medium"
 urgency_reason: "Only route to Epic 8, 115 at Walt's"

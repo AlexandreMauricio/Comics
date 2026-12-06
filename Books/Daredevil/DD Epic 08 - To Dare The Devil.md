@@ -7,7 +7,8 @@ price_seen: 75
 store: "Cheap-Comics"
 urgency: "high"
 urgency_reason: "Sold out at Walt's; 75 at Cheap-Comics; the Miller omnibus cannot be found"
-cart: "2027-05"
+cart: "2027-06"
+price_note: "Walt's out of stock (69, OOP); Cheap-Comics 75 (checked 2026-12-06)"
 status: "wanted"
 read: false
 years: "1978-1981"

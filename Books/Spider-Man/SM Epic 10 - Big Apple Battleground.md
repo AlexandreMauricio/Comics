@@ -3,7 +3,7 @@ line: "Spider-Man"
 type: "Epic Collection"
 number: 10
 title: "Big Apple Battleground"
-cart: "2027-08"
+cart: ""
 status: "wanted"
 read: false
 years: "1977-1978"

@@ -28,7 +28,7 @@ He isn't that special to me, but I've always liked lawyer shows, and a normal la
 | [[Daredevil Omnibus Vol 3\|Daredevil Omnibus Vol 3]] | planned | 105 seen | Walt's | Out of print, last copies at Walt's at 105 (in stock 2026-09-30, no count shown) |
 | [[DD Epic 05 - Going Out West\|Epic 5: Going Out West]] | wanted | - | - | Covered by the planned DD Omnibus 3 (#75-119). |
 | [[DD Epic 06 - Watch Out for Bullseye\|Epic 6: Watch Out for Bullseye]] | wanted | - | - | Covered by the planned DD Omnibus 3 and 4 |
-| [[Daredevil Omnibus Vol 4\|Daredevil Omnibus Vol 4]] | wanted | 95 seen | Walt's | Just released, discounted 95 vs 125 |
+| [[Daredevil Omnibus Vol 4\|Daredevil Omnibus Vol 4]] | wanted | 94.99 seen | Walt's | Just released, discounted 95 vs 125 |
 | [[DD Epic 07 - The Concrete Jungle\|Epic 7: The Concrete Jungle]] | wanted | - | - | Covered by the planned DD Omnibus 4 (#120-158) |
 | [[DD Epic 08 - To Dare The Devil\|Epic 8: To Dare The Devil]] | wanted | 75 seen | Cheap-Comics | Sold out at Walt's; 75 at Cheap-Comics; the Miller omnibus cannot be found |
 | [[Daredevil by Frank Miller and Klaus Janson Omnibus\|Daredevil by Frank Miller and Klaus Janson Omnibus]] | wanted | - | - | Not findable anywhere (checked 2026-11-06). |

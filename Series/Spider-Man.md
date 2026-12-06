@@ -28,7 +28,7 @@ Spidey is Spidey: I grew up with lots of Spider-Man movies, cartoons and games. 
 | [[The Amazing Spider-Man Omnibus Vol 3\|The Amazing Spider-Man Omnibus Vol 3]] | owned | 108.5 paid | Vinted | 108.50 with shipping on Vinted. |
 | [[SM Epic 06 - The Death of Captain Stacy\|Epic 6: The Death of Captain Stacy]] | covered | - | - | in The Amazing Spider-Man Omnibus Vol 3 |
 | [[SM Epic 07 - The Goblin's Last Stand\|Epic 7: The Goblin's Last Stand]] | owned | 30.99 paid | Walt's | 40.99 minus a 10 newsletter discount |
-| [[The Amazing Spider-Man Omnibus Vol 4\|The Amazing Spider-Man Omnibus Vol 4]] | wanted | 115 seen | Walt's | Only route to Epic 8, 115 at Walt's |
+| [[The Amazing Spider-Man Omnibus Vol 4\|The Amazing Spider-Man Omnibus Vol 4]] | wanted | 149 seen | Walt's | Only route to Epic 8, 115 at Walt's |
 | [[SM Epic 08 - Man-Wolf at Midnight\|Epic 8: Man-Wolf at Midnight]] | wanted | 115 seen | Walt's | Only via Spider-Man Omnibus 4 (covers 7 and 8, repeats 7). |
 | [[SM Epic 09 - Spider-Man or Spider-Clone\|Epic 9: Spider-Man or Spider-Clone?]] | wanted | 37 seen | Walt's | Discounted 37 vs 45 at Walt's |
 | [[SM Omnibus 5\|SM Omnibus 5]] | parked | - | - | - |

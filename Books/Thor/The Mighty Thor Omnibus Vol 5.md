@@ -3,8 +3,9 @@ line: "Thor"
 type: "Omnibus"
 number: 5
 title: "The Mighty Thor Omnibus Vol 5"
-cart: "2027-03"
-status: "planned"
+cart: ""
+urgency_reason: "Out of stock at Walt's (checked 2026-12-06); not in the plan"
+status: "oop"
 read: false
 issues: "Thor #229-266; Annual #5-6; Marvel Premiere #26; Marvel Spotlight #30"
 pages: "904"
@@ -13,7 +14,7 @@ editions: ["9 Sep 2025"]
 isbn: ["9781302962470"]
 covers: ["[[Thor Epic 08 - War of the Gods]]"]
 seq: 7.5
-purpose: "future"
+purpose: "security"
 missing_before: 1
 covers_partial: ["[[Thor Epic 07 - Ulik Unchained]]", "[[Thor Epic 09 - Even an Immortal Can Die]]"]
 price_seen: 104.99

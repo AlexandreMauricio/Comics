@@ -10,7 +10,7 @@ issues: "Daredevil #120-158, Annual #4; Ghost Rider #20; Marvel Premiere #39-40,
 pages: "976"
 release_date: "22 Sep 2026"
 editions: ["22 Sep 2026"]
-price_seen: 95
+price_seen: 94.99
 store: "Walt's"
 price_note: "Gil Kane cover pre-order 94.99 (24% off 125) at Walt's; Gene Colan DM cover sold out, restock incoming (checked 2026-09-30)."
 covers: ["[[DD Epic 07 - The Concrete Jungle]]"]

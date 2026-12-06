@@ -7,7 +7,7 @@ status: "owned"
 read: false
 modern: true
 years: "2008"
-issues: "Brand New Day (not confirmed: the app lists 14 stories)"
+issues: "Amazing Spider-Man (1999) #546-551; Free Comic Book Day 2007: Amazing Spider-Man #1; Venom Super-Special (1995) #1"
 pages: "196"
 release_date: "2026-01-06"
 price_paid: 25
@@ -25,7 +25,7 @@ tags: ["comics", "line/spider-man"]
 
 # The Amazing Spider-Man: Brand New Day Vol. 1
 
-**Collects:** the first Brand New Day stories (14 stories per the app; the issue list is not confirmed).
+**Collects:** Amazing Spider-Man (1999) #546-551; Free Comic Book Day 2007: Amazing Spider-Man #1; Venom Super-Special (1995) #1.
 
 ## Status
 - **owned**, not read. Bought on Fnac for 25 on a whim ("saw it was cool").
