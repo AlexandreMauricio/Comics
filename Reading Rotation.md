@@ -15,11 +15,13 @@ A unit counts as ready for a round if it arrives within three weeks of the round
 |---|---|---|---|---|---|---|
 | 1 | Nov 16 | waiting; *Venom War* (Dec 8) fills it | waiting | waiting | Epic 6 (Omnibus 3) | the rest of Omnibus 2 |
 | 2 | Jan 4 | *Iron Man* (2024) Vol 1 | Masterworks 10 | waiting (Omnibus 4 about Feb 1) | Epic 7 | waiting (Omnibus 3 about May 1) |
-| 3 | Feb 22 | *Iron Man* (2024) Vol 2 | Masterworks 11 | Omnibus 4, first half | waiting (Omnibus 4 about Jul 1) | waiting |
+| 3 | Feb 22 | *Iron Man* (2024) Vol 2 | Masterworks 11 | Omnibus 4, first half | *Brand New Day* Vol 1 (modern, owned) | waiting |
 | 4 | Apr 12 | **Epic 9 (Michelinie omnibus)** | Epic 8 (owned) | Omnibus 4, second half | waiting | Omnibus 3, first half |
 | 5 | Jun 1 | Epic 10 | Epic 9 (Cheap-Comics) | Omnibus 5, first half | waiting | Omnibus 3, second half |
 | 6 | Jul 20 | Epic 11 | Epic 10 | Omnibus 5, second half | Omnibus 4 (Epic 8) | Epic 8 (Cheap-Comics) |
 | 7 | Sep 7 | Epic 12 | Epic 11 | waiting (Thor Epic 9 is after September) | Epic 9 | Omnibus 4, first half |
+
+**Spider-Man's wait is filled:** you now own *Spider-Man: Brand New Day* Vol 1 (modern, Fnac), which takes Spider-Man's slot in round 3; Spider-Island is the next filler.
 
 **Where lines wait.** Strange and Thor wait only in round 1 and Thor in round 2 (waiting for Omnibus 4). Daredevil waits rounds 2 and 3, Spider-Man rounds 3 to 5: they are the two lines you read for completeness, so they take the wait while the debt comes down. Iron Man never stalls from round 2 on.
 

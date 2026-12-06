@@ -97,7 +97,7 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 | modern | Iron Man | 7 | [[Iron Man (2024) Vol 2 The Insurgent Iron Man]] | planned | 13.59 | Walt's |  |  |
 | modern | Iron Man | 7 | [[Iron Man (2026) 1 liked cover]] | wanted | 15 | Walt's |  |  |
 | modern | Iron Man | 7 | [[Iron Man (2026) 1-4 connecting cartoony covers (set of four)]] | wanted | 25 | Vinted |  |  |
-| modern | Iron Man | 7 | [[Iron Man (2026) Vol 2]] | wanted |  |  |  |  |
+| modern | Iron Man | 7 | [[Iron Man (2026) Vol 2]] | wanted |  | Amazon |  |  |
 | modern | Avengers |  | [[Avengers (2026) 1]] | wanted |  | Walt's |  |  |
 | event | Venom | 0 | [[King in Black Omnibus]] | wanted |  |  |  |  |
 | event | Secret Wars |  | [[Marvel Super Heroes Secret Wars Omnibus]] | wanted |  |  |  |  |
