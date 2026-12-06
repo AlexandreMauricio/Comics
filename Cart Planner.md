@@ -87,6 +87,7 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 | modern | Venom | 0 | [[Venom (2026) 2]] | wanted |  | Kingpin Books |  |  |
 | modern | Venom | 0 | [[Venom (2025) Vol 1 Behind the Masque]] | wanted | 17 | Walt's |  |  |
 | modern | Venom | 0 | [[Venom (2025) Vol 2]] | wanted |  | Walt's |  |  |
+| modern | Spider-Man | 2 | [[The Amazing Spider-Man Brand New Day Vol 2]] | planned | 26 | Amazon UK |  |  |
 | modern | Iron Man | 7 | [[Invincible Iron Man by Gerry Duggan Vol 3 Iron and Diamonds]] | oop |  |  |  |  |
 | modern | Iron Man | 7 | [[Invincible Iron Man (2022) 14]] | wanted | 4.8 |  |  | low - eBay, slow hunt, 1-2 per month at most |
 | modern | Iron Man | 7 | [[Invincible Iron Man (2022) 15]] | wanted | 3.91 |  |  | low - eBay, slow hunt, 1-2 per month at most |
