@@ -7,46 +7,43 @@
 4. **Orders are grouped:** Walt's charges 12 under 150 and ships free from 150; Cheap-Comics is a flat 20 and needs three books; Amazon is free with Prime. Pre-orders that release within about two months of each other go in one order.
 5. **A game is coming:** the *Iron Man* game next year (date and price not announced). It is not in the table; when it is out, its price counts against that month's 150 and the books for that month shrink by the same amount.
 
-## The last budget month (Oct 24 to Nov 23), from Wallet
-This is the check of the month that just ended. Wallet is bank-synced only up to Nov 26-27, so the last days are missing.
-| Item | Amount | Seen in Wallet |
-|---|---|---|
-| Michelinie omnibus (Walt's, Oct 24-28) | 95.99 | **not found** (see below) |
-| Just Dance (your share) | 19.52 | yes, Oct 26 |
-| Cuphead | 19.99 | yes, Oct 27 |
-| Bertrand (Dragon Ball 8) | 33.95 | yes, Nov 2 (**10.95 more than the 23 I had**) |
-| *Venom* #1 (Kingpin Books) | 11.89 | yes, Nov 4 |
-| *Iron Man (2026)* Vol 1 (Amazon) | 18.28 | yes, Nov 9 |
-| Disney+ | 8.99 | yes, Oct 26 |
-| Spotify (your half is about 6; charged 11.99) | about 6 | yes, Nov 23 |
-| **Total counted** | **about 214.6, or 225.6 with the 10.95** | |
+## The last budget month (Oct 24 to Nov 23), corrected with your answers
+| Item | Amount |
+|---|---|
+| Just Dance (your share) | 19.52 |
+| Cuphead | 19.99 |
+| Dragon Ball 8 (Bertrand order was shared; your part) | 23 |
+| *Venom* #1 (Kingpin Books) | 11.89 |
+| *Iron Man (2026)* Vol 1 (Amazon) | 18.28 |
+| Disney+ | 8.99 |
+| Spotify (your half) | about 6 |
+| **Total** | **about 107.7, so about 42 under the 150** |
 
-- **Over 150 by about 65-76**, which comes off November. Together with the earlier debt, the debt after the October month is **about 360** (with the 10.95).
-- **Not counted as hobby spending:** the PayPal debit of 47.94 on Nov 5 and the 319.90 on Nov 17 (both filed under "Gifts & joy"), clothes, food, health. Tell me if the 47.94 is a hobby item.
-- **Two things to check in Wallet:** (1) I cannot find the 95.99 Michelinie payment between Oct 24 and Nov 27. It may have posted later or under another date. (2) The 125 on Nov 24 is filed as "Hobbies" but it is your own transfer (to eToro); recategorise it so it does not count against the allowance.
+- The **Michelinie omnibus (95.99) was paid on Oct 23 by MB Way**, so it belongs to the *previous* budget month (Sep 24 to Oct 23), not this one. The 47.94 PayPal item was a gift and the 125 on Nov 24 is the eToro transfer; neither counts.
+- Where a payment lands does not change the total debt, only which month it is counted in. After November the debt is **about 391**.
 
 ## The month now (Nov 24 to Dec 23), so far
-Dragon Ball 9 (20.90, Devir), the Q1 pre-order group (130.50, **Walt's #143053**, ships after Mar 9), the Spider-Man *Brand New Day* Vol 1 TPB (25, Fnac), Disney+ (8.99) and about 6 for Spotify: **about 191**. That puts the **debt after November at about 402**.
+Dragon Ball 9 (20.90), the Q1 pre-order group (130.50, **Walt's #143053**, ships after Mar 9), *Brand New Day* Vol 1 (25), Disney+ (8.99) and about 6 for Spotify: **about 191**.
 
 ## Month by month
 Books include shipping. The "debt after" column applies the allowance (150, then about 123) and adds about 15 a month for the subscriptions.
 | Month (cart date) | Order | Books | Debt after |
 |---|---|---|---|
-| Dec 24 | Walt's: **Strange Masterworks 10** (75) + *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), free of shipping choice (12 added) | 115.88 | 383 |
-| Jan 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) | 79.00 | 327 |
-| Feb 24 | Walt's: **Strange Masterworks 11** (67.50) + **Extremis** (12.79) | 92.29 | 284 |
-| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 266 |
-| Apr 24 | Cheap-Comics: **Thor Epic 7** (60) + **Strange Epics 9** (30) **and 11** (24.90) | 134.90 | 266 |
-| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Walt's: **Strange Epic 10** (38.24) | 68.24 | 199 |
-| Jun 24 | Cheap-Comics: **Thor Epic 8** (75) + **Daredevil Epic 8** (75) + **Strange Epic 13** (49.50) | 219.50 | 284 |
-| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) | 106.99 | 283 |
-| Aug 24 | Walt's: **Iron Man Armor Wars omnibus** (100) | 112.00 | 287 |
-| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99); Amazon.es: **Dragon Seed** (24.90) | 98.88 | 278 |
-| Oct 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 355 |
-| Nov 24 | nothing planned (pay-down month; the *Iron Man* options below fit here) | 0 | 247 |
-| Dec 24, 2027 | nothing planned | 0 | 139 |
+| Dec 24 | Walt's: **Strange Masterworks 10** (75) + *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), free of shipping choice (12 added) | 115.88 | 372 |
+| Jan 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) | 79.00 | 316 |
+| Feb 24 | Walt's: **Strange Masterworks 11** (67.50) + **Extremis** (12.79) | 92.29 | 273 |
+| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 255 |
+| Apr 24 | Cheap-Comics: **Thor Epic 7** (60) + **Strange Epics 9** (30) **and 11** (24.90) | 134.90 | 255 |
+| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Walt's: **Strange Epic 10** (38.24) | 68.24 | 188 |
+| Jun 24 | Cheap-Comics: **Thor Epic 8** (75) + **Daredevil Epic 8** (75) + **Strange Epic 13** (49.50) | 219.50 | 273 |
+| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) | 106.99 | 272 |
+| Aug 24 | Walt's: **Iron Man Armor Wars omnibus** (100) | 112.00 | 276 |
+| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99); Amazon.es: **Dragon Seed** (24.90) | 98.88 | 267 |
+| Oct 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 344 |
+| Nov 24 | nothing planned (pay-down month; the *Iron Man* options below fit here) | 0 | 236 |
+| Dec 24, 2027 | nothing planned | 0 | 128 |
 
-The debt peaks at about **355** in October 2027 and is about **139** at the end of 2027, with two empty months. Without the pay-down months it would be about 355. The big spikes are Jun (the Cheap-Comics order that secures three books you cannot get elsewhere) and Oct (Spider-Man Omnibus 4 at 149).
+The debt peaks at about **344** in October 2027 and is about **128** at the end of 2027, with two empty months. Without the pay-down months it would be about 344. The big spikes are Jun (the Cheap-Comics order that secures three books you cannot get elsewhere) and Oct (Spider-Man Omnibus 4 at 149).
 
 ## By line: what is bought, in reading order
 | Line | Needs, in order | Bought |
@@ -74,6 +71,10 @@ Nothing here is scheduled; it is the list to pick from. In priority order:
 5. **Iron Man Epics 19 (40.99) and 22 (36.99)** are in stock, but they are the least on the sites' routes.
 6. The **Invincible Iron Man Omnibus Vol 4** (94.99) is the *War of the Super-Villains* arc, which you already have in Epic 6, so skip it.
 The empty months (Nov and Dec 2027) are where one or two of these would fit without changing the debt.
+
+## Spider-Man: Brand New Day follow-ups (your Panini TPB Vol 1)
+- Panini **Vol 2** (*Amazing Spider-Man: Brand New Day Vol. 2*, ASM #552-558, 172 pages) is listed for 5 May 2026, so it is out. I found no confirmed Vol 3 or Vol 4 yet. Price not checked; Fnac is where you bought Vol 1.
+- Walt's has the **Brand New Day omnibuses**: Vol 1 94.99, Vol 2 105 (OOP), Vol 3 sold out (125). They are a lot more than the TPBs, so the TPBs are the fit for a modern filler. Not scheduled.
 
 ## Armor Wars and Dragon Seed
 Both carry stock risk, and the omnibus is now 100. The plan buys them in **August and September 2027**, before Iron Man reaches Epic 16 at your pace (Epic 9 arrives in April). If you would rather secure the omnibus earlier, it costs 100 plus 12 now and the debt rises by that much; tell me.
