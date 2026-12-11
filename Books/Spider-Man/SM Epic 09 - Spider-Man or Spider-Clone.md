@@ -3,7 +3,7 @@ line: "Spider-Man"
 type: "Epic Collection"
 number: 9
 title: "Spider-Man or Spider-Clone?"
-cart: "2027-10"
+cart: "2027-11"
 status: "wanted"
 read: false
 years: "1975-1977"

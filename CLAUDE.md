@@ -23,7 +23,7 @@ This is the user's Obsidian vault for planning and tracking their **physical Mar
 - Then **commit and push** every time (the user asked for pushes on every update). Commit messages are short and end with the attribution line given in the session context.
 
 ## Budget rules (comics-only numbers go in the vault)
-- Allowance **150 a month, all-in** (other hobbies, games, subscriptions count). A budget month runs 24th to 23rd, named after the 24th's cart. **Overspend is taken off the next month.** Expected about 123 from July 2027. The birthday and Christmas cart (up to 300, December) is outside it.
+- Allowance **150 a month, all-in** (other hobbies, games, subscriptions count). A budget month runs 24th to 23rd, named after the 24th's cart. **Overspend is taken off the next month.** From the August 2027 cart it is about 64 a month, and 150 in June and November (decided 2026-12-11). The birthday and Christmas cart (up to 300, December) is outside it.
 - **Do not store personal finances in the vault** (income, bills, savings, mortgage, wallet exports, the budget spreadsheet). Only the resulting comics allowance and the ledger go into `Year Plan.md`. Other hobbies are mentioned only as an amount counted against the allowance. The personal workbook is `C:\Users\guita\Desktop\Monthly Budget.xlsx`, outside the vault.
 - **Do not give personal financial or investment advice.** Do arithmetic and structure; say it is not advice when the user asks "should I".
 - Walt's: shipping 12 under 150, free from 150 (confirmed Nov 2026), charges at order time, holds an order until every item is released, don't mix pre-orders more than about two months apart. Cheap-Comics: flat 20 shipping, never fewer than three books. FOC dates matter for pre-order prices.

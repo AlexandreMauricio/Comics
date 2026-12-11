@@ -1,11 +1,11 @@
 # Year Plan, December 2026 to December 2027
 
-**Draft v8, 2026-12-06. A full year ahead (carts Dec 24, 2026 to Dec 24, 2027), built from the real October-to-November spending and from Walt's prices and stock checked today.** Rules:
+**Draft v9, 2026-12-11. A full year ahead (carts Dec 24, 2026 to Dec 24, 2027), re-cut for a smaller allowance from August 2027.** Prices and stock are Walt's as checked 2026-12-06. Rules:
 1. **Reading order first**; every line keeps 1 or 2 books to read next and 1 or 2 ahead, bought in order. Nothing is removed and no route is skipped: when money is short a book buys later.
 2. **Iron Man is line #1**, Strange #2, Thor #3; all lines read at the same pace when money allows ([[Reading Rotation]]). Modern books fill the gaps.
-3. **Allowance: 150 a month, all-in; overspend is taken off the next month** (about 123 from July 2027, to confirm). **Subscriptions count: about 15 a month** (Disney+ about 9, your half of Spotify about 6). There is no birthday cart this year.
+3. **Allowance, all-in; overspend is taken off the next month:** 150 a month up to the July 2027 cart, then **about 64** (August, September, October and December 2027), with **150 in November 2027** (assumes nothing else takes that month's extra). **Subscriptions count: about 15 a month** (Disney+ about 9, your half of Spotify about 6), so from August only about 49 a month is left for books and games. There is no birthday cart in December 2026.
 4. **Orders are grouped:** Walt's charges 12 under 150 and ships free from 150; Cheap-Comics is a flat 20 and needs three books; Amazon is free with Prime. Pre-orders that release within about two months of each other go in one order.
-5. **A game is coming:** the *Iron Man* game next year (date and price not announced). It is not in the table; when it is out, its price counts against that month's 150 and the books for that month shrink by the same amount.
+5. **A game is coming:** the *Iron Man* game next year (date and price not announced). It is not in the table; when it is out, its price counts against that month's allowance and the books move by the same amount.
 
 ## The last budget month (Oct 24 to Nov 23), corrected with your answers
 | Item | Amount |
@@ -26,32 +26,38 @@
 Dragon Ball 9 (20.90), the Q1 pre-order group (130.50, **Walt's #143053**, ships after Mar 9), *Brand New Day* Vol 1 (25), Disney+ (8.99) and about 6 for Spotify: **about 191**.
 
 ## Month by month
-Books include shipping. The "debt after" column applies the allowance (150, then about 123) and adds about 15 a month for the subscriptions.
-| Month (cart date) | Order | Books | Debt after |
-|---|---|---|---|
-| Dec 24 | Walt's: **Strange Masterworks 10** (75) + *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 115.88 | 372 |
-| Jan 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) | 79.00 | 316 |
-| Feb 24 | Walt's: **Strange Masterworks 11** (67.50) + **Extremis** (12.79) | 92.29 | 273 |
-| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 255 |
-| Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 270 |
-| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) | 44.00 | 179 |
-| Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 239 |
-| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) | 106.99 | 238 |
-| Aug 24 | Walt's: **Iron Man Armor Wars omnibus** (100) | 112.00 | 242 |
-| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99); Amazon.es: **Dragon Seed** (24.90) | 98.88 | 233 |
-| Oct 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 311 |
-| Nov 24 | nothing planned (pay-down month; the *Iron Man* options below fit here) | 0 | 203 |
-| Dec 24, 2027 | nothing planned | 0 | 95 |
+Books include shipping. The "debt after" column applies that month's allowance and adds about 15 for the subscriptions.
+| Month (cart date) | Order | Books | Allowance | Debt after |
+|---|---|---|---|---|
+| Dec 24 | Walt's: **Strange Masterworks 10** (75) + *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 115.88 | 150 | 372 |
+| Jan 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) | 79.00 | 150 | 316 |
+| Feb 24 | Walt's: **Strange Masterworks 11** (67.50) + **Extremis** (12.79) | 92.29 | 150 | 273 |
+| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 150 | 255 |
+| Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 150 | 270 |
+| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) | 44.00 | 150 | 179 |
+| Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 150 | 239 |
+| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 299 |
+| Aug 24 | Amazon.es: **Dragon Seed** (24.90) | 24.90 | 64 | 275 |
+| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99), plus 12 shipping | 73.98 | 64 | 300 |
+| Oct 24 | nothing | 0 | 64 | 251 |
+| Nov 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 150 | 302 |
+| Dec 24, 2027 | nothing | 0 | 64 | 253 |
 
-The debt peaks at about **311** in October 2027 and is about **95** at the end of 2027 (with Nov and Dec empty, and the Iron Man game not counted). No month is over 200: the Cheap-Comics orders are split so each stays under it, and Strange Epic 13 waits until after Epic 12 (Sep). The one big month is October (Spider-Man Omnibus 4 at 149).
+**What the smaller allowance changes** (against v8):
+- **Armor Wars moves up to July**, into the Daredevil order: it is secured while the allowance is still 150 and the pair ships free.
+- **Spider-Man Omnibus 4 + Epic 9 move from October to November**, the one larger month after the change.
+- **Strange Epic 13 moves to 2028** (Cheap-Comics, with two other books, after Epic 12).
+- **No room for the optional Iron Man books** in 2027.
+
+The debt peaks at about **302** (November 2027) and ends 2027 at about **253**; v8 ended at about 95. If Spider-Man Omnibus 4 + Epic 9 waited for 2028 instead, 2027 would end at about **67**, with Spider-Man stalled from the summer. A gift cart in December 2027, if there is one, is not counted here.
 
 ## By line: what is bought, in reading order
 | Line | Needs, in order | Bought |
 |---|---|---|
-| **Iron Man (#1)** | Epics 9 (omnibus, Apr 13), 10, 11, **12** (ordered), 13, 14, 15 (all in hand), then 16 (Armor Wars + Dragon Seed), 17, 18, 19, 20 | Michelinie omnibus and Epic 12 are ordered; *Iron Man* (2024) Vol 1 and 2 (Dec); Extremis (Feb); *Iron Man (2026)* Vol 2 (May, Amazon); Armor Wars (Aug) and Dragon Seed (Sep) for Epic 16. Options below. |
-| **Strange (#2)** | Masterworks 10, 11, then Epics 8 (owned), 9, 10, 11, 12, 13 | Masterworks 10 (Dec) and 11 (Feb); Epics 9 and 11 (Apr, Cheap-Comics); Epic 10 (Jun, Cheap-Comics); Epic 12 (Sep). Epic 13 (Cheap-Comics 49.50) is bought after Epic 12, in Nov or Dec 2027. |
+| **Iron Man (#1)** | Epics 9 (omnibus, Apr 13), 10, 11, **12** (ordered), 13, 14, 15 (all in hand), then 16 (Armor Wars + Dragon Seed), 17, 18, 19, 20 | Michelinie omnibus and Epic 12 are ordered; *Iron Man* (2024) Vol 1 and 2 (Dec); Extremis (Feb); *Iron Man (2026)* Vol 2 (May, Amazon); Armor Wars (Jul) and Dragon Seed (Aug) for Epic 16. Options below. |
+| **Strange (#2)** | Masterworks 10, 11, then Epics 8 (owned), 9, 10, 11, 12, 13 | Masterworks 10 (Dec) and 11 (Feb); Epics 9 and 11 (Apr, Cheap-Comics); Epic 10 (Jun, Cheap-Comics); Epic 12 (Sep). Epic 13 (Cheap-Comics 49.50) waits for 2028. |
 | **Thor (#3)** | Omnibus 4 (#195-228), Epic 7 (#217-241), Epic 8 (#242-259), Epic 9 onward | **Omnibus 4 from Vinted (Jan)**, then Epics 7 and 8 at Cheap-Comics (Jun). Omnibus 5 is out of stock at Walt's, so the plan does not use it. Epic 9 and on after 2027. |
-| **Spider-Man** | Omnibus 3, Epic 7 (owned), then Omnibus 4 (Epic 8), Epics 9, 10, 11, 12, then 13 (owned) | *Brand New Day* Vol 1 and *Spider-Island* (owned) and **Vol 2 (May, Amazon UK, 26)** fill the wait; **Epic 29** ships Dec 8 and **Epic 30** is ordered (Feb 9); Omnibus 4 + Epic 9 in October. Epics 10 to 12 are out of stock at Walt's (see below). |
+| **Spider-Man** | Omnibus 3, Epic 7 (owned), then Omnibus 4 (Epic 8), Epics 9, 10, 11, 12, then 13 (owned) | *Brand New Day* Vol 1 and *Spider-Island* (owned) and **Vol 2 (May, Amazon UK, 26)** fill the wait; **Epic 29** ships Dec 8 and **Epic 30** is ordered (Feb 9); Omnibus 4 + Epic 9 in November. Epics 10 to 12 are out of stock at Walt's (see below). |
 | **Daredevil** | the rest of Omnibus 2 (owned), Omnibus 3, Omnibus 4, Epic 8, then Epic 9 (ordered, ships Dec 8) and Epic 10 (ordered, Mar 9) | Omnibus 3 (Mar); Epic 8 (Apr, Cheap-Comics, 75); Omnibus 4 (Jul). |
 | **Venom** | *Venom War* (Dec 8, ordered); *Venom* (2025) Vol 1 and 2; *Venom* (2026) Vol 1 when announced | *Venom* (2025) Vol 1 in September. *Venom* #2 was not bought; the plan **tracks the Venom (2026) Vol 1 TPB** (not announced yet). |
 
@@ -63,14 +69,14 @@ The debt peaks at about **311** in October 2027 and is about **95** at the end o
 - **Daredevil:** Omnibus 3 (105) and Omnibus 4 (94.99) are in stock; **Epic 8 is out (69, out of print)**; Epics 4 (40.99), 7 (44.90) and 17 (44.90) are in stock.
 
 ## More Iron Man, as you asked (Walt's, 2026-12-06)
-Nothing here is scheduled; it is the list to pick from. In priority order:
+Nothing here is scheduled and 2027 has no room for it; it is the list to pick from. In priority order:
 1. **Iron Man Modern Era Epic Collection Vol 3, *World's Most Wanted*** (Invincible Iron Man 2008 #1-19), **36.99** in stock (usual 44.99). It is the Fraction era that both reading-order sites list; the Walt's page I found does not name the writer, so check it. Vol 4 *Stark Disassembled* is out; Vol 6 *The Future* is 40.99.
 2. ***Heroes Reborn: Iron Man*** (Iron Man 1996 #1-12), **36.99**, on the Comic Book Herald route.
 3. **Cantwell's run:** Vol 3 *Cosmic Iron Man* is 39.99 in stock, but Vol 1 (13.59, last copy) and Vol 4 (16.99) are out and *I Am Iron Man* (15.29) is out; start with Vol 1 before Vol 3.
 4. ***Iron Man: Armor Wars* (Marvel Renown TP, 14.99 pre-order):** a cheap paperback of the original Armor Wars. It duplicates your Epic 13, so it is not needed.
 5. **Iron Man Epics 19 (40.99) and 22 (36.99)** are in stock, but they are the least on the sites' routes.
 6. The **Invincible Iron Man Omnibus Vol 4** (94.99) is the *War of the Super-Villains* arc, which you already have in Epic 6, so skip it.
-The empty months (Nov and Dec 2027) are where one or two of these would fit without changing the debt.
+Adding one of these raises the debt by its price plus shipping.
 
 ## Spider-Man: Brand New Day follow-ups (your Panini TPB Vol 1)
 - Panini **Vol 2 (planned, May cart)** (*Amazing Spider-Man: Brand New Day Vol. 2*, ASM #552-558, 172 pages) is listed for 5 May 2026, so it is out. I found no confirmed Vol 3 or Vol 4 yet. Price not checked; Fnac is where you bought Vol 1.
@@ -78,10 +84,10 @@ The empty months (Nov and Dec 2027) are where one or two of these would fit with
 - **Vol 2 is planned for May** (about 26 with shipping, Amazon UK; note added as a book).
 
 ## Armor Wars and Dragon Seed
-Both carry stock risk, and the omnibus is now 100. The plan buys them in **August and September 2027**, before Iron Man reaches Epic 16 at your pace (Epic 9 arrives in April). If you would rather secure the omnibus earlier, it costs 100 plus 12 now and the debt rises by that much; tell me.
+Both carry stock risk, and the omnibus is now 100. The plan buys them in **July and August 2027**, well before Iron Man reaches Epic 16 at your pace (Epic 9 arrives in April). If you would rather secure the omnibus earlier, it costs 100 plus 12 now and the debt rises by that much; tell me.
 
 ## Rotation (see Reading Rotation for the rounds)
-The lines wait where the money is short: Thor in rounds 1 and 2, Daredevil until April, Spider-Man until the autumn. Spider-Man's wait is covered by *Brand New Day* and *Spider-Island*. Iron Man and Strange never stall from January.
+The lines wait where the money is short: Thor in rounds 1 and 2, Daredevil until April, Spider-Man from the summer until December. Spider-Man's wait is covered by *Brand New Day* and *Spider-Island*. Iron Man and Strange do not stall from January until Strange reaches Epic 13, about December 2027.
 
 ## Modern and optional
 - **One World Under Doom Omnibus (Walt's 113, usual 150, about 66 issues, releases Mar 9):** touches Iron Man (2024) #6-10, Fantastic Four, the Avengers and Doom. **Not bought for now.** The FOC was Sep 23, so 113 is a Walt's discount that may end; it is charged when you order, so any pre-order before Mar 9 would be a separate Walt's order. Revisit in January or February. *Iron Man (2024)* Vol 2 stays in the gift order regardless.
