@@ -23,25 +23,25 @@
 - Where a payment lands does not change the total debt, only which month it is counted in. After November the debt is **about 391**.
 
 ## The month now (Nov 24 to Dec 23), so far
-Dragon Ball 9 (20.90), the Q1 pre-order group (130.50, **Walt's #143053**, ships after Mar 9), *Brand New Day* Vol 1 (25), Disney+ (8.99) and about 6 for Spotify: **about 191**.
+Dragon Ball 9 (20.90), the Q1 pre-order group (130.50, **Walt's #143053**, ships after Mar 9), *Brand New Day* Vol 1 (25), Disney+ (8.99) about 6 for Spotify and, on Dec 12, a games-and-extras bundle (59.99, outside the plan): **about 251**. That puts the debt at **about 451** going into the December cart.
 
 ## Month by month
 Books include shipping. The "debt after" column applies that month's allowance and adds about 15 for the subscriptions.
 | Month (cart date) | Order | Books | Allowance | Debt after |
 |---|---|---|---|---|
-| Dec 24 | Walt's: **Strange Masterworks 10** (75) + *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 115.88 | 150 | 372 |
-| Jan 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) | 79.00 | 150 | 316 |
-| Feb 24 | Walt's: **Strange Masterworks 11** (67.50) + **Extremis** (12.79) | 92.29 | 150 | 273 |
-| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 150 | 255 |
-| Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 150 | 270 |
-| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) | 44.00 | 150 | 179 |
-| Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 150 | 239 |
-| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 299 |
-| Aug 24 | Amazon.es: **Dragon Seed** (24.90) | 24.90 | 64 | 275 |
-| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99), plus 12 shipping | 73.98 | 64 | 300 |
-| Oct 24 | nothing | 0 | 64 | 251 |
-| Nov 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 150 | 302 |
-| Dec 24, 2027 | nothing | 0 | 64 | 253 |
+| Dec 24 | Walt's: **Strange Masterworks 10** (75) + *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 115.88 | 150 | 432 |
+| Jan 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) | 79.00 | 150 | 376 |
+| Feb 24 | Walt's: **Strange Masterworks 11** (67.50) + **Extremis** (12.79) | 92.29 | 150 | 333 |
+| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 150 | 315 |
+| Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 150 | 330 |
+| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) | 44.00 | 150 | 239 |
+| Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 150 | 299 |
+| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 359 |
+| Aug 24 | Amazon.es: **Dragon Seed** (24.90) | 24.90 | 64 | 335 |
+| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99), plus 12 shipping | 73.98 | 64 | 360 |
+| Oct 24 | nothing | 0 | 64 | 311 |
+| Nov 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 150 | 362 |
+| Dec 24, 2027 | nothing | 0 | 64 | 313 |
 
 **What the smaller allowance changes** (against v8):
 - **Armor Wars moves up to July**, into the Daredevil order: it is secured while the allowance is still 150 and the pair ships free.
@@ -49,7 +49,7 @@ Books include shipping. The "debt after" column applies that month's allowance a
 - **Strange Epic 13 moves to 2028** (Cheap-Comics, with two other books, after Epic 12).
 - **No room for the optional Iron Man books** in 2027.
 
-The debt peaks at about **302** (November 2027) and ends 2027 at about **253**; v8 ended at about 95. If Spider-Man Omnibus 4 + Epic 9 waited for 2028 instead, 2027 would end at about **67**, with Spider-Man stalled from the summer. A gift cart in December 2027, if there is one, is not counted here.
+The debt is highest at the December 2026 cart (about **432**), is about **362** again in November 2027 and ends 2027 at about **313**. If Spider-Man Omnibus 4 + Epic 9 waited for 2028 instead, 2027 would end at about **127**, with Spider-Man stalled from the summer. A gift cart in December 2027, if there is one, is not counted here.
 
 ## By line: what is bought, in reading order
 | Line | Needs, in order | Bought |
