@@ -18,7 +18,7 @@ urgency_reason: "Out of print / limited supply at Walt's (75). Bridge from Epic 
 seq: 6.5
 purpose: "reading"
 missing_before: 0
-cart: "2026-12"
+cart: ""
 source: "Conversation with user and web search (2026-10-04)"
 verified: false
 tags: ["comics", "line/doctor-strange"]
@@ -29,6 +29,7 @@ tags: ["comics", "line/doctor-strange"]
 **Collects:** Doctor Strange (1974) #58-73
 
 ## Status
+- **Not planned (2026-12-19):** Strange pauses until Epic 6 (Sep 2027, #52-73) and the Epic that follows it; this Masterworks is replaced by the Epics.
 - **wanted**
 - Roger Stern's conclusion with Paul Smith art: the Dracula and Darkhold arc, Black Knight, Clea in the Dark Dimension.
 - Goodreads 3.96 from 25 ratings. Hardcover.

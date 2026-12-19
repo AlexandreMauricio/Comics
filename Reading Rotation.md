@@ -2,6 +2,8 @@
 
 Rewritten **2026-11-10** around one idea: **all five lines move at the same pace**, in a fixed order, and the buying follows the rotation (not the other way round). It replaces the older version (in git history).
 
+> **2026-12-19:** Strange pauses after Epic 5 until Epic 6 (Sep 2027); Thor Omnibus 4 arrives in late December, so Thor reads in round 2. The rounds below still show v9 for Strange and Thor; they are redone at the next review.
+
 ## The rule
 - **Round order: Iron Man, Strange, Thor, Spider-Man, Daredevil**, then the modern books. Each line reads **one unit per round** (one Epic, or one half of an omnibus). No line reads twice before the others have read once. Iron Man, Strange and Thor are your top three, but the rotation does not give them extra turns.
 - **A round is about 7 weeks.** That is what 150 a month buys: about three units a month, so about five units (one per line) every seven weeks. From August 2027 the allowance is smaller (see [[Year Plan]]), so later rounds lean more on books already bought and wait longer for new ones. If you read faster than that, the lines run dry sooner and the purchases have to come earlier; tell me.

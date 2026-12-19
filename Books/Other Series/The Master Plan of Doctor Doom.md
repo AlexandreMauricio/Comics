@@ -4,6 +4,7 @@ type: "Epic Collection"
 number: 2
 title: "The Master Plan of Doctor Doom"
 status: "wanted"
+price_seen_note: "FF Epic 2. Only found at Cheap-Comics, about 150 (user, 2026-12-19). The user has read Epic 1 only."
 read: false
 years: "1963-1964"
 issues: "Fantastic Four #19–32, Annual #1–2"

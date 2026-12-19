@@ -114,8 +114,8 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 
 | Book | Store | Price | Purpose |
 |---|---|---|---|
-| [[Doctor Strange Masterworks Vol 10]] | Walt's | 75 | reading |
 | [[Iron Man (2024) Vol 1 The Stark-Roxxon War]] | Walt's | 16.19 | modern |
 | [[Iron Man (2024) Vol 2 The Insurgent Iron Man]] | Walt's | 13.59 | modern |
+| [[The Mighty Thor Omnibus Vol 4]] | Vinted | 74.2 | reading |
 
-Subtotal of listed books: **104.78 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.
+Subtotal of listed books: **103.98 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.

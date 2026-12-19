@@ -17,7 +17,6 @@ source: "Wikipedia Marvel Omnibus (2026-09-29) + conversation"
 wikipedia_checked: "2026-09-29"
 verified: true
 tags: ["comics", "line/fantastic-four"]
-price_seen_note: "Only found at Cheap-Comics, about 150 (user, 2026-12-19)."
 ---
 
 # Fantastic Four Omnibus Vol 2
