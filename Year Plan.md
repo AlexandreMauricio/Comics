@@ -72,6 +72,22 @@ Walt's, 2026-12-19: almost everything is out of stock.
 - **1984 (Shooter), the original, where the black suit comes from:** a **Marvel Renown** TP of #1-12 releases **Apr 13, 2027** (you found it); price not out yet. Planned in the May order. The Archive Edition (94.99) and the omnibus (out of print, 149) are no longer needed.
 - Plan: 1984 in May (Renown), 2015 in October.
 
+## Cheap-Comics check, 2026-12-19 (searched in your Chrome by title; prices as listed, sales marked)
+**What breaks the plan:**
+- **Daredevil Epic 8 *To Dare the Devil*: now 175** (was 75). The April order assumed 75.
+- **Strange:** Epic 9 *Vampiric Verses* not found (was 30); Epic 10 *Infinity War* **75** (was 40); Epic 11 *Nightmare on Bleecker Street* **49.99** (was 24.90). Epic 13 *Afterlife* 49.50.
+- **Thor:** Epics 6, 7 (*Ulik Unchained*) and 9 (*Even an Immortal Can Die*) not found; Epic 8 *War of the Gods* 75. The June order assumed Epic 7 at 60.
+
+**Good prices (better than Walt's):**
+- **Thor Epic 10 *Eternals Saga* 34.99** (Walt's 44.99, planned in February). **Thor Epic 12 *Runequest* 35 on sale** (from 75). Epic 11 *Kingdom Lost* 75. *Thor by Simonson* TP Vol 3 **6.90** on sale, Vol 4 39.99; Simonson omnibus 125. Mighty Thor Omnibus 5: **95** in stock (Walt's: out). Epic 17 49.50, Epic 19 *Thor War* 35.99, Epic 20 *Final Gauntlet* 49.50 on sale; *Blood and Thunder* TP 24.99.
+- **Iron Man Epic 22 *Age of Innocence* 24.99** on sale (Walt's 36.99). Epic 20 89.50, Epic 21 75 (both out of print). Modern Era 3 36.99.
+- **Spider-Man Epic 21 *Return of the Sinister Six* 24.99** on sale; Epic 22 49.50, Epic 23 49.99. Epic 11 175, 15 99.50, 19 125, 20 99.50. Omnibus 4: only a variant at 175. Epics 8-10, 12 and 14 not listed. *Death of Jean DeWolff* Premier HC 59.50 (out of print).
+- **Venom Epic 7 *The Hunger* 29.50** on sale (Walt's 40.99). *Carnage Unleashed* TP new printing 29.99. Modern Era 4 *Agent Venom* **37.99 in stock** (Walt's: out). Modern Era 1 *Shiver* 35.99, Modern Era 6 36.99. Epic 2 99.50 (the 14.50 *Lethal Protector* TP at Walt's is the way).
+- **Avengers Epics 2 and 3 at 35** each (from 75); *Under Siege* 24.99; *Avengers/Defenders War* TP 14.99; Defenders Epic 2 34.99.
+- **Fantastic Four Epic 2: 125** (not 150). X-Men Epic *Second Genesis* 125; *Dark Phoenix Saga* HC 49.50.
+- Strange by Aaron & Bachalo omnibus: 125-149.50 here, so the **79.45 on Vinted** is the deal.
+- Daredevil: Epic 7 75, Epic 13 75, Omnibus 2 and 3 149.50 (Walt's has Omnibus 3 at 105).
+
 ## Found on Vinted and in solicitations (your finds, 2026-12-19)
 | Book | Where, price | Verdict |
 |---|---|---|
