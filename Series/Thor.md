@@ -59,3 +59,5 @@ Price: *paid* is what you paid (shipping not included), *seen* is the last price
 %% end generated: books %%
 
 - **v12 (2026-12-19):** Omnibus 4 in December; Epics 10 and 12 from Cheap-Comics in February; Epic 8 in June. Epic 6-7 and 9 not found anywhere: watch Vinted.
+
+- **v12.1:** Omnibus 4 (Dec) → Omnibus 5 (Feb, Cheap-Comics 95) reads straight on (#195-266). Then #267-280 (rest of Epic 9) is missing; Epic 10 (Jun) and Epic 12 (Feb) are secured ahead.

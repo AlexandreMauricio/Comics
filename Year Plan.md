@@ -27,21 +27,21 @@ Dragon Ball 9 (20.90), the Q1 pre-order group (130.50, **Walt's #143053**, ships
 
 ## Month by month
 Books include shipping. The "debt after" column starts from about 451 (after the current month), applies that month's allowance and adds about 15 for the subscriptions.
-| Month (cart date) | Order | Books | Allowance | Debt after |
-|---|---|---|---|---|
-| Dec 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) + Walt's: *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 119.88 | 150 | 436 |
-| Jan 24 | Walt's: **Daredevil Omnibus 3** (105) + **Extremis** (12.79, pre-order; confirm it has a date or leave it out) + singles ***Avengers* (2026) #1** (7.19) and ***Venom* (2026) #2** (5.99) + ***Avengers: Incursions* #1** (about 6, out January), plus 12 shipping | 148.97 | 150 | 450 |
-| Feb 24 | Cheap-Comics: **Thor Epic 10** *Eternals Saga* (34.99, cheaper than Walt's 44.99) + **Thor Epic 12** *Runequest* (35 on sale, normally 75) + **Avengers Epic 2** (35 on sale), plus 20 shipping. *The two sale prices may end; if so, buy them earlier with gift money.* | 124.98 | 150 | 440 |
-| Mar 24 | Walt's: **Spider-Man Epic 9** (36.99) + *Thor: Gorr the God Butcher* Premier (12.79) + ***Venom* (2025) Vol 1** (16.99), plus 12 shipping | 78.77 | 150 | 384 |
-| Apr 24 | Vinted: **Daredevil by Miller & Janson Omnibus** (110.95, English 2007, no dust jacket; check the photos). Replaces Epic 8 (out of print, 175 at Cheap-Comics); repeats #177-191 of Epic 9 | 110.95 | 150 | 360 |
-| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18) + Amazon UK: ***Brand New Day* Vol 2** (about 26) + ***Secret Wars* (1984) Marvel Renown** (about 20, out Apr 13) | 64.00 | 150 | 289 |
-| Jun 24 | Cheap-Comics: **Thor Epic 8** *War of the Gods* (75) + **Strange Epic 11** *Nightmare on Bleecker Street* (49.99, secured ahead) + **Avengers Epic 3** (35 on sale), plus 20 shipping | 179.99 | 150 | 334 |
-| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 394 |
-| Aug 24 | Amazon.es: **Dragon Seed** (24.90) + singles **Duggan #14-15** (eBay UK, about 7 each + about £12 shipping) | 34.61 | 64 | 379 |
-| Sep 24 | Walt's: **Strange Epic 6** pre-order (price not out; about 45) + **Spider-Man Epic 14** pre-order (about 45), free shipping only if ≥150 so plus 12 | 102.00 | 64 | 432 |
-| Oct 24 | **Secret Wars (2015) TP** (about 29, Vinted or Amazon) + singles **Duggan #16-18** (eBay UK) | 43.99 | 64 | 427 |
-| Nov 24 | Walt's: **Spider-Man Omnibus 4** (149), plus 12 shipping | 161.00 | 150 | 453 |
-| Dec 24, 2027 | nothing from the allowance (birthday and Christmas cart, outside it, if any) | 0.00 | 64 | 404 |
+| Month (cart date) | Order | Books | Allowance | Debt after | Why |
+|---|---|---|---|---|---|
+| Dec 24 | **Thor Omnibus 4**, Vinted (about 79) + Walt's: *Iron Man* (2024) **Vols 1-2** (28.88), plus 12 | 119.88 | 150 | 436 | Thor: next read after Omnibus 3 (#195-228); single Vinted listing. Iron Man: modern read while classic waits for the Michelinie omnibus (April). |
+| Jan 24 | Walt's: **Daredevil Omnibus 3** (105) + **Extremis** (12.79) + singles *Avengers* #1, *Venom* #2, *Incursions* #1 (about 19), plus 12 | 148.97 | 150 | 450 | Daredevil: Omnibus 3 gives enough for Epic 4 (reactivates the line). Extremis: next modern Iron Man. Singles: Avengers events, Venom 2026, Incursions leads to Secret Wars 2015. |
+| Feb 24 | Cheap-Comics: **Thor Omnibus 5** (95, in stock; out at Walt's) + **Thor Epic 12** *Runequest* (35, sale) + **Avengers Epic 2** (35, sale), plus 20 | 185.00 | 150 | 500 | Thor: Omnibus 5 (#229-266) follows Omnibus 4 straight on, covering the rest of Epic 7 (not found anywhere) and Epic 8. Runequest: secured at half price. Avengers Epic 2: next Avengers read, at half price. |
+| Mar 24 | Walt's: **Spider-Man Epic 9** (36.99) + *Gorr* Premier (12.79) + ***Venom* (2025) Vol 1** (16.99), plus 12 | 78.77 | 150 | 444 | Spider-Man: secured ahead of Omnibus 4 (Epic 8). Gorr: modern Thor read. Venom: modern line. |
+| Apr 24 | Vinted: **Daredevil by Miller & Janson Omnibus** (110.95; check the photos) | 110.95 | 150 | 420 | Daredevil: replaces Epic 8 (out of print, 175) and follows Omnibus 4 almost exactly. |
+| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18) + ***Brand New Day* Vol 2** (about 26) + ***Secret Wars* (1984) Renown** (about 20) | 64.00 | 150 | 349 | Iron Man: Vol 2 you want. Spider-Man modern. Secret Wars 1984: read with your girlfriend. |
+| Jun 24 | Cheap-Comics: **Thor Epic 10** (34.99) + **Strange Epic 11** (49.99) + **Avengers Epic 3** (35, sale), plus 20 | 139.98 | 150 | 354 | Secured ahead: Thor 10 and Strange 11 are cheaper here than anywhere. Avengers Epic 3: next Avengers read. |
+| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100) | 194.99 | 150 | 414 | Daredevil: next read after Omnibus 3. Iron Man: Armor Wars after the Michelinie omnibus; free shipping. |
+| Aug 24 | Amazon.es: **Dragon Seed** (24.90) + **Duggan #14-15** (eBay UK) | 34.61 | 64 | 399 | Iron Man classic and modern singles. |
+| Sep 24 | Walt's pre-orders: **Strange Epic 6** + **Spider-Man Epic 14** (about 45 each), plus 12 | 102.00 | 64 | 452 | Strange: Epic 6 restarts the line. Spider-Man: fills the gap after Epic 13 (black costume). |
+| Oct 24 | ***Secret Wars* (2015)** TP (about 29) + **Duggan #16-18** | 43.99 | 64 | 447 | Secret Wars 2015 before the film. Iron Man modern singles. |
+| Nov 24 | Walt's: **Spider-Man Omnibus 4** (149), plus 12 | 161.00 | 150 | 473 | Spider-Man: Epic 8, the next classic read. |
+| Dec 24, 2027 | nothing from the allowance | 0.00 | 64 | 424 | Debt. |
 
 **What changed in v10 (2026-12-19):** Strange pauses after Epic 5 until **Epic 6 (Sep 2027)**, which collects everything in Masterworks 10 plus #52-57, so **Masterworks 10 and 11 leave the plan** (about 150 saved). Thor takes the slot: **Omnibus 4 moves to December** (the Vinted copy can sell) and **Thor Epic 10** (out of print at Walt's) is secured in February. **No line gets books two months running, and no month is empty** (decided 2026-12-19): December Thor and Iron Man, January Daredevil and Iron Man, February Thor (secured ahead) and Venom. Strange Epics 9 to 12 stay in the plan as books secured ahead. **Not counted yet:** the Q3 2027 pre-orders (Strange Epic 6, Spider-Man Epic 14, maybe Thor Epic 14) have no prices; they are charged when ordered, about July, and will add to the debt.
 
@@ -51,7 +51,7 @@ Books include shipping. The "debt after" column starts from about 451 (after the
 - **Strange Epic 13 moves to 2028** (Cheap-Comics, with two other books, after Epic 12).
 - **No room for the optional Iron Man books** in 2027.
 
-The debt is about **404** at the end of 2027 (v9 was about 313), before the Q3 pre-orders.
+The debt is about **424** at the end of 2027 (v9 was about 313), before the Q3 pre-orders.
 
 ## Announced for July to September 2027 (Q3 pre-orders, from your slides 2026-12-19)
 Prices are not out yet. Decide when the solicitations and pre-orders open (about two months before), Epic or omnibus, whichever exists then.
@@ -71,6 +71,10 @@ Walt's, 2026-12-19: almost everything is out of stock.
 - **2015 (Hickman), the core story, #1-9:** Secret Wars TP 28.99 (out of stock); Hickman omnibus out of print (149-225). Look on Vinted and Amazon for the TP. The four Battleworld omnibuses (Vol 4 releases Feb 9, 2027, 112.99) are tie-ins: optional.
 - **1984 (Shooter), the original, where the black suit comes from:** a **Marvel Renown** TP of #1-12 releases **Apr 13, 2027** (you found it); price not out yet. Planned in the May order. The Archive Edition (94.99) and the omnibus (out of print, 149) are no longer needed.
 - Plan: 1984 in May (Renown), 2015 in October.
+
+## v12.1 (2026-12-19)
+- Thor: Omnibus 5 (Cheap-Comics 95) in February replaces Thor Epic 8 (June). It follows Omnibus 4 and closes the Epic 7 gap. Thor Epic 10 moves to June. Still missing before Epic 10: Thor #267-280 (rest of Epic 9).
+- The table now has a *Why* column.
 
 ## v12 changes (2026-12-19, after the price check)
 - Daredevil Epic 8 → Miller & Janson omnibus from Vinted (April). Strange Epics 9 and 10 dropped from the plan (9 not found, 10 at 75): watch list. Thor Epic 7 not found anywhere: watch list.
