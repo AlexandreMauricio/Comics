@@ -43,3 +43,6 @@ Short impressions per book. Add a rating (1-10) when known. Newest last.
 - Absolute Carnage: loved it. With Venom First Host (enjoyed) and the Venom War issues, it showed me a much cooler Venom than the villain from the movies and shows; that's why I pre-ordered the Venom War Omnibus.
 - Carnage Modern Era Epic 2 (Prophecy of the Darkhold): finished 2026-10-28, no score yet. Enjoyed the first half a lot: Carnage and Deadpool front and centre. The second half felt like normal people hunting Carnage (Man-Wolf is there, so there are powers), which was weird.
 - Venom (2026) #1 (Soule and Bianchi): 6 or 7 out of 10 (read about 2026-11-09), recorded as 6.5. Nothing special, felt like barely a start; wants #2.
+- Iron Man (2026) Vol 1: finished, loved it (2026-12-19); wants Vol 2 when it is out. Iron Man stays my #1, he's my guy.
+- Doctor Strange Master of the Mystic Arts Vol 1: read. Thor Omnibus 3: read (Epic 5 is its end). I read by Epic-sized chunks, so an omnibus can sit half-read (as Daredevil Omnibus 2 does until there is enough for Epic 4).
+- 2026-12-18: saw *Avengers: Doomsday* with my girlfriend. Thor with the Odinforce gave me a big Thor itch; Thor and Strange are now competing for 2nd place. It ended with Battleworld and God Emperor Doom, so we both want Secret Wars (probably the more recent one, 2015) before the film next year.

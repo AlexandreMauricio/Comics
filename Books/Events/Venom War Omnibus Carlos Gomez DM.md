@@ -6,7 +6,8 @@ title: "Venom War Omnibus Carlos Gomez DM"
 status: "incoming"
 read: false
 budget: "quarterly"
-release_date: "2026-12-08"
+release_date: "2026-12-22"
+price_note_delay: "Delayed to Dec 22 (user, 2026-12-19); may not arrive before Christmas."
 price_paid: 78.99
 store: "Walt's"
 seq: 4

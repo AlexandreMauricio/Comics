@@ -22,7 +22,7 @@ As a 2000 kid I grew up with Harry Potter too, but this is a different, better v
 | [[DS Epic 01 - Master of the Mystic Arts\|Epic 1: Master of the Mystic Arts]] | owned | 55.94 paid | Vinted | read, 9/10; 55.94 with shipping on Vinted. |
 | [[DS Epic 02 - I, Dormammu\|Epic 2: I, Dormammu]] | owned | 49.99 paid | Walt's | read, 6/10 |
 | [[DS Epic 03 - A Separate Reality\|Epic 3: A Separate Reality]] | owned | 40.7 paid | Vinted | read, 6/10; 40.70 with shipping on Vinted, listed as 'Epic Doctor Strange' with no photo. |
-| [[Doctor Strange Master of the Mystic Arts Vol 1\|Doctor Strange Master of the Mystic Arts Vol 1]] | owned | 78.99 paid | Walt's | - |
+| [[Doctor Strange Master of the Mystic Arts Vol 1\|Doctor Strange Master of the Mystic Arts Vol 1]] | owned | 78.99 paid | Walt's | read |
 | [[DS Epic 04 - Alone Against Eternity\|Epic 4: Alone Against Eternity]] | covered | - | - | read, 9/10; in Doctor Strange Master of the Mystic Arts Vol 1 |
 | [[DS Epic 05 - The Reality War\|Epic 5: The Reality War]] | owned | 54.9 paid | Walt's | read, 6/10 |
 | [[Doctor Strange Masterworks Vol 9\|Marvel Masterworks: Doctor Strange Vol. 9]] | parked | - | - | - |

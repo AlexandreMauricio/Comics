@@ -4,7 +4,7 @@ type: "Omnibus"
 edition: "Master of the Mystic Arts Vol 1"
 title: "Doctor Strange Master of the Mystic Arts Vol 1"
 status: "owned"
-read: false
+read: true
 issues: "Marvel Premiere #3-14; Doctor Strange (1974) #1-22; Annual #1; Tomb of Dracula #44"
 pages: "768"
 release_date: "11 Mar 2025"

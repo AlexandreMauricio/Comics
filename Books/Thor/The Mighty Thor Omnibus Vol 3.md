@@ -4,7 +4,7 @@ type: "Omnibus"
 number: 3
 title: "The Mighty Thor Omnibus Vol 3"
 status: "owned"
-read: false
+read: true
 issues: "Thor #153-194"
 pages: "1000"
 release_date: "3 Oct 2017"

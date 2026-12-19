@@ -94,6 +94,8 @@ The lines wait where the money is short: Thor in rounds 1 and 2, Daredevil until
 - **Blood Hunt Omnibus (Walt's 113, usual 150, about 54 issues):** the event behind Strange's modern status quo. **Parked:** *Venom War* ships a few weeks after it. Parked; the discount may end.
 - Duggan #16 (alerts on), *Journey Into Mystery* (24.99), *Iron Man (2026)* Vol 2 (~17, released May 4): only when an order already ships free or a month has room.
 
+- **Secret Wars (2015, Hickman)**: you and your girlfriend want it after *Doomsday* (film in about a year). Edition and price not checked yet. The 1984 *Secret Wars* omnibus is already on the wanted list.
+
 ## Not planned
 Avengers #1 as a separate order, Iron Man Epics 18-22 (Epic 18 is out of print: keep an alert), event omnibuses (no prices yet), West Coast Avengers (6 of 8 Epics are OOP or limited).
 

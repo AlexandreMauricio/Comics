@@ -25,7 +25,7 @@ I love mythologies. I didn't like him always asking his father for help, and I s
 | [[Thor Epic 02 - When Titans Clash\|Epic 2: When Titans Clash]] | covered | - | - | read, 5/10; in The Mighty Thor Omnibus Vol 1, The Mighty Thor Omnibus Vol 2 |
 | [[The Mighty Thor Omnibus Vol 2\|The Mighty Thor Omnibus Vol 2]] | owned | 85.23 paid | Vinted | read; Part of a Vinted bundle: Thor Omnibus 1-3 + Absolute Carnage for 345.70 with shipping, about... |
 | [[Thor Epic 03 - The Wrath of Odin\|Epic 3: The Wrath of Odin]] | covered | - | - | read, 7/10; in The Mighty Thor Omnibus Vol 2, The Mighty Thor Omnibus Vol 3 |
-| [[The Mighty Thor Omnibus Vol 3\|The Mighty Thor Omnibus Vol 3]] | owned | 85.23 paid | Vinted | Part of a Vinted bundle: Thor Omnibus 1-3 + Absolute Carnage for 345.70 with shipping, about... |
+| [[The Mighty Thor Omnibus Vol 3\|The Mighty Thor Omnibus Vol 3]] | owned | 85.23 paid | Vinted | read; Part of a Vinted bundle: Thor Omnibus 1-3 + Absolute Carnage for 345.70 with shipping, about... |
 | [[Thor Epic 04 - To Wake the Mangog\|Epic 4: To Wake the Mangog]] | covered | - | - | read, 7/10; in The Mighty Thor Omnibus Vol 3 |
 | [[Thor Epic 05 - The Fall of Asgard\|Epic 5: The Fall of Asgard]] | covered | - | - | read, 6/10; in The Mighty Thor Omnibus Vol 3 |
 | [[Thor Epic 06 - Into the Dark Nebula\|Epic 6: Into the Dark Nebula]] | wanted | 50 seen | Cheap-Comics | Fallback if Omnibus 4 on Vinted is gone: Cheap-Comics Epics 6 (50) and 7 (60) |
