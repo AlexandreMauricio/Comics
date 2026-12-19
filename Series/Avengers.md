@@ -9,6 +9,7 @@ Sure, why not get more one day. The new series interested me because Spider-Man 
 
 - **Why it is a line:** the Avengers are in the middle of almost every event, and Iron Man is in them. It is read **for the events and while Iron Man is on the team**, not as a full run (2026-12-19).
 - **Classic:** Epic 1 read. Cheap-Comics had Epics 2 and 3 at 35 (regular 75); not planned.
+- **Modern option:** the new *Avengers* (2026) series (Wolverine and Spider-Man on the cover; #1 is on the wanted list).
 - **Events planned:** *Secret Wars* (1984, Renown, May) and *Secret Wars* (2015, October).
 
 ## Books

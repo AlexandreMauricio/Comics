@@ -8,7 +8,8 @@ Absolute Carnage: loved it. With Venom First Host (enjoyed) and the Venom War is
 ## Plan and status
 
 - **Classic:** the classic Venom Epics overlap the Spider-Man Epics, so they **start only when Spider-Man reaches them, and only the relevant ones** (decided 2026-12-19).
-- **Modern:** *Venom War* Omnibus incoming (Dec 22). *Venom* (2025) Vol 1 in February, Vol 2 later. *Venom* (2026) #2 wanted. Modern Era Epics 1, 2, 4, 5, 6 parked; Epic 3 *Anti-Venom* announced for Jul 2027.
+- **Classic, open question:** check whether the Venom Epics are worth it, since the early ones repeat many Spider-Man issues.
+- **Modern:** *Venom War* Omnibus incoming (Dec 22). For *Venom* (2026): wait for Vol 1, but fit #2 in a month with room. *Venom* (2025) Vol 1 in February, Vol 2 later.  Modern Era Epics 1, 2, 4, 5, 6 parked; Epic 3 *Anti-Venom* announced for Jul 2027.
 
 ## Venom as a line (decided 2026-11-09)
 The Venom and Carnage Epic Collections from the Wikipedia table are now notes of their own (all parked, with the overlap with your Spider-Man Epics in each note); they appear in the table below. Venom Epic 3 is not on the Wikipedia table I read, and the Modern Era Epic 3 is missing too.

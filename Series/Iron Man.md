@@ -8,7 +8,7 @@ As a developer, a kid from 2000 and a nerd who grew up with the MCU, the technol
 ## Plan and status
 
 - **Classic:** read Epics 1-8. Epic 9 is the Michelinie omnibus (incoming, Apr 13) and Epic 12 is incoming (Mar 9). **Owned ahead:** Epics 10, 11, 13, 14, 15, 17, 20, so from April seven Epics in a row with no purchase. Epic 16 = Armor Wars (Jul) + Dragon Seed (Aug). Missing: Epic 18 (out of print, the hardest gap), 19, 21, 22.
-- **Modern:** *Iron Man (2026)* Vol 1 read (loved it), Vol 2 in May. *Iron Man* (2024) Vols 1-2 in December, Extremis in January. Duggan #19-20 owned, #14-18 missing.
+- **Modern:** *Iron Man (2026)* Vol 1 read (loved it), Vol 2 in May. *Iron Man* (2024) Vols 1-2 in December, Extremis in January. Duggan #19-20 owned; **#14-18 still to find as singles** (#16 the hardest).
 - **While waiting (until April):** the 2024 volumes, Extremis, and the side reads *Enter the Mandarin* and *The Iron Age* (Vinted, gift money).
 - Reading orders re-checked 2026-12-19: see [[Side Reads]] and [[Year Plan]].
 
