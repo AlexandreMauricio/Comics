@@ -51,6 +51,19 @@ Books include shipping. The "debt after" column applies that month's allowance a
 
 The debt is highest at the December 2026 cart (about **432**), is about **362** again in November 2027 and ends 2027 at about **313**. If Spider-Man Omnibus 4 + Epic 9 waited for 2028 instead, 2027 would end at about **127**, with Spider-Man stalled from the summer. A gift cart in December 2027, if there is one, is not counted here.
 
+## Announced for July to September 2027 (Q3 pre-orders, from your slides 2026-12-19)
+Prices are not out yet. Decide when the solicitations and pre-orders open (about two months before), Epic or omnibus, whichever exists then.
+| Release | Book | Why it matters |
+|---|---|---|
+| Sep | **Doctor Strange Epic 6, *Into the Dark Dimension*** (#52-73) | **Covers all of Masterworks 10 (#58-73) plus #52-57, which the plan skipped.** See the December question below. |
+| Sep | **Amazing Spider-Man Epic 14, *The Hatred of the Hobgoblin*** (#242-258) | Fills the gap after your Epic 13. Pre-order. |
+| Aug | **Thor Epic 14, *Into the Valley of Death*** (#357-366) | Simonson; far ahead of where Thor is, but on the route. Pre-order or wait. |
+| Jul | Iron Man Modern Era Epic 7 (Gillen, Iron Man 2012 #1-17) | Modern Iron Man; optional. |
+| Jul | Venom Modern Era Epic 3, *Anti-Venom* | The missing number between your parked Venom Modern 2 and 4. Optional. |
+| Aug | Daredevil Modern Era Epic 7, Fantastic Four Epic 27, ASM Modern Era Epic 5 | Parked lines or modern; not planned. |
+
+**December question:** Masterworks 10 (75, out of print) is in the Dec 24 cart, but Epic 6 collects the same issues and more in September 2027. Buying Masterworks 10 lets Strange keep reading now; waiting saves the 75 but Strange waits until autumn 2027 (Epic 8, owned, comes after it).
+
 ## By line: what is bought, in reading order
 | Line | Needs, in order | Bought |
 |---|---|---|

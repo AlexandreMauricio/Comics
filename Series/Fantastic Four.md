@@ -49,6 +49,7 @@ Fantastic Four is Marvel's first family and the start of the Silver Age. It was 
 
 | Book | Status | Price | Where | Note |
 |---|---|---|---|---|
+| [[FF Epic 27 - Heroes Return\|Heroes Return]] | parked | - | - | - |
 | [[FF Omnibus 1\|FF Omnibus 1]] | wanted | - | - | - |
 | [[Fantastic Four Omnibus Vol 2\|Fantastic Four Omnibus Vol 2]] | wanted | - | - | - |
 

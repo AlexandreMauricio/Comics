@@ -26,7 +26,7 @@ As a 2000 kid I grew up with Harry Potter too, but this is a different, better v
 | [[DS Epic 04 - Alone Against Eternity\|Epic 4: Alone Against Eternity]] | covered | - | - | read, 9/10; in Doctor Strange Master of the Mystic Arts Vol 1 |
 | [[DS Epic 05 - The Reality War\|Epic 5: The Reality War]] | owned | 54.9 paid | Walt's | read, 6/10 |
 | [[Doctor Strange Masterworks Vol 9\|Marvel Masterworks: Doctor Strange Vol. 9]] | parked | - | - | - |
-| [[DS Epic 06 - Not yet released\|Epic 6: Not yet released]] | unreleased | - | - | - |
+| [[DS Epic 06 - Not yet released\|Epic 6: Into the Dark Dimension]] | unreleased | - | - | releases Sep 2027 |
 | [[Doctor Strange Masterworks Vol 10\|Marvel Masterworks: Doctor Strange Vol. 10]] | wanted | 75 seen | Walt's | Out of print / limited supply at Walt's (75). |
 | [[DS Epic 07 - Not yet released\|Epic 7: Not yet released]] | unreleased | - | - | - |
 | [[Doctor Strange Masterworks Vol 11\|Marvel Masterworks: Doctor Strange Vol. 11]] | wanted | 67.5 (reg 75) seen | Walt's | Only 2 copies left at Walt's, discounted from 75 to 67.50. |

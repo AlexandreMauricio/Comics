@@ -47,7 +47,12 @@ Ordered and already published, so it should arrive any time.
 
 ## Needs attention
 
+- DD Modern 07 - Without Fear: no `order` property, so it sorts last
 - DS Epic 04 - Alone Against Eternity: read, but the omnibus you read it in has only part of it (not in it: Doctor Strange (vol. 2) #23-28)
+- Venom Modern 03 - Anti-Venom: no `order` property, so it sorts last
+- IM Modern 07 - The Secret Origin of Tony Stark: no `order` property, so it sorts last
+- FF Epic 27 - Heroes Return: no `order` property, so it sorts last
+- SM Modern 05 - The War at Home: no `order` property, so it sorts last
 - Iron Man: no book has next_read
 - Doctor Strange: no book has next_read
 - Thor: no book has next_read

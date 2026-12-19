@@ -39,7 +39,7 @@ I love mythologies. I didn't like him always asking his father for help, and I s
 | [[Thor Epic 12 - Runequest\|Epic 12: Runequest]] | wanted | 39.99 seen | Cheap-Comics | OOP |
 | [[Thor Epic 13 - The Surtur War\|Epic 13: The Surtur War]] | wanted | 149.5 seen | Cheap-Comics | OOP |
 | [[Thor by Walter Simonson Omnibus\|Thor by Walter Simonson Omnibus]] | wanted | 125 seen | Walt's | OOP / LImited Supply (Covers #337-355, #357-369,#371-382, would covere 13, 14 and 15 mostly wikipedia explains the 2 missing numbers are in a hercules omni and black panther omni<br>99.50€ seen 3 editions at cheap-comics |
-| [[Thor Epic 14 - Not yet released\|Epic 14: Not yet released]] | unreleased | - | - | - |
+| [[Thor Epic 14 - Not yet released\|Epic 14: Into the Valley of Death]] | unreleased | - | - | releases Aug 2027 |
 | [[Thor Epic 15 - Not yet released\|Epic 15: Not yet released]] | unreleased | - | - | - |
 | [[Thor Epic 16 - War of the Pantheons\|Epic 16: War of the Pantheons]] | wanted | 59.5 seen | Cheap-Comics | OOP |
 | [[Thor Epic 17 - In Mortal Flesh\|Epic 17: In Mortal Flesh]] | wanted | 44.99 seen | Walt's | OOP, also seen at cheap comics 49.50 and 75 editions |

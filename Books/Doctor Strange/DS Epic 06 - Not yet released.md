@@ -2,7 +2,7 @@
 line: "Doctor Strange"
 type: "Epic Collection"
 number: 6
-title: "Not yet released"
+title: "Into the Dark Dimension"
 status: "unreleased"
 read: false
 era: "Secret Wars"
@@ -13,8 +13,10 @@ ai_reason: "Likely bridges directly into the Sorcerer Supreme era. Essential con
 ai_source: "ChatGPT/Gemini (unverified)"
 seq: 6
 covered_by: ["[[Doctor Strange Masterworks Vol 10]]"]
-source: "Epics.xlsx Main Page + Ranking tab"
-verified: false
+issues: "Doctor Strange (1974) #52-73"
+release_date: "2027-09"
+source: "Marvel solicitation slides sent by the user (2026-12-19)"
+verified: true
 tags: ["comics", "line/doctor-strange"]
 ---
 
@@ -23,6 +25,7 @@ tags: ["comics", "line/doctor-strange"]
 **Era / events:** Secret Wars
 
 ## Status
+- **Announced: Into the Dark Dimension, Doctor Strange (1974) #52-73, coming 2027-09** (user's slides, 2026-12-19). Price not known yet.
 - **unreleased**
 - Sheet note: I'm assuming secret wars if the previous is
 
