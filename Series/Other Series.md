@@ -30,7 +30,7 @@ Price: *paid* is what you paid (shipping not included), *seen* is the last price
 
 ## X-Men (interest, not a line yet; 2026-12-19)
 You tried them a few times and got bored with the original five and Magneto's early Brotherhood (except Magneto, Wanda and Pietro).
-- **Natural start that skips them:** *Giant-Size X-Men* #1 (1975) and Claremont's run (the new team: Storm, Wolverine, Colossus, Nightcrawler), up to *Dark Phoenix*. In Epics: Uncanny X-Men *Second Genesis* onward.
+- **Natural start that skips them:** *Giant-Size X-Men* #1 (1975) and Claremont's run (the new team: Storm, Wolverine, Colossus, Nightcrawler), up to *Dark Phoenix*. In Epics: X-Men Epic Collection Vol. 5 *Second Genesis* onward (out of print at Walt's, last copy 65, gone, 2026-12-19); later Epics such as *Mutant Massacre* (Vol. 14, 44.99) are in stock.
 - **Modern start:** *House of X / Powers of X* (Hickman, 2019).
 - **comicbookreadingorders.com X-Men page (read 2026-12-19):** it offers three alternate starting points: *Giant-Size X-Men* #1, *Mutant Massacre*, and Morrison's *New X-Men* #114. From the 1960s it keeps only Uncanny #1-4, #10-16, #28-50 and #54-66 (plus the later *First Class* retro series). From *Giant-Size* #1 it runs Claremont almost unbroken, Uncanny #94-279: Phoenix (#101), Dark Phoenix (#129-137), Days of Future Past (#141-142), *God Loves, Man Kills* (Marvel Graphic Novel #5). Then the events (*Mutant Massacre*, *Fall of the Mutants*, *Inferno*, *X-Tinction Agenda*), *Excalibur*, Morrison's *New X-Men* #114-154, Whedon's *Astonishing X-Men* (2004-08), and the Krakoa era.
 - Not planned; prices not checked.

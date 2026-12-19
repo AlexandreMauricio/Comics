@@ -8,7 +8,7 @@ Absolute Carnage: loved it. With Venom First Host (enjoyed) and the Venom War is
 ## Plan and status
 
 - **Classic:** the classic Venom Epics overlap the Spider-Man Epics, so they **start only when Spider-Man reaches them, and only the relevant ones** (decided 2026-12-19).
-- **Classic, open question:** check whether the Venom Epics are worth it, since the early ones repeat many Spider-Man issues.
+- **Classic, checked 2026-12-19 from the book notes:** Epic 1 (*Symbiosis*) is mostly Amazing Spider-Man issues (#258, #300, #315-317, #332-333, #346-347...), so it repeats the Spider-Man line: skip it. Epic 2 (*Lethal Protector*) mixes Spider-Man issues (#361-363, #374) with the solo *Lethal Protector* #1-6: worth it for the solo part. **From Epic 4 (*The Madness*) on, they are solo Venom minis with no overlap.**
 - **Modern:** *Venom War* Omnibus incoming (Dec 22). For *Venom* (2026): wait for Vol 1, but fit #2 in a month with room. *Venom* (2025) Vol 1 in February, Vol 2 later.  Modern Era Epics 1, 2, 4, 5, 6 parked; Epic 3 *Anti-Venom* announced for Jul 2027.
 
 ## Venom as a line (decided 2026-11-09)
