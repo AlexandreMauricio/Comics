@@ -79,3 +79,5 @@ Not generated: this table is typed by hand, so `refresh.py` leaves it alone. Sou
 | Epic 6: California Screaming | wanted | unseen | | AWC #65-82, Annual #6. 1990-1992, Roy and Dann Thomas, Paul Ryan. 512 pp. |
 | Epic 7: Ultron Unbound | wanted | unseen | | AWC #83-95, Annuals #7-8, Darkhawk Annual #1 (part), Iron Man Annual #13. 1992-1993, Roy and Dann Thomas. 488 pp. Released Apr 23, 2024 |
 | Epic 8: Terminated | unreleased | unseen | | AWC #96-102, U.S.Agent #1-4, Spider-Woman #1-4, Scarlet Witch #1-4. 1993-1994. 496 pp. **Releases Dec 15, 2026** |
+
+- **v12 (2026-12-19):** Epics 2 and 3 at 35 each at Cheap-Comics (sale): February and June.

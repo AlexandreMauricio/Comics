@@ -3,7 +3,7 @@ type: routine
 ---
 # Price Check Routine
 
-Run before each monthly cart (around the 20th) and whenever a plan change depends on prices. Claude does it; the user only opens Chrome with the Claude extension connected.
+**Every month, before buying (around the 20th)**, and whenever a plan change depends on prices. The result can change the Year Plan. Claude does it; the user only opens Chrome with the Claude extension connected.
 
 ## Sites, in order
 1. **Walt's** (waltscomicshop.com): `/search/suggest.json?q=<title>&resources[type]=product` from a Walt's page. Shipping 12, free from 150.
@@ -13,9 +13,12 @@ Run before each monthly cart (around the 20th) and whenever a plan change depend
 5. **Kingpin Books** (Portugal): current singles, free shipping from 50.
 
 ## What to check
+0. **Ask what was read since last time** (and how it went); update `read:`, the Reading Log and each line's state. Reading speed changes what each line needs next.
+1. **Go through every line in full** (Series/*.md): next read, books owned ahead, gaps, and the formats that cover each gap (Epic, omnibus, Masterworks, Premier, Renown, TP), comparing issue lists.
 - Every book with a `cart:` tag in the next 3 months: still in stock, same price.
 - Every **out-of-print** gap in the lines: any new copy or reprint.
 - New solicitations (comicreleases.com): Epics, omnibuses, Premier, Renown, #1s.
+- **Revise the Year Plan:** swap books whose price or stock changed, keep the rotation (no line two months running, no empty month), recompute the debt, and tell the user what changed and why.
 - Record results in `Year Plan.md` under a dated "check" section and in the book notes' `price_seen`.
 
 ## Log
