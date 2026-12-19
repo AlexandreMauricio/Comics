@@ -1,18 +1,15 @@
 # Thor
 
-Rough start (constant "Father help", 60-second rule); improved from Epic 3. Read Epic 1-4; liked 3-4 more. Epic 4 devoured in a day (Mangog was a standout).
+Read Epics 1-5 (Omnibus 1-3). Omnibus 4 next (Vinted, December). Competing with Strange for 2nd place since *Doomsday*.
 
 ## Why I read it
 I love mythologies. I didn't like him always asking his father for help, and I still don't like the 60-second rule (let go of the hammer for a minute and he turns back into Don Blake), but it's better now.
 
 ## Plan and status
 
-- Read up to Epic 5 (6/10). Nothing to read now; *Thor: Son of Asgard* (about 13) goes before Epic 6 if you buy it.
-- **Omnibus 4 is gone from Walt's (2026-11-11); one copy was on Vinted at 74.20 plus shipping.** Plan: Omnibus 4 in January (Vinted if the copy is still there, otherwise Epics 6 and 7 at Cheap-Comics, 50 and 60), Omnibus 5 in March (104.99, Walt's). Epic 9 and on after September. Not bought in November, so as not to raise the debt.
-- Checkpoint in July: Epics 9-12 or the Simonson omnibus (Epic 13). The site comparison says Omnibus 4 and 5 are the books it skips ([[Reading Orders Check]]).
-- Context: Thor was killed in *Immortal Thor* #24 (2025). Modern: Thor Gorr Premier (Mar 9, optional).
-
-- Reading-order check (2026-11-06): the site jumps from Epic 5 to Epic 10 and then Simonson, skipping Omnibus 4 and 5. They are the first to drop. Thor: Son of Asgard goes before Omnibus 4 ([[Side Reads]]). See [[Reading Orders Check]].
+- **Classic:** read Epics 1-5 (Omnibus 1-3; Epic 5 is the end of Omnibus 3). Next: **Omnibus 4** (#195-228, Vinted 74.20, December), then Epics 7 and 8 (Jun, Cheap-Comics). **Secured ahead:** Epic 10 (Feb, out of print at Walt's). Missing: Epic 9 (Cheap-Comics 75), 11, 12, and Epic 13 or the Simonson omnibus; Epic 14 (Simonson, *Into the Valley of Death*) announced for Aug 2027. Omnibus 5 is out of stock.
+- **Modern:** *Gorr the God Butcher* Premier (Mar). *Thor: Son of Asgard* (Vinted 8.58) is a side read for before Omnibus 4.
+- Since *Avengers: Doomsday* (2026-12-19) Thor and Strange compete for 2nd place.
 
 ## Books
 %% begin generated: books %%

@@ -1,18 +1,14 @@
 # Daredevil
 
-Read Epic 1-2 (liked both; skimmed some combat/dense dialogue in 2).
+Read Epics 1-3 and *Battlin' Jack Murdock*. Omnibus 3 in January restarts the line.
 
 ## Why I read it
 He isn't that special to me, but I've always liked lawyer shows, and a normal lawyer doing cool stuff like this is cool.
 
 ## Plan and status
 
-- Read up to Epic 3 (6/10), plus *Battlin' Jack Murdock*. Scores so far: 8, 7, 6.
-- Next: the rest of Omnibus 2 (the Epic 4 part), read before the January checkpoint. Then Omnibus 3 (105) and Omnibus 4 (95) if the checkpoint passes.
-- Epic 8 (*To Dare The Devil*) is the book the site treats as core: sold out at Walt's, 75 at Cheap-Comics (March order); the Miller omnibus is not findable. Epic 9 is ordered (Dec 1). Epic 10 is in the Q1 pre-order group (March release).
-- Modern: Daredevil (2026) is parked.
-
-- Reading-order check (2026-11-06): the site skips #1-157 and starts at the Miller era (Epic 8). Omnibus 3 and 4 are the first to drop; find the price of Epic 8 and the Miller omnibus. See [[Reading Orders Check]].
+- **Classic:** read Epics 1-3. The rest of Omnibus 2 waits until there is enough for Epic 4, which **Omnibus 3 (January)** gives. Then Epic 8 (Miller, Apr, Cheap-Comics), Omnibus 4 (Jul). Incoming: Epics 9 (Dec 22) and 10 (Mar 9). So the whole route to Epic 10 is in place during 2027.
+- **Modern:** Daredevil (2026) parked. *The Devil in Cell-Block D* Renown (15.29, Feb 23) and *Season One* (Vinted 18.55) are optional.
 
 ## Books
 %% begin generated: books %%

@@ -1,16 +1,15 @@
 # Avengers
 
-Read Epic 1 (*Earth's Mightiest Heroes*): "sure, why not get more one day".
+Read Epic 1 and *Civil War*. Followed for the events and for Iron Man (decided 2026-12-19).
 
 ## Why I read it
 Sure, why not get more one day. The new series interested me because Spider-Man and Daredevil are on the cover and one team member's name was redacted. It's Marvelman (an alternate cover has him saying "Kimota!").
 
 ## Plan and status
 
-- Classic: Epic 1 read. Avengers is Iron Man's support line, so only Epics 2-17 matter (the site's route skips 18-28). Epics 2 and 3 are 35 each at Cheap-Comics (optional, March).
-- Modern: *Avengers* (2026) #1 is parked (the FOC passed): wait for the first TPB. The West Coast Avengers table at the bottom is typed by hand.
-
-- Reading-order check (2026-11-06): the site's route covers Epics 2-17 and skips Epics 18-28. See [[Reading Orders Check]].
+- **Why it is a line:** the Avengers are in the middle of almost every event, and Iron Man is in them. It is read **for the events and while Iron Man is on the team**, not as a full run (2026-12-19).
+- **Classic:** Epic 1 read. Cheap-Comics had Epics 2 and 3 at 35 (regular 75); not planned.
+- **Events planned:** *Secret Wars* (1984, Renown, May) and *Secret Wars* (2015, October).
 
 ## Books
 %% begin generated: books %%

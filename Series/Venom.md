@@ -1,16 +1,15 @@
 # Venom
 
-Absolute Carnage, Venom First Host and the Venom War issues showed a much cooler Venom than the villain from the movies and shows. This line holds Venom, Carnage and the symbiote events.
+Read *Absolute Carnage*, *First Host*, Carnage Modern Era 2 and *Venom* (2026) #1. *Venom War* arrives after Dec 22.
 
 ## Why I read it
 Absolute Carnage: loved it. With Venom First Host (enjoyed) and the Venom War issues, it showed a much cooler Venom than the movies and shows, which is why the Venom War Omnibus is pre-ordered.
 
 ## Plan and status
 
-- Read: Absolute Carnage (9/10), Venom First Host, Carnage Modern Era Epic 2.
-- *Venom* (2026) #1 read (6 or 7 out of 10; Kingpin Books, 11.89 with shipping, bagged and boarded). **#2 is wanted next**; if you like it, Vol 1 when announced. Ordered: Venom War Omnibus (Dec 8).
-- **Venom (2025) run with Madame Masque (decided 2026-11-11):** Vol 1 *Behind the Masque* (#250-254; Walt's 17, releases Nov 17; goes in the December gift order) and Vol 2 (#255-262; pre-order 12 by Dec 9, in the Q1 group). It is the run you wanted for Madame Masque, Tony's former lover.
-- Wanted: King in Black Omnibus (no price).
+- **Classic:** the classic Venom Epics overlap the Spider-Man Epics, so they **start only when Spider-Man reaches them, and only the relevant ones** (decided 2026-12-19).
+- **Modern:** *Venom War* Omnibus incoming (Dec 22). *Venom* (2025) Vol 1 in February, Vol 2 later. *Venom* (2026) #2 wanted. Modern Era Epics 1, 2, 4, 5, 6 parked; Epic 3 *Anti-Venom* announced for Jul 2027.
+
 ## Venom as a line (decided 2026-11-09)
 The Venom and Carnage Epic Collections from the Wikipedia table are now notes of their own (all parked, with the overlap with your Spider-Man Epics in each note); they appear in the table below. Venom Epic 3 is not on the Wikipedia table I read, and the Modern Era Epic 3 is missing too.
 Venom is a line of its own. His classic Epic Collections become "available" in the reading order when Spider-Man reaches the matching Epics, and only if they add anything. Checked against the Epics in the Spider-Man notes (Wikipedia issue lists; overlap is by title and issue number, so treat it as a guide):

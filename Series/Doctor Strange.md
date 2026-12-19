@@ -1,17 +1,15 @@
 # Doctor Strange (Top 2)
 
-Read Epic 1-4 (Epic 4 via Omni, skipping peripheral non-COGU material). Also owns Doctor Strange: Season One (2012, Greg Pak / Emma Ríos, origin story).
+Read Epics 1-5 and *Master of the Mystic Arts* Vol 1. Paused until Epic 6 (Sep 2027).
 
 ## Why I read it
 As a 2000 kid I grew up with Harry Potter too, but this is a different, better vibe. In Harry Potter you feel like part of the school, a student who knows the spells. Strange has a mystic vibe: reading it I feel like someone walking through the Village, thinking "I don't know what happened here, but thank god the guy with the flying cape knows what he's doing". I love the vibe and the art of his comics.
 
 ## Plan and status
 
-- Read up to Epic 5 (6/10). Nothing to read now.
-- Next: Masterworks Vol 10 and Vol 11 (December birthday cart; they stand in for the unreleased Epics 6-7; Vol 9 is skipped on purpose), then Epic 8 (owned), then Epics 9-11 (Cheap-Comics, March), Epic 12 (May), Epic 13 (September).
-- Modern: *Journey Into Mystery* (Dec 8, optional), Aaron and Bachalo omnibus (84.70 on Vinted). The Blood Hunt omnibus (113 at Walt's, usual 150, 54 issues) and the One World Under Doom omnibus are optional.
-
-- Reading-order check (2026-11-06): the site recommends your whole Epic route, so nothing is skippable. See [[Reading Orders Check]].
+- **Classic:** read Epics 1-5. **Paused** until Epic 6 (*Into the Dark Dimension*, #52-73, Sep 2027); Epic 7 (#74-81, *Into Shamballa*, *Strange Tales* 1987) is not announced. Masterworks 10 and 11 are out of the plan (2026-12-19). **Owned ahead:** Epic 8. **Secured ahead in the plan:** Epics 9 and 11 (Apr), 10 (Jun), 12 (Sep), so when Strange restarts it has a long run. Epic 13 in 2028.
+- **Modern:** *Master of the Mystic Arts* Vol 1 read. Aaron & Bachalo omnibus on Vinted at 79.45 (out of print at Walt's, 139): the best way to keep Strange moving during the pause. Blood Hunt and One World Under Doom optional.
+- Side reads: the early *Defenders* (#1-7, #20-41) and the *Avengers/Defenders War* ([[Side Reads]]).
 
 ## Books
 %% begin generated: books %%

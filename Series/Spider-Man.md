@@ -1,18 +1,15 @@
 # Spider-Man
 
-Read Epic 1-2. Early Spidey feels rude/aggressive compared to the modern version.
+Read Epics 1-5. The line with the most to read at home.
 
 ## Why I read it
 Spidey is Spidey: I grew up with lots of Spider-Man movies, cartoons and games. I've only read 2 Epics, so my take on the early years is that he's a lot ruder and meaner than I'm used to.
 
 ## Plan and status
 
-- Read up to Epic 5 (6/10; Epic 4 also 6/10). Next: Epic 6 (the second half of Omnibus 3), then Epic 7.
-- Next: Epic 5-6 (Omnibus 3), Epic 7, then Omnibus 4 (Epic 8, January), Epic 9 (February), Epics 10-12. Owned behind the gap: Epics 13, 17, 18 and 29 (arrives Dec 8).
-- Epic 30 is back on the list: pre-order at 39.50 by Nov 25 (FOC), in the Q1 pre-order group.
-- Modern: *Spider-Island* and *The Amazing Spider-Man: Brand New Day* Vol 1 (Fnac, 25, bought Dec 2026) are owned and unread. Side reads: *Untold Tales* omnibus, *Season One* ([[Side Reads]]).
-
-- Reading-order check (2026-11-06): Omnibus 4 and Epic 9 are on the route; Epics 10-12 are skipped by the site but needed to reach Epic 13. See [[Reading Orders Check]].
+- **Classic:** read Epics 1-5. **To read now:** the rest of Omnibus 3 (Epic 6) and Epic 7. **Owned ahead:** Epics 13, 17, 18; Epic 29 incoming (with *Venom War*, Dec 22) and Epic 30 (Feb 9). Plan: Epic 9 (Mar), Omnibus 4 = Epic 8 (Nov). Missing: Epics 10-12 (out of stock at Walt's), 14 (announced Sep 2027, the black suit arrives in #252), 15-16, 19-28.
+- **Modern:** *Spider-Island* and *Brand New Day* Vol 1 owned and unread; *Brand New Day* Vol 2 in May.
+- Side reads on the reading-order site: *Untold Tales* (past that point now), *The Death of Jean DeWolff*, *Hooky*, *Spider-Man vs. Wolverine* ([[Side Reads]]).
 
 ## Books
 %% begin generated: books %%

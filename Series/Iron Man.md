@@ -1,18 +1,16 @@
 # Iron Man (Top 1)
 
-Read Epic 1-6. Loves the engineering/tech mindset. Epic 1 devoured; 3-4 repetitive; 5 excellent; 6 ok (Mandarin dies, armor/mask upgrade, Jack Frost returns).
+Read Epics 1-8, Duggan to #13 and *Iron Man (2026)* Vol 1 (loved it). Waiting for Epic 9 (Michelinie omnibus, Apr 13).
 
 ## Why I read it
 As a developer, a kid from 2000 and a nerd who grew up with the MCU, the technology captivates me. But then there's the man behind the mask: Tony, who pretends to be the usual playboy while always worrying about his failing heart, his best friends Happy and Pepper. He tried to stop being a hero, but as soon as his replacement almost died it was "how can I ask someone to sacrifice their life just because I'm afraid to lose mine?", and he was back in the armor. And it's not only the armor going up in Marks, it's the small upgrades you only notice if you pay attention: a heat knob to warm the suit against Jack Frost, the mask's glass cracking underwater after an explosion because of the pressure, and being replaced later with something better.
 
 ## Plan and status
 
-- Read up to Epic 8 (loved it) and the Duggan run through #13 (8/10). Reading now: *Iron Man (2026)* Vol 1 (arrived Nov 6).
-- Next: Epic 9 comes in the Michelinie omnibus (ordered, ships Apr 13), then Epics 10 and 11 (owned), Epic 12 (bought in April), Epics 13, 14, 15 (owned). That is seven books in a row from April.
-- Epic 16: Armor Wars omnibus (May) plus Dragon Seed (June). Epic 18 is out of print (ceiling 150). Epics 19, 21 and 22 are the lowest priority.
-- Until April: Duggan #14 and #15 (December, from eBay Germany; #16 is still missing), Side Reads (*The Iron Age*), and Extremis.
-
-- Reading-order check (2026-11-06): the plan is on the site's route. Epics 14, 15 and 18-22 are the first to drop; Cantwell's *Iron Man* (2020-23) is the natural next modern run. See [[Reading Orders Check]].
+- **Classic:** read Epics 1-8. Epic 9 is the Michelinie omnibus (incoming, Apr 13) and Epic 12 is incoming (Mar 9). **Owned ahead:** Epics 10, 11, 13, 14, 15, 17, 20, so from April seven Epics in a row with no purchase. Epic 16 = Armor Wars (Jul) + Dragon Seed (Aug). Missing: Epic 18 (out of print, the hardest gap), 19, 21, 22.
+- **Modern:** *Iron Man (2026)* Vol 1 read (loved it), Vol 2 in May. *Iron Man* (2024) Vols 1-2 in December, Extremis in January. Duggan #19-20 owned, #14-18 missing.
+- **While waiting (until April):** the 2024 volumes, Extremis, and the side reads *Enter the Mandarin* and *The Iron Age* (Vinted, gift money).
+- Reading orders re-checked 2026-12-19: see [[Side Reads]] and [[Year Plan]].
 
 ## Books
 %% begin generated: books %%
