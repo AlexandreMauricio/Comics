@@ -1,7 +1,7 @@
 # Year Plan, December 2026 to December 2027
 
 **Draft v9, 2026-12-11. A full year ahead (carts Dec 24, 2026 to Dec 24, 2027), re-cut for a smaller allowance from August 2027.** Prices and stock are Walt's as checked 2026-12-06. Rules:
-1. **Reading order first**; every line keeps 1 or 2 books to read next and 1 or 2 ahead, bought in order. Nothing is removed and no route is skipped: when money is short a book buys later.
+1. **Reading order first**; every line keeps 1 or 2 books to read next and 1 or 2 ahead. **Books may be bought out of order** (to secure a scarce or cheap copy); they are still read in order. Nothing is removed and no route is skipped: when money is short a book buys later.
 2. **Iron Man is line #1**, Strange #2, Thor #3; all lines read at the same pace when money allows ([[Reading Rotation]]). Modern books fill the gaps.
 3. **Allowance, all-in; overspend is taken off the next month:** 150 a month up to the July 2027 cart, then **about 64** (August, September, October and December 2027), with **150 in November 2027** (assumes nothing else takes that month's extra). **Subscriptions count: about 15 a month** (Disney+ about 9, your half of Spotify about 6), so from August only about 49 a month is left for books and games. There is no birthday cart in December 2026.
 4. **Orders are grouped:** Walt's charges 12 under 150 and ships free from 150; Cheap-Comics is a flat 20 and needs three books; Amazon is free with Prime. Pre-orders that release within about two months of each other go in one order.

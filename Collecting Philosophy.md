@@ -16,7 +16,7 @@ A book I own but can't reach (blocked) doesn't count as next-reading.
 TPB is the default; singles only to test a new run, as a cover trophy, or as a bridge before a TPB. Full policy and the current runs are in [[Modern Runs]].
 
 ## Priorities (confirmed 2026-11-06)
-- **Line books first, bought in reading order.** Never buy a book before the books that come before it in the line. Every line keeps 1 or 2 books to read next and 1 or 2 ahead.
+- **Line books first; read in reading order.** Books can be bought in any order (decided 2026-12-19), for example to secure a scarce or cheap copy. Every line keeps 1 or 2 books to read next and 1 or 2 ahead.
 - **Iron Man is line #1.** Strange is #2. Modern books are palate cleansers and matter little; they only ride along when they cost nothing extra.
 - **Nothing is dropped.** The plan may run over the allowance and be paid back later (decided 2026-11-07); only timing moves.
 - **Securing a book matters more than when the money leaves.** Paying early for a last copy, an out-of-print book or a pre-order price is fine.
