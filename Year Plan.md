@@ -30,20 +30,20 @@ Books include shipping. The "debt after" column starts from about 451 (after the
 | Month (cart date) | Order | Books | Allowance | Debt after |
 |---|---|---|---|---|
 | Dec 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) + Walt's: *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 119.88 | 150 | 436 |
-| Jan 24 | Walt's: **Thor Epic 10** (44.99, out of print, secures it) + **Extremis** (12.79, pre-order), plus 12 shipping | 69.78 | 150 | 371 |
-| Feb 24 | nothing (pay-down month) | 0.00 | 150 | 236 |
-| Mar 24 | Walt's: **Daredevil Omnibus 3** (105) | 117.00 | 150 | 218 |
-| Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 150 | 233 |
-| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) | 44.00 | 150 | 142 |
-| Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 150 | 202 |
-| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 262 |
-| Aug 24 | Amazon.es: **Dragon Seed** (24.90) | 24.90 | 64 | 237 |
-| Sep 24 | Walt's: ***Venom* (2025) Vol 1** (16.99) + **Strange Epic 12** (44.99), plus 12 shipping | 73.98 | 64 | 262 |
+| Jan 24 | Walt's: **Daredevil Omnibus 3** (105) + **Extremis** (12.79, pre-order), plus 12 shipping | 129.79 | 150 | 431 |
+| Feb 24 | Walt's: **Thor Epic 10** (44.99, out of print, secured ahead) + ***Venom* (2025) Vol 1** (16.99), plus 12 shipping | 73.98 | 150 | 370 |
+| Mar 24 | nothing (pay-down month) | 0.00 | 150 | 235 |
+| Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 150 | 250 |
+| May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) | 44.00 | 150 | 159 |
+| Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 150 | 219 |
+| Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 279 |
+| Aug 24 | Amazon.es: **Dragon Seed** (24.90) | 24.90 | 64 | 254 |
+| Sep 24 | Walt's: **Strange Epic 12** (44.99), plus 12 shipping | 56.99 | 64 | 262 |
 | Oct 24 | nothing | 0.00 | 64 | 213 |
 | Nov 24 | Walt's: **Spider-Man Omnibus 4** (149) + **Epic 9** (36.99), free shipping | 185.99 | 150 | 264 |
 | Dec 24, 2027 | nothing | 0.00 | 64 | 215 |
 
-**What changed in v10 (2026-12-19):** Strange pauses after Epic 5 until **Epic 6 (Sep 2027)**, which collects everything in Masterworks 10 plus #52-57, so **Masterworks 10 and 11 leave the plan** (about 150 saved). Thor takes the slot: **Omnibus 4 moves to December** (the Vinted copy can sell) and **Thor Epic 10** (out of print at Walt's) is secured in January. Strange Epics 9 to 12 stay in the plan as books secured ahead. **Not counted yet:** the Q3 2027 pre-orders (Strange Epic 6, Spider-Man Epic 14, maybe Thor Epic 14) have no prices; they are charged when ordered, about July, and will add to the debt.
+**What changed in v10 (2026-12-19):** Strange pauses after Epic 5 until **Epic 6 (Sep 2027)**, which collects everything in Masterworks 10 plus #52-57, so **Masterworks 10 and 11 leave the plan** (about 150 saved). Thor takes the slot: **Omnibus 4 moves to December** (the Vinted copy can sell) and **Thor Epic 10** (out of print at Walt's) is secured in February. **No line gets books two months running** (decided 2026-12-19): December Thor and Iron Man, January Daredevil and Iron Man, February Thor (secured ahead) and Venom. Strange Epics 9 to 12 stay in the plan as books secured ahead. **Not counted yet:** the Q3 2027 pre-orders (Strange Epic 6, Spider-Man Epic 14, maybe Thor Epic 14) have no prices; they are charged when ordered, about July, and will add to the debt.
 
 **What the smaller allowance changes** (against v8):
 - **Armor Wars moves up to July**, into the Daredevil order: it is secured while the allowance is still 150 and the pair ships free.
@@ -65,6 +65,19 @@ Prices are not out yet. Decide when the solicitations and pre-orders open (about
 | Aug | Daredevil Modern Era Epic 7, Fantastic Four Epic 27, ASM Modern Era Epic 5 | Parked lines or modern; not planned. |
 
 **Decided 2026-12-19:** Strange waits for Epic 6; Masterworks 10 and 11 are not bought.
+
+## Secret Wars, both read by December 2027 (you and your girlfriend, after *Doomsday*)
+Walt's, 2026-12-19: almost everything is out of stock.
+- **2015 (Hickman), the core story, #1-9:** Secret Wars TP 28.99 (out of stock); Hickman omnibus out of print (149-225). Look on Vinted and Amazon for the TP. The four Battleworld omnibuses (Vol 4 releases Feb 9, 2027, 112.99) are tie-ins: optional.
+- **1984 (Shooter), the original, where the black suit comes from:** the Archive Edition (gallery size) is 94.99 in stock; the omnibus is out of print (149). Look for a TPB or a used omnibus.
+- Plan: **gift money first; otherwise the December 2027 birthday and Christmas cart** (outside the allowance).
+
+## Other things worth checking (not only Epics)
+- **Walt's Nick & Dent (C2)** copies: the same book with a damaged corner, much cheaper (Battleworld Omnibus 1 was 75 instead of 112.99).
+- **Premier Collections** (about 13-15): short key arcs cheap (Extremis, Gorr, Civil War). They go out of print fast.
+- **Omnibus reprints** and Walt's pre-order discounts (about 15-25% off until FOC): watch the solicitations two months ahead, as with the Q3 Epics.
+- **Vinted alerts** for the expensive out-of-print books: Spider-Man Omnibus 4 (149 at Walt's), Thor Omnibus 5, Daredevil Epic 8, FF Epic 2.
+- Moon Knight by MacKay omnibus reprint (July 2027): noted, only if you want Moon Knight again.
 
 ## By line: what is bought, in reading order
 | Line | Needs, in order | Bought |
