@@ -25,3 +25,40 @@ The site's "start here" order jumps ahead (Iron Man from a few Tales of Suspense
 ## Order added 2026-11-06
 - **Thor Son of Asgard** goes before Thor Omnibus 4 in the reading order (about 13 with shipping, bought now if you want it before the December cart).
 - The site's own route for each line is compared with your Epics in [[Reading Orders Check]].
+
+## Re-checked 2026-12-19 on comicbookreadingorders.com: extras placed inside the classic runs
+Read from the Iron Man, Thor, Doctor Strange, Spider-Man, Daredevil and Avengers pages. "New" means not in the vault before today; the rest were already listed above or have notes. Prices not checked.
+
+**Iron Man**
+- *Enter the Mandarin* #1-6 (2007), after Tales of Suspense #50: already listed. A flashback; can be read any time.
+- *The Iron Age* #1-2 (1998), after Iron Man #283: already listed.
+- **New:** *Iron Man: Hypervelocity* #1-6 (2007), after Iron Man Vol. 3 #30 (the Heroes Return era, past your Epics).
+- Then Extremis (Invincible Iron Man 2005 #1-6, planned) and the *Civil War* event (read).
+
+**Thor**
+- *Thor: Son of Asgard* #1-12 (2004), at the start: already listed.
+- **New:** *Marvel Graphic Novel* #33 (*I, Whom the Gods Would Destroy*, 1988), after Thor #301.
+- *Balder the Brave* #1-4, after Thor #362: in the announced **Thor Epic 14** (Aug 2027).
+- The *Blood and Thunder* event, after Thor #382.
+- **New:** *Thor: Godstorm* #1-3 (2001), *Loki* #1-4 (2004) and *Thor: Blood Oath* #1-6 (2005), after Thor Vol. 2 #85. *Blood Oath* has a note in Hercules.
+
+**Doctor Strange**
+- *Season One* (2012), after Strange Tales #115: has a note.
+- **New:** *Defenders* #1-7, after Marvel Premiere #8; the *Avengers/Defenders War*, after Marvel Premiere #14; *Defenders* #20-41 with Giant-Size #3-5 and Annual #1, after Doctor Strange #9. These are in Defenders collections, not in Strange's Epics.
+- *Marvel Graphic Novel* #23 (*Into Shamballa*) and *Strange Tales* (1987) #1-19, after Doctor Strange #81. **Masterworks 11 had these** (with #74-81); now that it is out of the plan, they wait for **Strange Epic 7** (not announced).
+- *Marvel Graphic Novel* #49 (*Triumph and Torment*): in your Epic 8.
+
+**Spider-Man**
+- *Untold Tales of Spider-Man* #1-25, woven between Amazing #6 and #23: already listed. You are past that point, so it is now a side read.
+- **New:** *Peter Parker, The Spectacular Spider-Man* #107-110 (*The Death of Jean DeWolff*, 1985), after Amazing #279; it is on the Daredevil page too.
+- **New:** *Marvel Graphic Novel* #22 (*Hooky*), and *Spider-Man Versus Wolverine* #1 (1987), after Amazing #279.
+- The *Kraven's Last Hunt* event, then *Marvel Graphic Novel* #46 and #63, after Annual #21.
+- **New:** *Spider-Man: Blue* #1-6 (2002, a Gwen Stacy flashback), placed after Amazing #508.
+
+**Daredevil**
+- *The Man Without Fear* #1-5 (1993, Miller's origin) and *Battlin' Jack Murdock* (read), at the start: already listed.
+- **New:** *Daredevil: Season One* (2012) and *Fantastic Four* #39, after Daredevil #1.
+- **New:** *Spectacular Spider-Man* #107-110 and *Marvel Graphic Novel* #24 (*Love and War*), after Daredevil #219.
+- **New:** *Daredevil/Spider-Man* #1-4 (2001), after Daredevil #304.
+
+**Avengers:** the page lists events only from the 1970s *Avengers/Defenders War* and then from *Disassembled* (2004) on, so it gives no classic events beyond that one. *Secret Wars* (2015) is on it; the 1984 *Secret Wars* is not.
