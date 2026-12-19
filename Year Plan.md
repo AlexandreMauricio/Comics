@@ -30,16 +30,16 @@ Books include shipping. The "debt after" column starts from about 451 (after the
 | Month (cart date) | Order | Books | Allowance | Debt after |
 |---|---|---|---|---|
 | Dec 24 | **Thor Omnibus 4**, Vinted (74.20 + shipping, about 79) + Walt's: *Iron Man* (2024) **Vol 1** (15.29) and **Vol 2** (13.59), plus 12 shipping | 119.88 | 150 | 436 |
-| Jan 24 | Walt's: **Daredevil Omnibus 3** (105) + **Extremis** (12.79, pre-order), plus 12 shipping + single: ***Avengers* (2026) #1** (7.19, Walt's) | 136.98 | 150 | 438 |
-| Feb 24 | Walt's: **Thor Epic 10** (44.99, out of print, secured ahead) + ***Venom* (2025) Vol 1** (16.99), plus 12 shipping | 73.98 | 150 | 377 |
-| Mar 24 | Walt's: **Spider-Man Epic 9** (36.99, secured ahead of Omnibus 4) + *Thor: Gorr the God Butcher* Premier (12.79), plus 12 shipping + single: ***Venom* (2026) #2** (about 6, price to check) | 67.78 | 150 | 310 |
+| Jan 24 | Walt's: **Daredevil Omnibus 3** (105) + **Extremis** (12.79, pre-order), plus 12 shipping + single: ***Avengers* (2026) #1** (7.19, Walt's) + ***Venom* (2026) #2** (5.99, Walt's) | 142.97 | 150 | 444 |
+| Feb 24 | Walt's: **Thor Epic 10** (44.99, out of print, secured ahead) + ***Venom* (2025) Vol 1** (16.99), plus 12 shipping | 73.98 | 150 | 383 |
+| Mar 24 | Walt's: **Spider-Man Epic 9** (36.99, secured ahead of Omnibus 4) + *Thor: Gorr the God Butcher* Premier (12.79), plus 12 shipping | 61.78 | 150 | 310 |
 | Apr 24 | Cheap-Comics: **Daredevil Epic 8** (75) + **Strange Epics 9** (30) **and 11** (24.90), the three that only Cheap-Comics has | 149.90 | 150 | 325 |
 | May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18, out May 4) + Amazon UK: ***Brand New Day* Vol 2** (about 26 with shipping) + ***Secret Wars* (1984) Marvel Renown** (#1-12, out Apr 13; price not out, about 15-20 by the Armor Wars Renown) | 64.00 | 150 | 254 |
 | Jun 24 | Cheap-Comics: **Thor Epics 7** (60) **and 8** (75) + **Strange Epic 10** (40) | 195.00 | 150 | 314 |
 | Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100), free shipping | 194.99 | 150 | 374 |
-| Aug 24 | Amazon.es: **Dragon Seed** (24.90) + singles: **Duggan *Invincible Iron Man* #14-15** (Vinted or eBay, about 4-5 each) | 34.61 | 64 | 359 |
+| Aug 24 | Amazon.es: **Dragon Seed** (24.90) + singles: **Duggan *Invincible Iron Man* #14-15** (eBay UK seller hamsterklf76 has #14 at £6.09; about 7 each, plus about £12 shipping; ask for combined shipping) | 34.61 | 64 | 359 |
 | Sep 24 | Walt's: **Strange Epic 12** (44.99), plus 12 shipping | 56.99 | 64 | 367 |
-| Oct 24 | **Secret Wars (2015) TP** (Walt's list 28.99, out of stock there: Vinted or Amazon, price to check) + singles: **Duggan #16-18** (Vinted or eBay, about 5 each; #16 the hardest) | 43.99 | 64 | 362 |
+| Oct 24 | **Secret Wars (2015) TP** (Walt's list 28.99, out of stock there: Vinted or Amazon, price to check) + singles: **Duggan #16-18** (same eBay UK seller has #16 £7.32 and #17 £6.09; #15 and #18 not found in Europe yet) | 43.99 | 64 | 362 |
 | Nov 24 | Walt's: **Spider-Man Omnibus 4** (149), plus 12 shipping | 161.00 | 150 | 388 |
 | Dec 24, 2027 | nothing from the allowance (birthday and Christmas cart, outside it, if any) | 0.00 | 64 | 339 |
 
@@ -88,7 +88,8 @@ Walt's, 2026-12-19: almost everything is out of stock.
 | Premier Collections coming | Extremis (planned), *Kraven's Last Hunt* (you have the Epic), Gorr (planned), *X-Men: E is for Extinction* | Nothing new needed. |
 
 ## Singles (added in v11)
-- **In the plan:** *Avengers* (2026) #1 (Jan), *Venom* (2026) #2 (Mar), Duggan #14-15 (Aug) and #16-18 (Oct). Duggan Vol 3 (*Iron & Diamonds*, #13-20) is out of print at Walt's (last copy 29.90, gone) and so are the #14-18 singles: Vinted or eBay.
+- **Where singles come from (checked 2026-12-19):** Walt's (cheapest for current issues, rides in the Walt's orders); **Kingpin Books** (Portugal, current singles 6.49, free shipping from 50); **eBay UK** for back issues (seller hamsterklf76: Duggan #13, #14, #16, #17, #19, #20 at £6.09-7.32; about £12 shipping; UK imports may add VAT); Vinted had only variants. Cheap-Comics blocks automated checks: look yourself. Duggan Vol 3 TP: only a 178 'Royal Edition' on eBay.de.
+- **In the plan:** *Avengers* (2026) #1 and *Venom* (2026) #2 (Jan, Walt's), Duggan #14-15 (Aug) and #16-18 (Oct). Duggan Vol 3 (*Iron & Diamonds*, #13-20) is out of print at Walt's (last copy 29.90, gone) and so are the #14-18 singles: Vinted or eBay.
 - **New #1s in the January and February 2027 solicitations** (comicreleases.com), for your interests: ***Avengers: Incursions* #1** (Jan; the Incursions are what lead to *Secret Wars* 2015), *Magneto: End of Days* #1 (of 8, Bendis, Feb), *Challenges of Doom: Magneto* #1 (Jan), *Spider-Man Noir* #1 (of 5, Feb), *Spider-Punk* #1 (Jan). Not planned; trial #1 only at FOC price.
 - **Secret Wars (2015) facsimile editions** of #1 (Jan) and #2 (Feb) are coming: a way to get the 2015 story issue by issue if the TP stays out of stock.
 - Running series you follow: *Iron Man* (2026) #14-17 (Jan-Feb; wait for the TPs), *Avengers* (2026) #3-4, *Venom* #4-5, Thor #805-806, Daredevil #11-12.
