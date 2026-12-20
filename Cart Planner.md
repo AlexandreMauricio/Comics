@@ -27,6 +27,8 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 | reading | Thor | 0 | [[Thor Epic 06 - Into the Dark Nebula]] | wanted | 50 | Cheap-Comics | 0 | low - Fallback if Omnibus 4 on Vinted is gone: Cheap-Comics Epics 6 (50) and 7 (60) |
 | reading | Thor | 0 | [[The Mighty Thor Omnibus Vol 4]] | planned | 74.2 | Vinted | 0 | high - Gone from Walt's (2026-11-11); one copy on Vinted at 74.20 plus shipping (2026-11-12). Buy as soon as you decide. |
 | reading | Thor | 0 | [[Thor Gorr the God Butcher Premier Collection]] | wanted | 12.79 | Walt's | 0 |  |
+| reading | X-Men | 0 | [[XM Epic 05 - Second Genesis]] | wanted | 125 | Cheap-Comics | 0 |  |
+| reading | X-Men | 0 | [[The Uncanny X-Men Omnibus Vol 1]] | wanted | 368.2 | Vinted | 0 |  |
 | reading | Spider-Man | 2 | [[The Amazing Spider-Man Omnibus Vol 4]] | wanted | 149 | Walt's | 0 | medium - Only route to Epic 8, 115 at Walt's |
 | reading | Spider-Man | 2 | [[SM Epic 08 - Man-Wolf at Midnight]] | wanted | 115 | Walt's | 0 |  |
 | reading | Iron Man | 7 | [[Iron Man Armor Wars Omnibus]] | wanted | 100 | Walt's | 0 | medium - On sale 78.99, check real stock |

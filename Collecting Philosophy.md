@@ -20,6 +20,7 @@ TPB is the default; singles only to test a new run, as a cover trophy, or as a b
 - **Iron Man is line #1.** Strange is #2. Modern books are palate cleansers and matter little; they only ride along when they cost nothing extra.
 - **Nothing is dropped.** The plan may run over the allowance and be paid back later (decided 2026-11-07); only timing moves.
 - **Securing a book matters more than when the money leaves.** Paying early for a last copy, an out-of-print book or a pre-order price is fine.
+- **Don't wait for Epic reprints** (2026-12-20): the 2027 Epic list so far has only new volumes. For an out-of-print Epic, look for an omnibus, a Premier or Renown edition, or a used copy.
 - **Group orders to save shipping.** Walt's charges 12 under 150 (it was 9 until Oct 2026) and ships free from 150, Cheap-Comics is a flat 20 and needs three books, Amazon.es is free with Prime. Pre-orders that release within about two months of each other go in one order.
 - **New modern runs:** trial singles (#1, #2) only on the FOC pre-order, otherwise wait for the first TPB. **Exception (2026-11-09):** if you liked a book, its follow-up (#2, then the TPB) can be bought as it comes. About 20 a month of the 150 is kept free for these follow-ups.
 
