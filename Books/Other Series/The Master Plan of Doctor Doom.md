@@ -16,7 +16,7 @@ editions: ["Jun 28, 2017", "Apr 6, 2021"]
 isbn: ["978-1302904357", "978-1302928285"]
 price_seen: 125
 store: "Cheap-Comics"
-price_note: "Too expensive. Looking at alternatives (see FF Omnibus 2)."
+price_note: "Too expensive. Use Mighty Marvel Masterworks Vols 3 and 4 instead (see the Fantastic Four page)."
 seq: 2
 purpose: "reading"
 missing_before: 0
@@ -34,7 +34,7 @@ tags: ["comics", "line/fantastic-four"]
 
 ## Status
 - **wanted**
-- Too expensive. Looking at alternatives (see FF Omnibus 2).
+- Too expensive. Use Mighty Marvel Masterworks Vols 3 and 4 instead (see the Fantastic Four page).
 
 ## Check / look up
 - [Goodreads 9781302904357](https://www.goodreads.com/search?q=9781302904357) · [Google 9781302904357](https://www.google.com/search?q=9781302904357)

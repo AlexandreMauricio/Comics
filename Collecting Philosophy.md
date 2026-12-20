@@ -42,4 +42,5 @@ TPB is the default; singles only to test a new run, as a cover trophy, or as a b
 - You first wanted to read all of Marvel; space and money cut it to a rotation of five: **Iron Man, Thor, Doctor Strange, Daredevil, Spider-Man**. Venom (maybe) and Avengers go along with it.
 - **Someday, not lines:** X-Men; Moon Knight again (the first Epic was mostly guest appearances, which cooled you on him); Ghost Rider, Luke Cage, Iron Fist, Carnage.
 - **The debt has to keep going down:** a book that raises the year-end debt needs another one to leave.
-- **Proposed, not decided:** one curiosity at a time, one cheap self-contained book, never a new line while there is debt.
+- **Guest slot (decided 2026-12-20):** one curiosity at a time, one self-contained book, up to about 15-20, in a light month or with gift money. It never opens a line by itself. Claude suggests guests from what you read and like.
+- **Guest list:** first suggestion *The Visions* (Tom King, Vision 2015 #1-12, Walt's Premier 12.79, in stock). Later: *Immortal Hulk* TP Vol 1 (modern Hulk as the lead; sold out at Walt's, 29.90), *Moon Knight by Lemire and Smallwood* (28.99, in stock).
