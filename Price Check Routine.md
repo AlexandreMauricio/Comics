@@ -17,9 +17,11 @@ type: routine
 1. **Go through every line in full** (Series/*.md): next read, books owned ahead, gaps, and the formats that cover each gap (Epic, omnibus, Masterworks, Premier, Renown, TP), comparing issue lists.
 - Every book with a `cart:` tag in the next 3 months: still in stock, same price.
 - Every **out-of-print** gap in the lines: any new copy or reprint.
+- **Quarterly pre-orders, before the FOC:** November for Jan-Mar, February for Apr-Jun, May for Jul-Sep, August for Oct-Dec. In those months read the "Recent and upcoming releases" lists on Wikipedia (Marvel Epic Collection, Marvel Omnibus) and compare them with every line.
 - New solicitations (comicreleases.com): Epics, omnibuses, Premier, Renown, #1s.
 - **Revise the Year Plan:** swap books whose price or stock changed, keep the rotation (no line two months running, no empty month), recompute the debt, and tell the user what changed and why.
 - Record results in `Year Plan.md` under a dated "check" section and in the book notes' `price_seen`.
 
 ## Log
 - 2026-12-19: first full check (Walt's, Cheap-Comics, Vinted, eBay, Kingpin).
+- 2026-12-20: Wikipedia upcoming releases to September 2027.

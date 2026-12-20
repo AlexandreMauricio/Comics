@@ -12,7 +12,7 @@ pages: "172"
 release_date: "2026-05-05"
 price_seen: 26
 store: "Amazon UK"
-cart: "2027-05"
+cart: "2027-06"
 budget: "monthly"
 price_note: "Amazon UK, about 26 with shipping (user's figure, 2026-12-06). Listed for 5 May 2026, 172 pages. Follows Brand New Day Vol 1 (owned). No Vol 3 date found yet."
 order: 2002

@@ -3,7 +3,7 @@ line: "Thor"
 type: "Omnibus"
 number: 5
 title: "The Mighty Thor Omnibus Vol 5"
-cart: ""
+cart: "2027-03"
 urgency_reason: "Out of stock at Walt's (checked 2026-12-06); not in the plan"
 status: "oop"
 read: false

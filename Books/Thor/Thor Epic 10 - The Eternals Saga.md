@@ -4,7 +4,7 @@ type: "Epic Collection"
 number: 10
 title: "The Eternals Saga"
 status: "wanted"
-cart: "2027-02"
+cart: ""
 read: false
 years: "1979-1980"
 issues: "Thor #281-302, Annual #8; material from Marvel Treasury Edition #24, 26"

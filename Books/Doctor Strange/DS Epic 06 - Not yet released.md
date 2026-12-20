@@ -3,6 +3,7 @@ line: "Doctor Strange"
 type: "Epic Collection"
 number: 6
 title: "Into the Dark Dimension"
+cart: "2027-05"
 status: "unreleased"
 read: false
 era: "Secret Wars"
