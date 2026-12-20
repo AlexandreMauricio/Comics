@@ -1,13 +1,13 @@
 # Fantastic Four
 
-Read Epic 1. Parked, but Epic 2 has a cheap way round (see below).
+Read Epic 1. Parked until Epic 2 turns up at a good price.
 
 ## Why I read it
 Fantastic Four is Marvel's first family and the start of the Silver Age. It was suggested as a good fit for your taste because Reed Richards is the closest thing to Tony Stark's tech-genius side, and Doctor Doom (Reed's enemy, and Iron Man's and Strange's) ties it to your top three.
 
 ## Plan and status
 
-- Epic 1 read and liked. Epic 2 (*The Master Plan of Doctor Doom*) costs 125 at Cheap-Comics, but the same issues exist in cheap small paperbacks (table below), so the line can go on slowly with gift money. Ties to Doom and *Secret Wars*. FF Epic 27 announced (Aug 2027), not planned.
+- Epic 1 read and liked. Epic 2 (*The Master Plan of Doctor Doom*) costs 125 at Cheap-Comics, but the same issues exist in cheap small paperbacks (table below), but Masterworks Vol 4 is hard to find, so the line waits for a find. Ties to Doom and *Secret Wars*. FF Epic 27 announced (Aug 2027), not planned.
 
 ### How to read Epic 2 without Epic 2 (found 2026-12-20)
 Epic 2 is #19-32 and Annuals #1-2 (125 at Cheap-Comics). All of it exists in other books:
@@ -20,6 +20,8 @@ Epic 2 is #19-32 and Annuals #1-2 (125 at Cheap-Comics). All of it exists in oth
 | Essential Vol 2 (black and white) | #21-40 | Vinted 14.34 |
 | Marvel Masterworks Vol 3 / Vol 4 (hardcovers) | #21-30 / #31-40 and Annual #2 | Cheap-Comics 39.50 (sale) / Vinted 26.95 |
 | Omnibus 1 | #1-30, Annual #1 | Vinted 89.95 (2005 edition); repeats Epic 1 |
+
+**Decided 2026-12-20:** not going on for now; you couldn't find Masterworks Vol 4. Only a real find brings it back, such as Epic 2 on Vinted at a sane price (checked monthly).
 
 **Best route:** Vols 3 and 4, about 30, then **Epic 3** *The Coming of Galactus* (#33-51, Vinted 35.35 + 4.99, English). Vol 2 only if you want #19-20.
 
