@@ -33,4 +33,12 @@ You tried them a few times and got bored with the original five and Magneto's ea
 - **Natural start that skips them:** *Giant-Size X-Men* #1 (1975) and Claremont's run (the new team: Storm, Wolverine, Colossus, Nightcrawler), up to *Dark Phoenix*. In Epics: X-Men Epic Collection Vol. 5 *Second Genesis* onward (out of print at Walt's, last copy 65, gone, 2026-12-19); later Epics such as *Mutant Massacre* (Vol. 14, 44.99) are in stock.
 - **Modern start:** *House of X / Powers of X* (Hickman, 2019).
 - **comicbookreadingorders.com X-Men page (read 2026-12-19):** it offers three alternate starting points: *Giant-Size X-Men* #1, *Mutant Massacre*, and Morrison's *New X-Men* #114. From the 1960s it keeps only Uncanny #1-4, #10-16, #28-50 and #54-66 (plus the later *First Class* retro series). From *Giant-Size* #1 it runs Claremont almost unbroken, Uncanny #94-279: Phoenix (#101), Dark Phoenix (#129-137), Days of Future Past (#141-142), *God Loves, Man Kills* (Marvel Graphic Novel #5). Then the events (*Mutant Massacre*, *Fall of the Mutants*, *Inferno*, *X-Tinction Agenda*), *Excalibur*, Morrison's *New X-Men* #114-154, Whedon's *Astonishing X-Men* (2004-08), and the Krakoa era.
-- Not planned; prices not checked.
+- **What collects *Giant-Size X-Men* #1 (checked 2026-12-20; contents from crushingkrisis.com and Walt's):**
+  - Epic 5 *Second Genesis* (#1, Uncanny #94-110): Walt's 65, sold out; Cheap-Comics 125 (2026-12-19).
+  - Masterworks Uncanny Vol 1 (#1, #94-100): Walt's 67.50 in stock. Vol 2 (#101-110): 67.50 in stock.
+  - Uncanny X-Men Omnibus Vol 1: Vinted 368.20 (2006 edition).
+  - *Giant-Size X-Men: Tribute to Wein & Cockrum* TP (a 2020 redraw plus the 1975 original): Walt's 24.99 in stock.
+  - Essential Vol 1 (black and white, #94-119): not seen on Vinted; Vol 2 (#120-144) 18.50 there.
+- ***Giant-Size X-Men* #2 can be skipped:** it only reprints X-Men #57-59 (1969, the original team).
+- **Next Epics:** 6 *Proteus* (#111-128) 89 and 7 *The Fate of the Phoenix* (#129-143) 59, both sold out at Walt's.
+- Not planned. Wait for a reprint of Epics 5-7.
