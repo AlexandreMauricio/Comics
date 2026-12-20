@@ -56,3 +56,4 @@ Short impressions per book. Add a rating (1-10) when known. Newest last.
 - Iron Man (2026) Vol 1: finished, loved it (2026-12-19); wants Vol 2 when it is out. Iron Man stays my #1, he's my guy.
 - Doctor Strange Master of the Mystic Arts Vol 1: read. Thor Omnibus 3: read (Epic 5 is its end). I read by Epic-sized chunks, so an omnibus can sit half-read (as Daredevil Omnibus 2 does until there is enough for Epic 4).
 - 2026-12-18: saw *Avengers: Doomsday* with my girlfriend. Thor with the Odinforce gave me a big Thor itch; Thor and Strange are now competing for 2nd place. It ended with Battleworld and God Emperor Doom, so we both want Secret Wars (probably the more recent one, 2015) before the film next year.
+- Brand New Day Vol 1: halfway through (2026-12-20). Hasn't pulled me in yet; such a small book and still not finished.

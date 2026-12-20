@@ -28,7 +28,7 @@ tags: ["comics", "line/spider-man"]
 **Collects:** Amazing Spider-Man (1999) #546-551; Free Comic Book Day 2007: Amazing Spider-Man #1; Venom Super-Special (1995) #1.
 
 ## Status
-- **owned**, not read. Bought on Fnac for 25 on a whim ("saw it was cool").
+- **owned**, reading, about halfway (2026-12-20). Bought on Fnac for 25 on a whim ("saw it was cool").
 - Follows *One More Day*; Peter's new status quo.
 - It is a **modern Spider-Man book**, so it fills Spider-Man's slot in the [[Reading Rotation]] while the classic Spider-Man waits for Omnibus 4 (rounds 3 to 5).
 

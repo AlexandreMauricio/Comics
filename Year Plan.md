@@ -35,7 +35,7 @@ Books include shipping. The "debt after" column starts from about 451 (after the
 | Mar 24 | Cheap-Comics: **Thor Omnibus 5** (95) + **Avengers Epic 2** (35, sale) + **Thor Epic 12** *Runequest* (35, sale), plus 20 | 185.00 | 150 | 394 | Thor: Omnibus 5 needed by April-May; only copy in stock. Avengers next read. Runequest is the cheap third book (if the sale has ended, swap it). |
 | Apr 24 | Vinted: **Daredevil by Miller & Janson Omnibus** (110.95; check photos) | 110.95 | 150 | 370 | Daredevil after Omnibus 3; replaces Epic 8 (175). |
 | May 24 | Amazon: ***Iron Man (2026)* Vol 2** (about 18) + ***Secret Wars* (1984) Renown** (about 20) + Walt's Q3 pre-order: **Strange Epic 6** (about 39.50 before FOC, out Sep), plus 12 | 89.50 | 150 | 324 | Iron Man Vol 2. Secret Wars with your girlfriend. Strange: ordered with the July-September quarter, to get the pre-order price. |
-| Jun 24 | Amazon UK: ***Brand New Day* Vol 2** (about 26) | 26.00 | 150 | 215 | Light month to pay debt. Spider-Man modern. |
+| Jun 24 | Amazon UK: ***Brand New Day* Vol 2** (about 26) | 26.00 | 150 | 215 | Light month to pay debt. Spider-Man modern. **Conditional:** Vol 1 wasn't pulling you in at the halfway point (Dec 20); decide once it is finished. Without it, the debt ends 26 lower. |
 | Jul 24 | Walt's: **Daredevil Omnibus 4** (94.99) + **Iron Man Armor Wars omnibus** (100) | 194.99 | 150 | 275 | Daredevil next read; Iron Man classic. Free shipping. First month to cut if the Iron Man game pre-order is charged. |
 | Aug 24 | Amazon.es: **Dragon Seed** (24.90) | 24.90 | 64 | 251 | Iron Man. |
 | Sep 24 | Amazon: *Thor: Gorr the God Butcher* Premier (about 15) | 15.00 | 64 | 217 | Modern Thor, cheap month. Strange Epic 6 (ordered in May) arrives and restarts the line. |
