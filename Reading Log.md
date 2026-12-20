@@ -12,7 +12,14 @@ Short impressions per book. Add a rating (1-10) when known. Newest last.
 - Epic 7 (Ten Rings to Rule the World): loved it, devoured in 2 days (2026-10-03). Amazing stories and art; Madame Masque and Sitwell appear, characters I didn't know I missed.
 - Epic 8 (Demon in a Bottle): finished 2026-10-19, "so good"; wants Epic 9 right away. No score yet.
 - Invincible Iron Man (2022) Vol 2, The Wedding of Tony Stark and Emma Frost (#7-12) and #13: read 2026-10-11, "loving it". 8/10 for both Vol 2 and #13.
-- Iron Man (2026) Vol 1, A New Nightmare (#1-6): finished about 2026-11-09, "loved it". No score yet. Wants more: either singles #7 onward or Vol 2 on May 4, 2027.
+- Iron Man (2026) Vol 1, A New Nightmare (#1-6): finished about 2026-11-09, "loved it". **8/10** ("maybe", given 2026-12-20). Wants more: either singles #7 onward or Vol 2 on May 4, 2027. Discussed 2026-12-20:
+  - Opening: totally fell for it, thought it was Tony's origin again with nice newer art, then turned the page: "Wtf, AIM? Madame Masque?" Feels Tony is unique, but Adam Ware shows that trauma also pushes people forward.
+  - Madame Masque: the same character, but she has changed a lot towards Tony since her father died. Feels both pity and fear.
+  - Adam Ware's turn: a bit forced. Guess: he will blame Tony for abandoning him, when Tony thought he was dead.
+  - The group watching Tony: curious, it feels like the Illuminati (doesn't know much about them in the comics). Liked that both sides distrust each other and then realise someone steered them both; not even Osborn knows how Tony's armor got there. Theory: the masked person is behind it all.
+  - Tech: the hoverbike was a bit too much. The Hulk bunker workshop was a cool detail, robot doubles are nothing new, the new armor looks very cool.
+  - Tony: prefers the classic one who plays the playboy to hide that he is Iron Man, like Bruce Wayne.
+  - #6 with Spider-Man: really liked the break; the bagel panels were so funny they sent a photo to their girlfriend.
 
 ## Doctor Strange
 - Epic 1: loved it.

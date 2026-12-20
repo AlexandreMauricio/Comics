@@ -10,6 +10,7 @@ next_read: false
 reading_started: 2026-11-06
 status: "owned"
 read: true
+my_rating: 8
 budget: "monthly"
 issues: "Iron Man (2026) #1-6"
 release_date: "2026-10-27"
