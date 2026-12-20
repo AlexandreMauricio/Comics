@@ -37,3 +37,9 @@ TPB is the default; singles only to test a new run, as a cover trophy, or as a b
 - Roll-over of unspent allowance: **undecided**. Ask before relying on it.
 - Don't buy filler for free shipping, except a modern book you want anyway.
 - Don't buy mediocre singles just because they're singles.
+
+## Rotation and curiosities (2026-12-20)
+- You first wanted to read all of Marvel; space and money cut it to a rotation of five: **Iron Man, Thor, Doctor Strange, Daredevil, Spider-Man**. Venom (maybe) and Avengers go along with it.
+- **Someday, not lines:** X-Men; Moon Knight again (the first Epic was mostly guest appearances, which cooled you on him); Ghost Rider, Luke Cage, Iron Fist, Carnage.
+- **The debt has to keep going down:** a book that raises the year-end debt needs another one to leave.
+- **Proposed, not decided:** one curiosity at a time, one cheap self-contained book, never a new line while there is debt.

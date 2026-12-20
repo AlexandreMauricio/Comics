@@ -86,7 +86,7 @@ Strange Epic 6 therefore moves from September to **May**. *Gorr* fills September
 **Upcoming releases checked on Wikipedia (Epic and Omnibus pages), 2026-12-20. Relevant and not already ordered or planned:**
 | Release | Book | Verdict |
 |---|---|---|
-| Jun 22, 2027 | **Avengers by Jonathan Hickman Omnibus Vol 1**, reprint (Avengers #1-23, New Avengers #1-12, *Infinity*) | Walt's pre-order 83.99. The incursions story that ends in *Secret Wars* (2015). Wanted only if the debt allows; Vol 2 is 94.99 in stock at Walt's. Decide by February. |
+| Jun 22, 2027 | **Avengers by Jonathan Hickman Omnibus Vol 1**, reprint (Avengers #1-23, New Avengers #1-12, *Infinity*) | Walt's pre-order 83.99. The incursions story that ends in *Secret Wars* (2015). **Not bought** (decided 2026-12-20: the debt has to keep going down). Vol 2 is 94.99 at Walt's. |
 | Sep 2027 | Spider-Man Epic 14 (#242-258) | Decide in May, with Strange Epic 6 (no extra shipping). |
 | Jun 1, 2027 | Amazing Spider-Man Omnibus 8 (#224-251) | Walt's 94.99. Overlaps Epics 13 and 14: skip. |
 | Aug 2027 | Thor Epic 14 (#357-366) | Far ahead: decide in May. |
