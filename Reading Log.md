@@ -10,7 +10,7 @@ Short impressions per book. Add a rating (1-10) when known. Newest last.
 - Epic 6: not bad, not amazing. Mandarin dies, Tony improves the armor/mask for explosions, Jack Frost returns under another name.
 - Invincible Iron Man (2022) Vol 1, Demon in the Armor: 8/10 (finished 2026-10). A poor Tony living in a warehouse was a surprise. The new villain (Feilong, from Duggan's X-Men) and how he took over Stark Unlimited intrigued me, and the Iron Man Sentinels look dreadful in a good way.
 - Epic 7 (Ten Rings to Rule the World): loved it, devoured in 2 days (2026-10-03). Amazing stories and art; Madame Masque and Sitwell appear, characters I didn't know I missed.
-- Epic 8 (Demon in a Bottle): finished 2026-10-19, "so good"; wants Epic 9 right away. No score yet.
+- Epic 8 (Demon in a Bottle): finished 2026-10-19, "so good"; wants Epic 9 right away. "Aí foi épico" (2026-12-20). Likes both the secret-identity Tony and the public one: "Tony é Tony". No score yet.
 - Invincible Iron Man (2022) Vol 2, The Wedding of Tony Stark and Emma Frost (#7-12) and #13: read 2026-10-11, "loving it". 8/10 for both Vol 2 and #13.
 - Iron Man (2026) Vol 1, A New Nightmare (#1-6): finished about 2026-11-09, "loved it". **8/10** ("maybe", given 2026-12-20). Wants more: either singles #7 onward or Vol 2 on May 4, 2027. Discussed 2026-12-20:
   - Opening: totally fell for it, thought it was Tony's origin again with nice newer art, then turned the page: "Wtf, AIM? Madame Masque?" Feels Tony is unique, but Adam Ware shows that trauma also pushes people forward.
