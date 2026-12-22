@@ -17,6 +17,8 @@ Rewritten **2026-11-10** around one idea: **all five lines move at the same pace
 | **Spider-Man** | Epic 6 (Omnibus 3), then Epic 7 | waits for Omnibus 4 (2028, or a light month) |
 | **Daredevil** | waiting for Omnibus 3 | Epics 4 and 5 from the January cart, 6 and 7 from the July cart |
 
+**Next (user, 2026-12-22):** Thor Epic 6 when Omnibus 4 arrives, then Spider-Man Epic 6, to keep rotating.
+
 Hickman: Fantastic Four from the March cart, Avengers from July ([[Road to Secret Wars]]).
 
 ## If you read faster
