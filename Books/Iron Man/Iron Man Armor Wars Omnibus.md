@@ -11,9 +11,9 @@ pages: "680 (Wikipedia; retailers say 768)"
 release_date: "13 Jan 2026"
 editions: ["13 Jan 2026"]
 isbn: ["9781302966065"]
-price_seen: 100
+price_seen: 125
 store: "Walt's"
-price_note: "Walt's 100 (Mark Bright cover); the 78.99 copy is gone (checked 2026-12-06)"
+price_note: "Mark Bright cover: Walt's 125 (was 100 on 2026-12-06), Cheap-Comics 85 in stock (2026-12-22)"
 urgency: "medium"
 urgency_reason: "On sale 78.99, check real stock"
 seq: 13.5
