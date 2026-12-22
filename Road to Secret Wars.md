@@ -34,7 +34,7 @@ Prices and stock seen 2026-12-22. Vinted prices include the Vinted fee, not ship
 ## Decided 2026-12-22 (in the Year Plan, v14)
 | Cart | Book | Cost |
 |---|---|---|
-| Dec 24 | Avengers by Hickman Omnibus 1, pre-order | 83.99 + 12 |
+| Dec 24 | Avengers by Hickman Omnibus 1, pre-order (Walt's FOC **Jan 6**, Archonia Jan 11) | 83.99 + 12 |
 | Feb 24 | Avengers by Hickman Omnibus 2 and *Secret Wars* (1984) | 94.99 + about 20 |
 | Mar 24 | Fantastic Four by Hickman Complete Collection 1 | 29.99 |
 | As soon as in stock, October at the latest | *Secret Wars* (2015) | 12.79 to 29 |

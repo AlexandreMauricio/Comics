@@ -14,7 +14,7 @@ budget: "monthly"
 order: 1201
 seq: 1201
 purpose: "modern"
-line_note: "Pre-order; cutoff about Jan 11, 2027."
+line_note: "Pre-order; Walt's FOC Jan 6, 2027 (83.99, list 125)."
 source: "Store pages and conversation (2026-12-22)"
 verified: false
 tags: ["comics", "line/avengers"]
