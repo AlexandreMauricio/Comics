@@ -50,7 +50,7 @@ So the Venom Epics that are worth buying are the ones that are not Spidey comics
 | [[Carnage Epic 03 - The Monster Inside\|Epic 3: The Monster Inside]] | parked | - | - | 1 of 17 issues is in your Spider-Man Epics. |
 | [[King in Black Omnibus\|King in Black Omnibus]] | wanted | - | - | - |
 | [[Venom Epic 04 - The Madness\|Epic 4: The Madness]] | parked | - | - | All its own series (0 issues in your Spider-Man Epics). |
-| [[Venom War Omnibus Carlos Gomez DM\|Venom War Omnibus Carlos Gomez DM]] | incoming | 78.99 paid | Walt's | releases Dec 22, 2026 |
+| [[Venom War Omnibus Carlos Gomez DM\|Venom War Omnibus Carlos Gomez DM]] | incoming | 78.99 paid | Walt's | - |
 | [[Venom Epic 05 - Carnage Unleashed\|Epic 5: Carnage Unleashed]] | parked | - | - | 4 of 19 issues are in Spider-Man Epic 27; mostly its own minis. |
 | [[Venom Epic 06 - Planet of the Symbiotes\|Epic 6: Planet of the Symbiotes]] | parked | - | - | All its own series (0 issues in your Spider-Man Epics). |
 | [[Venom Epic 07 - The Hunger\|Epic 7: The Hunger]] | parked | - | - | All its own series (0 issues in your Spider-Man Epics). |
