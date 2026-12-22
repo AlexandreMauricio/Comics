@@ -83,13 +83,14 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 | modern | Doctor Strange | 0 | [[Doctor Strange Vol 1 Journey Into Mystery]] | wanted | 24.99 | Walt's |  |  |
 | modern | Doctor Strange | 0 | [[Blood Hunt Omnibus]] | wanted | 113 | Walt's |  |  |
 | modern | Doctor Strange | 0 | [[One World Under Doom Omnibus]] | wanted | 113 | Walt's |  |  |
+| modern | Fantastic Four | 0 | [[Fantastic Four by Hickman Complete Collection Vol 1]] | planned | 29.99 | Cheap-Comics |  |  |
 | modern | Fantastic Four | 0 | [[Fantastic Four Omnibus Vol 2]] | wanted |  |  |  |  |
 | modern | Fantastic Four | 0 | [[FF Omnibus 1]] | wanted |  |  |  |  |
 | modern | Venom | 0 | [[Friendly Neighborhood Mary Jane 1]] | wanted |  | Walt's |  |  |
 | modern | Venom | 0 | [[Venom (2026) 2]] | wanted |  | Kingpin Books |  |  |
 | modern | Venom | 0 | [[Venom (2025) Vol 1 Behind the Masque]] | wanted | 17 | Walt's |  |  |
 | modern | Venom | 0 | [[Venom (2025) Vol 2]] | wanted |  | Walt's |  |  |
-| modern | Spider-Man | 2 | [[The Amazing Spider-Man Brand New Day Vol 2]] | planned | 26 | Amazon UK |  |  |
+| modern | Spider-Man | 2 | [[The Amazing Spider-Man Brand New Day Vol 2]] | wanted | 26 | Amazon UK |  |  |
 | modern | Iron Man | 7 | [[Invincible Iron Man by Gerry Duggan Vol 3 Iron and Diamonds]] | oop |  |  |  |  |
 | modern | Iron Man | 7 | [[Invincible Iron Man (2022) 14]] | wanted | 4.8 |  |  | low - eBay, slow hunt, 1-2 per month at most |
 | modern | Iron Man | 7 | [[Invincible Iron Man (2022) 15]] | wanted | 3.91 |  |  | low - eBay, slow hunt, 1-2 per month at most |
@@ -103,6 +104,10 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 | modern | Iron Man | 7 | [[Iron Man (2026) Vol 2]] | wanted |  | Amazon |  |  |
 | modern | Iron Man | 7 | [[IM Modern 07 - The Secret Origin of Tony Stark]] | wanted |  |  |  |  |
 | modern | Avengers |  | [[Avengers (2026) 1]] | wanted |  | Walt's |  |  |
+| modern | Avengers |  | [[Avengers by Jonathan Hickman Omnibus Vol 1]] | planned | 83.99 | Walt's |  |  |
+| modern | Avengers |  | [[Avengers by Jonathan Hickman Omnibus Vol 2]] | planned | 94.99 | Walt's |  |  |
+| modern | Secret Wars |  | [[Secret Wars (1984) Renown]] | planned | 20 | Walt's |  |  |
+| modern | Secret Wars |  | [[Secret Wars (2015)]] | planned | 28.99 | Walt's |  |  |
 | event | Venom | 0 | [[King in Black Omnibus]] | wanted |  |  |  |  |
 | event | Secret Wars |  | [[Marvel Super Heroes Secret Wars Omnibus]] | wanted |  |  |  |  |
 
@@ -116,8 +121,7 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 
 | Book | Store | Price | Purpose |
 |---|---|---|---|
-| [[Iron Man (2024) Vol 1 The Stark-Roxxon War]] | Walt's | 16.19 | modern |
-| [[Iron Man (2024) Vol 2 The Insurgent Iron Man]] | Walt's | 13.59 | modern |
+| [[Avengers by Jonathan Hickman Omnibus Vol 1]] | Walt's | 83.99 | modern |
 | [[The Mighty Thor Omnibus Vol 4]] | Vinted | 74.2 | reading |
 
-Subtotal of listed books: **103.98 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.
+Subtotal of listed books: **158.19 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.

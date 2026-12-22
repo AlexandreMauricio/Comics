@@ -31,19 +31,15 @@ Prices and stock seen 2026-12-22. Vinted prices include the Vinted fee, not ship
 
 **Deadline:** Archonia gives **Jan 11, 2027** as the order cutoff for Omnibus 1 (out Jun 22). The January cart (Jan 24) is too late. The 2023 printing now costs 249.50 at Cheap-Comics. (An earlier note here said the FOC was in March: that was a guess and wrong.)
 
-## Proposal (NOT decided, not in the Year Plan yet)
-| Cart | Change | Month total | Debt after (plan today) |
-|---|---|---|---|
-| Dec 24 | Thor Omnibus 4 + **Avengers Omnibus 1** pre-order; *Iron Man* (2024) Vols 1-2 move to January | 174.99 | 491 (436) |
-| Jan 24 | Daredevil Omnibus 3, Extremis, Incursions + *Iron Man* (2024) Vols 1-2 | 164.67 | 521 (437) |
-| Feb 24 | **Avengers Omnibus 2**; *Venom* and the singles move to June | 106.99 | 493 (344) |
-| Mar 24 | **FF by Hickman Complete Collection 1** (29.99) instead of Avengers Epic 2 (35) | 179.99 | 538 (394) |
-| Jun 24 | *Venom* (2025) Vol 1 and the singles instead of *Brand New Day* Vol 2 | 42.17 | 375 (215) |
-| Any month, October at the latest | *Secret Wars* (2015), as soon as the 12.79 or 28.99 book is back | 29 (already planned) | - |
-| Nov 24 | Spider-Man Omnibus 4 waits until 2028 | 0 | 222 (223) |
-| Dec 24, 2027 | - | 0 | **173 (174)** |
+## Decided 2026-12-22 (in the Year Plan, v14)
+| Cart | Book | Cost |
+|---|---|---|
+| Dec 24 | Avengers by Hickman Omnibus 1, pre-order | 83.99 + 12 |
+| Feb 24 | Avengers by Hickman Omnibus 2 and *Secret Wars* (1984) | 94.99 + about 20 |
+| Mar 24 | Fantastic Four by Hickman Complete Collection 1 | 29.99 |
+| As soon as in stock, October at the latest | *Secret Wars* (2015) | 12.79 to 29 |
 
-Same debt at the end of the year, but about 145 higher in the spring. Reading: FF April to June, Avengers July to November, *Secret Wars* just before the film.
+Reading: FF April to June, Avengers July to November (83 issues, 3-4 a week), *Secret Wars* just before the film. The rest of FF only if a find turns up.
 
 ## Links: essential blocks
 | Book | Collects | Price | Link |

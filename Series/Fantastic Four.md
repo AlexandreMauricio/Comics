@@ -62,6 +62,7 @@ Epic 2 is #19-32 and Annuals #1-2 (125 at Cheap-Comics). All of it exists in oth
 
 | Book | Status | Price | Where | Note |
 |---|---|---|---|---|
+| [[Fantastic Four by Hickman Complete Collection Vol 1\|Fantastic Four by Jonathan Hickman: The Complete Collection Vol. 1]] | planned | 29.99 seen | Cheap-Comics | Read before the Avengers omnibuses. |
 | [[FF Epic 27 - Heroes Return\|Heroes Return]] | parked | - | - | - |
 | [[FF Omnibus 1\|FF Omnibus 1]] | wanted | - | - | - |
 | [[Fantastic Four Omnibus Vol 2\|Fantastic Four Omnibus Vol 2]] | wanted | - | - | - |

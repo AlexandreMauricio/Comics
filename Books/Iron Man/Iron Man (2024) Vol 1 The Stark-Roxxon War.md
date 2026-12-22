@@ -3,7 +3,7 @@ line: "Iron Man"
 type: "TPB"
 edition: "IM2024 Vol 1"
 title: "Iron Man (2024) Vol 1 The Stark-Roxxon War"
-cart: "2026-12"
+cart: "2027-01"
 status: "planned"
 read: false
 modern: true

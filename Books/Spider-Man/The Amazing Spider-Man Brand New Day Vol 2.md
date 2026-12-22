@@ -3,7 +3,7 @@ line: "Spider-Man"
 type: "TPB"
 edition: "Panini Comics edition"
 title: "The Amazing Spider-Man: Brand New Day Vol. 2"
-status: "planned"
+status: "wanted"
 read: false
 modern: true
 years: "2008"
@@ -12,7 +12,7 @@ pages: "172"
 release_date: "2026-05-05"
 price_seen: 26
 store: "Amazon UK"
-cart: "2027-06"
+cart: ""
 budget: "monthly"
 price_note: "Amazon UK, about 26 with shipping (user's figure, 2026-12-06). Listed for 5 May 2026, 172 pages. Follows Brand New Day Vol 1 (owned). No Vol 3 date found yet."
 order: 2002
