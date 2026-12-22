@@ -3,7 +3,7 @@ line: "Iron Man"
 type: "TPB"
 edition: "IM2024 Vol 2"
 title: "Iron Man (2024) Vol 2 The Insurgent Iron Man"
-cart: "2027-01"
+cart: "2027-06"
 status: "planned"
 read: false
 modern: true
