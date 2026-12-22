@@ -50,6 +50,7 @@ Reorganised after the price check (Armor Wars 125 at Walt's, 85 at Cheap-Comics)
 - **[Daredevil by Miller & Janson Omnibus](https://www.vinted.pt/items/10850730175-omnibus-by-frank-miller-and-klaus-jason-daredevil-first-printing-2007-marvel)** (110.95) leaves 2027: it starts at #158, after Omnibus 4, which only arrives in July. Good use of gift money if it is still there.
 - **[Thor Epic 12, *Runequest*](https://www.cheap-comics.com/shop/thor-epic-collection-tp-runequest/)** (35, sale) leaves 2027: Thor #320, far ahead (Omnibus 5 ends at #266).
 - *Venom* and the singles to April; *Gorr* to June.
+- **Light months (June, September, November) are room, not gaps.** The user's first priority is reading each story from the start, in order, so they are filled, if at all, by the book a line needs next: Spider-Man Omnibus 4 (after Epic 7), Daredevil by Miller & Janson (after Omnibus 4), Thor after Omnibus 5. Decide in the monthly check from what was read; otherwise the month pays debt.
 - **Not in the total:** Spider-Man Epic 14 (May), the August and November pre-orders and the September find, up to about 40 each. All four used: about 184 at the end of the year.
 
 ## v14 (2026-12-22): the road to *Secret Wars* joins the plan
