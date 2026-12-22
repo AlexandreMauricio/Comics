@@ -21,6 +21,7 @@ This is the user's Obsidian vault for planning and tracking their **physical Mar
 - **Book finished:** `read: true`, `my_rating` only if the user gives a score (never invent one), move `next_read`, add a line to `Reading Log.md` in the user's own words, refresh.
 - **Talk about each finished book** (asked 2026-12-20): look up that book's key moments, then discuss two to four of them with open questions, to learn the user's taste. No spoilers beyond what they have read. Do it right after they finish; for books read long ago, ask one or two questions at most, since details fade. Record their opinions in the Reading Log in their own words and use them for recommendations and guests.
 - **Started or paused a book:** `reading_started`, and a line in the Reading Log.
+- **Keep the Year Plan stable** (user, 2026-12-22): change it only in the monthly check, following "How this plan changes" in it; park other ideas for that check.
 - After a change that moves money or order, update `Year Plan.md` (ledger, carts, the affected month) and set `cart` on the books.
 - Then **commit and push** every time (the user asked for pushes on every update). Commit messages are short and end with the attribution line given in the session context.
 

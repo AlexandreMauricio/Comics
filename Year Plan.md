@@ -43,6 +43,17 @@ Books include shipping. The "debt after" column starts from about 451 (after the
 | Nov 24 | **January-March 2028 pre-orders**: nothing announced yet | 0.00 | 150 | 83 | Pre-order room: up to 40 (not in the total). Otherwise the month pays debt. [Spider-Man Omnibus 4](https://waltscomicshop.com/products/the-amazing-spiderman-omnibus-vol-4-hc-new-printing) waits until 2028. |
 | Dec 24, 2027 | nothing from the allowance | 0.00 | 64 | 34 | Debt. |
 
+## How this plan changes (2026-12-22)
+The plan was changing too often, each time for a different reason. From now on:
+1. **Limits first:** debt ends 2027 well below 451 (now about 34, at most about 194 with extras) and never passes about 600. No book breaks this.
+2. **Inside the limits, reading:** each line's next whole Epic, Iron Man first.
+3. **Then everything else:** cheap finds, modern books, guests.
+- **Only the next cart is firm.** Later months are a draft.
+- **It changes once a month, in the check,** and only if a price or stock changed, a line is about to run out, or the money changed. Ideas in between go on a list for the next check.
+- **One in, one out:** a new book replaces another of about the same price.
+
+**Decided:** Armor Wars (March) and Dragon Seed (August) stay, even with Epic 16 five issues short. The routine keeps looking for a used Epic 16, and for #267-269 and #276-277.
+
 ## v16 (2026-12-22): a book only counts if it completes a whole Epic
 **The user reads classic lines one whole Epic at a time and does not start an Epic with issues missing.** Omnibuses are only the cheaper way to get there. Checked for every line with `python Tools/epic_coverage.py` (main series numbers, not annuals).
 | Line | Book | Whole Epics it gives | Left over |
