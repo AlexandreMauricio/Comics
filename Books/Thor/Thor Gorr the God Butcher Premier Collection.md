@@ -2,7 +2,7 @@
 line: "Thor"
 type: "Premier Collection"
 title: "Thor: Gorr the God Butcher Premier Collection"
-cart: "2027-09"
+cart: "2027-06"
 status: "wanted"
 read: false
 budget: "monthly"

@@ -35,7 +35,7 @@ As a developer, a kid from 2000 and a nerd who grew up with the MCU, the technol
 | [[IM Epic 11 - Duel of Iron\|Epic 11: Duel of Iron]] | owned | 49.5 paid | Cheap-Comics | - |
 | [[IM Epic 12 - Iron Monger\|Epic 12: Iron Monger]] | incoming | 39.5 paid | Walt's | releases Mar 9, 2027; Pre-order in December (Q1 2027 quarterly slot) |
 | [[IM Epic 13 - Stark Wars\|Epic 13: Stark Wars]] | owned | 45 paid | Walt's | - |
-| [[Iron Man Armor Wars Omnibus\|Iron Man Armor Wars Omnibus]] | wanted | 125 seen | Walt's | On sale 78.99, check real stock |
+| [[Iron Man Armor Wars Omnibus\|Iron Man Armor Wars Omnibus]] | wanted | 85 seen | Cheap-Comics | On sale 78.99, check real stock |
 | [[IM Epic 14 - Return of the Ghost\|Epic 14: Return of the Ghost]] | owned | 33.35 paid | Vinted | 33.35 with shipping included (Vinted). |
 | [[IM Epic 15 - Doom\|Epic 15: Doom]] | owned | 39.9 paid | Walt's | Arrived 2026-10-09. |
 | [[IM Epic 16 - War Games\|Epic 16: War Games]] | oop | - | - | Covered by the Armor Wars Omnibus |

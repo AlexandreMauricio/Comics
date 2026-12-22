@@ -3,7 +3,7 @@ line: "Thor"
 type: "Epic Collection"
 number: 12
 title: "Runequest"
-cart: "2027-03"
+cart: ""
 status: "wanted"
 read: false
 years: "1982-1983"

@@ -3,7 +3,7 @@ line: "Iron Man"
 type: "Omnibus"
 edition: "Armor Wars"
 title: "Iron Man Armor Wars Omnibus"
-cart: "2027-07"
+cart: "2027-03"
 status: "wanted"
 read: false
 issues: "Iron Man #219-232, #258-266; Iron Man & the Armor Wars #1-4; Iron Man #258.1-258.4"
@@ -11,8 +11,8 @@ pages: "680 (Wikipedia; retailers say 768)"
 release_date: "13 Jan 2026"
 editions: ["13 Jan 2026"]
 isbn: ["9781302966065"]
-price_seen: 125
-store: "Walt's"
+price_seen: 85
+store: "Cheap-Comics"
 price_note: "Mark Bright cover: Walt's 125 (was 100 on 2026-12-06), Cheap-Comics 85 in stock (2026-12-22)"
 urgency: "medium"
 urgency_reason: "On sale 78.99, check real stock"

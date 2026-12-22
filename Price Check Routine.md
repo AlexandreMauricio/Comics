@@ -22,9 +22,12 @@ type: routine
 - **[[Road to Secret Wars]]:** recheck its links, first of all *Secret Wars* (2015) in stock. Always save the links of what you find.
 - **Vinted finds for parked lines:** Fantastic Four Epic 2, X-Men Epic 5 and Uncanny X-Men Omnibus 1.
 - New solicitations (comicreleases.com): Epics, omnibuses, Premier, Renown, #1s.
+- **Compare every planned book across all the shops**, not only the one in the plan: still there, cheaper elsewhere, shipping included.
+- **Goal of every revision (2026-12-22):** the debt goes down over the year while every line keeps something to read. A cheaper find is not a reason to spend more: first move out what is not read soon. Compare the debt at the end of the year **and** its peak, before and after.
 - **Revise the Year Plan:** swap books whose price or stock changed, keep the rotation (no line two months running, no empty month), recompute the debt, and tell the user what changed and why.
 - Record results in `Year Plan.md` under a dated "check" section and in the book notes' `price_seen`.
 
 ## Log
 - 2026-12-19: first full check (Walt's, Cheap-Comics, Vinted, eBay, Kingpin).
 - 2026-12-20: Wikipedia upcoming releases to September 2027.
+- 2026-12-22: Armor Wars 125 at Walt's, 85 at Cheap-Comics; Year Plan v15.
