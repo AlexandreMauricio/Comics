@@ -24,7 +24,7 @@ goodreads_checked: "2026-09-29"
 goodreads_sample: "low (under 30 ratings)"
 seq: 24
 purpose: "future"
-missing_before: 18
+missing_before: 17
 price_seen: 44.99
 store: "Walt's"
 line_note: "OOP / Limited Supply , also seen at cheap-comics 39.99"

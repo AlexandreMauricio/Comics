@@ -25,7 +25,7 @@ goodreads_checked: "2026-09-29"
 goodreads_sample: "low (under 30 ratings)"
 seq: 10
 purpose: "future"
-missing_before: 4
+missing_before: 3
 price_seen: 44.99
 store: "Walt's"
 line_note: "34.99€ at cheap comics"

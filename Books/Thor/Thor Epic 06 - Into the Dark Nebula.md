@@ -4,7 +4,7 @@ type: "Epic Collection"
 number: 6
 title: "Into the Dark Nebula"
 cart: ""
-status: "wanted"
+status: "incoming"
 read: false
 years: "1972-1973"
 issues: "Thor #195-216"
@@ -29,8 +29,7 @@ goodreads_checked: "2026-09-29"
 urgency: "low"
 urgency_reason: "Fallback if Omnibus 4 on Vinted is gone: Cheap-Comics Epics 6 (50) and 7 (60)"
 seq: 6
-purpose: "reading"
-missing_before: 0
+covered_via: ["[[The Mighty Thor Omnibus Vol 4]]"]
 source: "Epics.xlsx Thor Ranking tab only (no Main Page data for Thor), cross-checked with Wikipedia Marvel Epic Collection (2026-09-29)"
 wikipedia_checked: "2026-09-29"
 verified: true

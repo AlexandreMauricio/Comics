@@ -24,7 +24,7 @@ goodreads_checked: "2026-09-29"
 goodreads_sample: "low (under 30 ratings)"
 seq: 25
 purpose: "future"
-missing_before: 19
+missing_before: 18
 price_seen: 44.99
 regular_price: 54.99
 store: "Walt's"

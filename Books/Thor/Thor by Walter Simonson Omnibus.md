@@ -11,7 +11,7 @@ release_date: "12 Jun 2024"
 editions: ["16 Mar 2011", "17 Oct 2017", "12 Jun 2024"]
 seq: 13.5
 purpose: "future"
-missing_before: 7
+missing_before: 6
 covers_partial: ["[[Thor Epic 13 - The Surtur War]]"]
 price_seen: 125.0
 store: "Walt's"

@@ -24,7 +24,7 @@ goodreads_votes: 45
 goodreads_checked: "2026-09-29"
 seq: 12
 purpose: "future"
-missing_before: 6
+missing_before: 5
 price_seen: 39.99
 store: "Cheap-Comics"
 line_note: "OOP"

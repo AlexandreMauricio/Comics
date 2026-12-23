@@ -23,7 +23,7 @@ goodreads_votes: 56
 goodreads_checked: "2026-09-29"
 seq: 19
 purpose: "future"
-missing_before: 13
+missing_before: 12
 price_seen: 44.99
 store: "Walt's"
 line_note: "OOP, also seen at cheap-comics 35.99 and 59.50 editions"

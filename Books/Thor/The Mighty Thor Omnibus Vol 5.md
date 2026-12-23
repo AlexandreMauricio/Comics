@@ -14,8 +14,8 @@ editions: ["9 Sep 2025"]
 isbn: ["9781302962470"]
 covers: ["[[Thor Epic 08 - War of the Gods]]"]
 seq: 7.5
-purpose: "security"
-missing_before: 1
+purpose: "reading"
+missing_before: 0
 covers_partial: ["[[Thor Epic 07 - Ulik Unchained]]", "[[Thor Epic 09 - Even an Immortal Can Die]]"]
 price_seen: 104.99
 store: "Walt's"

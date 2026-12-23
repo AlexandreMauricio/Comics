@@ -25,7 +25,7 @@ goodreads_votes: 33
 goodreads_checked: "2026-09-29"
 seq: 9
 purpose: "future"
-missing_before: 3
+missing_before: 2
 price_seen: 49.99
 store: "Walt's"
 line_note: "1 in stock at walt's, 75€ seen at cheap-comics"

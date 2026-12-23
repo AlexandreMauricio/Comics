@@ -25,7 +25,7 @@ goodreads_checked: "2026-09-29"
 goodreads_sample: "low (under 30 ratings)"
 seq: 13
 purpose: "future"
-missing_before: 7
+missing_before: 6
 coverage_gaps: "#356"
 price_seen: 149.5
 store: "Cheap-Comics"
