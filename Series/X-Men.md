@@ -11,7 +11,8 @@ Always been curious about them. Tried a few times and got bored with the origina
   - **[[The Uncanny X-Men Omnibus Vol 1]]** (#94-131): 368 on Vinted (2006 edition). Covers Epics 5 and 6.
 - **After that:** Omnibuses 1, 2 and 3 equal Epics 5 to 10 (#94-175). Omnibus 2 is 126.70 on Vinted and follows Omnibus 1 exactly.
 - **Don't wait for a reprint** (your view, 2026-12-20): the 2027 Epic releases listed so far are all new volumes. Reprints did still happen in 2026 (X-Men Epics 2, 20 and 21), so the monthly check looks, but the plan does not count on one.
-- **Buy trigger:** a good Vinted price for Epic 5 or Omnibus 1, once the debt allows a new line.
+- **New best start (2026-12-23): [[Uncanny X-Men All-New, All-Different (Marvel Brick 1)]]**, about 43, out Jul 20, 2027. It replaces the hunt for Epic 5 and Omnibus 1.
+- **Buy trigger:** the user's decision when Walt's lists the Brick (monthly check).
 
 ## Formats and reading order
 - **Modern start:** *House of X / Powers of X* (Hickman, 2019).
@@ -31,6 +32,7 @@ Always been curious about them. Tried a few times and got bored with the origina
 
 | Book | Status | Price | Where | Note |
 |---|---|---|---|---|
+| [[Uncanny X-Men All-New, All-Different (Marvel Brick 1)\|Uncanny X-Men: All-New, All-Different [Marvel Brick 1]]] | unreleased | 43 seen | Walt's | releases Jul 20, 2027; Guess: list 60 dollars; the Spider-Man Brick is 42.99 at Walt's (2026-12-23). |
 | [[XM Epic 05 - Second Genesis\|Epic 5: Second Genesis]] | wanted | 125 seen | Cheap-Comics | Starting point. Walt's 65, sold out. |
 | [[The Uncanny X-Men Omnibus Vol 1\|The Uncanny X-Men Omnibus Vol 1]] | wanted | 368.2 seen | Vinted | Vinted copy is the 2006 edition. Covers Epics 5 and 6. |
 | [[XM Epic 06 - Proteus\|Epic 6: Proteus]] | parked | 89 seen | Walt's | Sold out at Walt's. |
