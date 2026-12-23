@@ -102,7 +102,6 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 | modern | Iron Man | 7 | [[Iron Man (2026) Vol 2]] | wanted |  | Amazon |  |  |
 | modern | Iron Man | 7 | [[IM Modern 07 - The Secret Origin of Tony Stark]] | wanted |  |  |  |  |
 | modern | Avengers |  | [[Avengers (2026) 1]] | wanted |  | Walt's |  |  |
-| modern | Avengers |  | [[Avengers by Jonathan Hickman Omnibus Vol 1]] | planned | 83.99 | Walt's |  |  |
 | modern | Avengers |  | [[Avengers by Jonathan Hickman Omnibus Vol 2]] | planned | 94.99 | Walt's |  |  |
 | modern | Secret Wars |  | [[Secret Wars (1984) Renown]] | planned | 20 | Walt's |  |  |
 | modern | Secret Wars |  | [[Secret Wars (2015)]] | planned | 28.99 | Walt's |  |  |
@@ -119,7 +118,7 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 
 | Book | Store | Price | Purpose |
 |---|---|---|---|
-| [[Avengers by Jonathan Hickman Omnibus Vol 1]] | Walt's | 83.99 | modern |
+| [[Avengers by Jonathan Hickman Omnibus Vol 1]] | Walt's | 83.99 |  |
 | [[The Mighty Thor Omnibus Vol 4]] | Vinted | 77.95 |  |
 
 Subtotal of listed books: **161.94 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.
