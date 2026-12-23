@@ -27,7 +27,7 @@ tags: ["comics", "line/daredevil"]
 **Collects:** Daredevil #158-191 (paperback, 6.6 x 10.2 inches).
 
 ## Why
-- **With Omnibus 4 (#120-158) it gives Epic 8 whole** (#155-176), including #162, which the Miller & Janson omnibus lacks. Only short extras are missing: material from *What If* #28 and *Bizarre Adventures* #28; neither is on the comicbookreadingorders.com Daredevil page.
+- **With Omnibus 4 (#120-158) it gives Epic 8 whole** (#155-176), including #162, which the Miller & Janson omnibus lacks. Only short extras are missing: material from *What If* #28 and *Bizarre Adventures* #28; neither is on the comicbookreadingorders.com Daredevil page nor on the Continuity Guide, which also skips #155-162.
 - Repeats Epic 9 (#177-193, ordered) except #192-193, so Epic 9 is still needed.
 - Replaces the Vinted Miller omnibus (110.95) and Epic 8 as the plan for this gap.
 

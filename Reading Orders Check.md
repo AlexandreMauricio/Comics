@@ -123,6 +123,8 @@ The site's route covers Epics 1-4 (your Omnibus 1-3), then **jumps from Epic 5 s
 
 
 ## Daredevil
+**Continuity Guide (COGU), checked 2026-12-23** ([chapter 3](https://www.continuityguide.net/kangwar), [4](https://www.continuityguide.net/phoenixsaga), [5](https://www.continuityguide.net/secretwars80s)): #90-101, 103-115, 118, 120-128, 131-138, 146-154, 163-164, 168-192. It skips #155-162 and #165-167, *What If* #28 and *Bizarre Adventures* #28.
+
 The site's route **skips #1-157 entirely** (your Epics 1-7 and Omnibus 2, 3 and 4) and starts at #158, which is the Miller era (Epic 8 and the Miller omnibus), then Epic 9, parts of Epics 10 and 12, the Nocenti omnibuses, Epics 13 and 14.
 - **Why it matters:** Daredevil Omnibus 3 (105) and 4 (95) are about 200 for books the site skips, and your scores are falling (8, 7, 6). The books the site treats as core are **Epic 8 and the Miller omnibus**, and I have no price for either.
 - **Checked 2026-11-06:** Epic 8 (*To Dare The Devil*) is **sold out at Walt's** and **75 at Cheap-Comics** (plus 20 shipping); the **Miller omnibus is not findable anywhere**. So Epic 8 at Cheap-Comics is the only route to the Miller era, and it is the book to secure.
