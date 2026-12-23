@@ -7,7 +7,7 @@ price_note: "Vinted, 77.95 with shipping. New, still sealed."
 status: "incoming"
 price_paid: 77.95
 ordered: 2026-12-23
-budget_month: "2026-11"
+budget_month: "2026-12"
 cover_note: "Thor #222 cover, Gil Kane (Direct Market)"
 read: false
 budget: "monthly"
@@ -20,7 +20,7 @@ store: "Vinted"
 covers: ["[[Thor Epic 06 - Into the Dark Nebula]]"]
 urgency: ""
 urgency_reason: ""
-cart: ""
+cart: "2026-12"
 seq: 6.5
 covers_partial: ["[[Thor Epic 07 - Ulik Unchained]]"]
 source: "Wikipedia Marvel Omnibus (2026-09-29) + conversation"

@@ -12,7 +12,7 @@ Books 83.99 + shipping about 9 = **about 92.99** against about 150 (-57.01). Che
 
 ## Spent in the November budget (Nov 24 - Dec 23)
 
-**221.45** on 5 book(s) against about 150, 71.45 over. Shipping and supplies are extra (see [[Purchase Log]]); quarterly pre-orders (charged at order time) are not in this sum and other hobbies count against the month. Details: [[Spending.base|Spending]].
+**143.5** on 4 book(s) against about 150, 6.5 left. Shipping and supplies are extra (see [[Purchase Log]]); quarterly pre-orders (charged at order time) are not in this sum and other hobbies count against the month. Details: [[Spending.base|Spending]].
 
 ## On the way
 
