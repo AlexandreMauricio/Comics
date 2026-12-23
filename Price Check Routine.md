@@ -20,7 +20,7 @@ type: routine
 - **Quarterly pre-orders, before the FOC:** November for Jan-Mar, February for Apr-Jun, May for Jul-Sep, August for Oct-Dec. In those months read the "Recent and upcoming releases" lists on Wikipedia (Marvel Epic Collection, Marvel Omnibus) and compare them with every line.
 - **Pre-order cutoffs:** check those of the next two quarters; a cutoff can come before the quarterly cart (Avengers Omnibus 1 did).
 - **[[Road to Secret Wars]]:** recheck its links, first of all *Secret Wars* (2015) in stock. Always save the links of what you find.
-- **Marvel Bricks** (new cheap paperback format): compare each one with the gaps. First: Daredevil *The Assassin Elektra*, its price and FOC, **every check from January** (the user wants to pre-order it; tell them as soon as Walt's lists it). Also *Uncanny X-Men* Brick 1 (ISBN 9781302973568, not decided).
+- **Marvel Bricks** (new cheap paperback format): compare each one with the gaps. First: Daredevil *The Assassin Elektra*, its price and FOC, **every check from January** (the user wants to pre-order it; tell them as soon as Walt's lists it). Also *Uncanny X-Men* Brick 1 (ISBN 9781302973568): only note price and stock; the user decides after trying the Daredevil Brick.
 - **Iron Man Epic 16, *War Games*** (used, English), or the singles #267-269 and #276-277. If Epic 16 turns up before Armor Wars and Dragon Seed are bought, it replaces both.
 - **Vinted finds for parked lines:** Fantastic Four Epic 2, X-Men Epic 5 and Uncanny X-Men Omnibus 1.
 - New solicitations (comicreleases.com): Epics, omnibuses, Premier, Renown, #1s.
