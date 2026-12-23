@@ -27,6 +27,7 @@ He isn't that special to me, but I've always liked lawyer shows, and a normal la
 | [[Daredevil Omnibus Vol 4\|Daredevil Omnibus Vol 4]] | wanted | 94.99 seen | Walt's | Just released, discounted 95 vs 125 |
 | [[DD Epic 07 - The Concrete Jungle\|Epic 7: The Concrete Jungle]] | wanted | - | - | Covered by the planned DD Omnibus 4 (#120-158) |
 | [[DD Epic 08 - To Dare The Devil\|Epic 8: To Dare The Devil]] | wanted | 75 seen | Cheap-Comics | Sold out at Walt's; 75 at Cheap-Comics; the Miller omnibus cannot be found |
+| [[Daredevil The Assassin Elektra (Marvel Brick)\|Daredevil: The Assassin Elektra [Marvel Brick]]] | unreleased | 43 seen | Walt's | releases Aug 3, 2027; Guess: list 60 dollars; the Spider-Man Brick is 42.99 at Walt's (2026-12-23). |
 | [[Daredevil by Frank Miller and Klaus Janson Omnibus\|Daredevil by Frank Miller and Klaus Janson Omnibus]] | wanted | - | - | Vinted 110.95, English, no dust jacket, worn corners (2026-12-22). |
 | [[DD Epic 09 - Resurrection\|Epic 9: Resurrection]] | incoming | 39.5 paid | Walt's | - |
 | [[DD Epic 10 - Redemption\|Epic 10: Redemption]] | incoming | 39.5 paid | Walt's | releases Mar 9, 2027; Walt's pre-order #143053, 39.50 (regular 54.99). |

@@ -52,6 +52,9 @@ The plan was changing too often, each time for a different reason. From now on:
 - **It changes once a month, in the check,** and only if a price or stock changed, a line is about to run out, or the money changed. Ideas in between go on a list for the next check.
 - **One in, one out:** a new book replaces another of about the same price.
 
+**Ideas waiting for a monthly check:**
+- [[Daredevil The Assassin Elektra (Marvel Brick)]] (about 43, out Aug 3, 2027): the best way to Daredevil Epic 8. **Watch its FOC from February on: it may close before the May cart.** Natural place: the May Walt's order with Strange Epic 6. It would use the room kept for Spider-Man Epic 14, or add about 43 to the debt.
+
 **Decided:** Armor Wars (March) and Dragon Seed (August) stay, even with Epic 16 five issues short. The routine keeps looking for a used Epic 16, and for #267-269 and #276-277.
 
 ## v16 (2026-12-22): a book only counts if it completes a whole Epic

@@ -42,7 +42,7 @@ for folder, names in LINES.items():
         if not n: continue
         row = (b, n, prop(t, "status"), prop(t, "read"), prop(t, "cart"))
         if re.match(r"\w+ Epic \d+", b): epics.append(row)
-        elif re.search(r"Omnibus|Masterworks|Armor Wars|Dragon Seed", b): books.append(row)
+        elif re.search(r"Omnibus|Brick|Masterworks|Armor Wars|Dragon Seed", b): books.append(row)
     if not books: continue
     print(f"\n== {folder}")
     for b, n, st, rd, ca in sorted(books, key=lambda x: min(x[1])):

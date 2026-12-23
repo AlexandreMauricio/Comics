@@ -27,7 +27,7 @@ ai_acquisition: "Buy ASAP"
 ai_reason: "Frank Miller's rise. Daredevil becomes the character we know today."
 ai_source: "ChatGPT/Gemini (unverified)"
 milestone: "yes (per ChatGPT)"
-covered_by: ["[[Daredevil Omnibus Vol 4]]", "[[Daredevil by Frank Miller and Klaus Janson Omnibus]]"]
+covered_by: ["[[Daredevil Omnibus Vol 4]]", "[[Daredevil by Frank Miller and Klaus Janson Omnibus]]", "[[Daredevil The Assassin Elektra (Marvel Brick)]]"]
 goodreads_rating: 4.37
 goodreads_votes: 43
 goodreads_checked: "2026-09-29"
