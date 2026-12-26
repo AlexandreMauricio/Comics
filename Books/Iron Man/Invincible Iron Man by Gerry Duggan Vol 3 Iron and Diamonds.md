@@ -26,6 +26,7 @@ tags: ["comics", "line/iron-man"]
 ## Status
 - **oop**
 - Wanted: it replaces hunting singles #14-18 (#16 has never been seen). Owned as singles: #13, #19, #20.
+- The user once offered 50 on Vinted for this volume alone, from a set of all three listed at 50; the seller only sold the set. So 50 is what it was worth to them. If a set turns up again, consider it: Vols 1-2 would be duplicates to resell.
 
 ## Check / look up
 - [Goodreads 9781302957094](https://www.goodreads.com/search?q=9781302957094) · [Google 9781302957094](https://www.google.com/search?q=9781302957094)
