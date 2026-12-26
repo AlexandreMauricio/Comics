@@ -59,8 +59,8 @@ The plan was changing too often, each time for a different reason. From now on:
 - **In-between books (user, 2026-12-26):** cheap early-years stories to read between Epics. No gift money this year, so they come out of the allowance: **at most one a month, in light months**, fitted at a monthly check. Prices are Vinted, seen 2026-12-26, all in English:
   - [*Avengers: Season One*](https://www.vinted.pt/items/7325627616-marvel-avengers-season-one): 7.00 + 3.59 shipping.
   - [*Iron Man: Enter the Mandarin* TPB](https://www.vinted.pt/items/6685404563-iron-man-enter-the-mandarin-trade-paperback-marvel-comics): 9.10 + shipping (not seen). Cheaper than the 15.40 singles.
-  - [*Iron Man: The Iron Age* #1-2](https://www.vinted.pt/items/5088125917-iron-man-iron-age-1-2-miniserie-completa): 5.95 + 4.99 shipping. Cheaper than the 15.40 copy.
-  - *Thor: Son of Asgard*: the [8.58 copy](https://www.vinted.pt/items/8276411183-thor-son-of-asgard-tpb) has the ISBN of the UK *Worthy*, probably **only #7-12**. Look for one book with #1-12 (ISBN 9780785141563), or ask the seller.
+  - *Iron Man: The Iron Age* #1-2 (1998, Busiek, golden helmet covers): [15.40 copy](https://www.vinted.pt/items/5644482424-iron-man-the-iron-age-books-1-2), both issues in the photos; or [11.20 copy](https://www.vinted.pt/items/3933780913-iron-man-the-iron-age-vo), says 1-2 but the photo shows only #1: ask first. Plus shipping. **Not** the 5.95 listing (5088125917): Italian Panini edition of a different, later *Iron Age* story.
+  - *Thor: Son of Asgard*: the [8.58 copy](https://www.vinted.pt/items/8276411183-thor-son-of-asgard-tpb) is the UK pocketbook *Worthy*: the **second half (#7-12)**, confirmed by the back cover, plus old *Tales of Asgard* and a Thor vs Hulk story. Skip it unless the first half (*The Warriors Teen*, ISBN 9781846531392) turns up. Better: one book with #1-12 (ISBN 9780785141563), not on Vinted on 2026-12-26.
 
 **Decided:** Armor Wars (March) and Dragon Seed (August) stay, even with Epic 16 five issues short. The routine keeps looking for a used Epic 16, and for #267-269 and #276-277.
 
@@ -194,8 +194,8 @@ Strange Epic 6 therefore moves from September to **May**. *Gorr* fills September
 | Book | Where, price | Verdict |
 |---|---|---|
 | Thor Omnibus 4 | Vinted 74.20, still listed | **Buy now** (December cart). |
-| *Thor: Son of Asgard* TPB | Vinted 8.58 | In-between book; this copy is probably only #7-12. |
-| *Iron Man: The Iron Age* #1-2 | Vinted 5.95 | In-between book. |
+| *Thor: Son of Asgard* TPB | Vinted 8.58 | In-between book; this copy is only #7-12. |
+| *Iron Man: The Iron Age* #1-2 | Vinted 11.20-15.40 | In-between book. |
 | *Iron Man: Enter the Mandarin* #1-6 | Vinted 9.10 (TPB) | In-between book. |
 | Doctor Strange by Aaron & Bachalo Omnibus | Vinted 79.45 (Walt's: out of print, 139) | Good price; modern Strange keeps the line moving during the pause. Not in the plan. |
 | Iron Man Modern Era Epics 3-6 | Vinted 203.61 (bundle, about new price) | Skip: Walt's has Vol 3 at 36.99 and Vol 6 at 40.99; only Vol 4 is out there. |
