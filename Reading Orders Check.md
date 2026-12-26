@@ -182,7 +182,137 @@ The site's route opens with the Amazing Spider-Man issues around the black costu
 - **Backs your Venom reading:** you started on the Cates run (*First Host*, *Absolute Carnage*), which the site treats as the core of the line. *Venom War* (Dec 8) and the new Venom #1 (2026) continue from it.
 - **Not in your books:** the Cates run in full (a *Venom by Donny Cates* omnibus exists; price unknown), *Venom: Space Knight*, Thunderbolts.
 
+## Continuity Guide (COGU), every line
+Read on 2026-12-26 from [chapters 1 to 10](https://www.continuityguide.net/assemble) (1961 to 1994), main series only: no Annuals, no crossovers. Chapters after 1994 were not read, so later Epics are not listed (Strange Epics 11 to 13 run past the part read). *Skipped* means the guide leaves it out, not that it is bad.
+
+### Iron Man
+**Route:** Tales of Suspense (1959) #39-40, 45-53, 56-57, 59-99; Iron Man (1968) #1-3, 6-19, 21-22, 33-37, 39-51, 55, 57-61, 63-71, 82-87, 95-108, 113-128, 137-139, 142-150, 162-173, 182, 187-192, 197-200, 219-221, 223-232, 237-244, 246-252, 254, 258-275, 278-291, 294-306
+
+| Epic | Status | On the guide | Skipped issues |
+|---|---|---|---|
+| IM Epic 01 - The Golden Avenger | owned, read | 27 of 34 | Tales of Suspense #41-44, 54-55, 58 |
+| IM Epic 02 - By Force of Arms | covered, read | 28 of 28 | none |
+| IM Epic 03 - The Man Who Killed Tony Stark | covered, read | 18 of 23 | Iron Man #4-5, 20, 23-24 |
+| IM Epic 04 - The Fury of the Firebrand | covered, read | 13 of 22 | Iron Man #25-32, 38 |
+| IM Epic 05 - Battle Royal | covered, read | 16 of 21 | Iron Man #52-54, 56, 62 |
+| IM Epic 06 - War of the Super Villains | owned, read | 10 of 24 | Iron Man #72-81, 88-91 |
+| IM Epic 07 - Ten Rings to Rule the World | owned, read | 16 of 23 | Iron Man #92-94, 109-112 |
+| IM Epic 08 - Demon in a Bottle | owned, read | 17 of 25 | Iron Man #129-136 |
+| IM Epic 10 - The Enemy Within | owned | 12 of 20 | Iron Man #158-161, 174-177 |
+| IM Epic 11 - Duel of Iron | owned | 7 of 18 | Iron Man #178-181, 183-186, 193-195 |
+| IM Epic 12 - Iron Monger | incoming | 4 of 19 | Iron Man #196, 201-214 |
+| IM Epic 13 - Stark Wars | owned | 13 of 18 | Iron Man #215-218, 222 |
+| IM Epic 14 - Return of the Ghost | owned | 8 of 12 | Iron Man #233-236 |
+| IM Epic 15 - Doom | owned | 8 of 13 | Iron Man #245, 253, 255-257 |
+| IM Epic 16 - War Games | oop | 18 of 20 | Iron Man #276-277 |
+| IM Epic 17 - War Machine | owned | 12 of 12 | none |
+| IM Epic 18 - The Return of Tony Stark | oop | 6 of 8 | Iron Man #292-293 |
+| IM Epic 19 - Crash & Burn | wanted | 9 of 9 | none |
+
+### Thor
+**Route:** Journey into Mystery (1952) #83-88, 90-93, 97-103, 105-108, 110-125; Thor (1966) #126-157, 159-170, 175-181, 184-203, 206-207, 210-245, 248-253, 255, 260-268, 274-278, 283-306, 311-313, 332-355, 357-369, 371-378, 381-382, 390-400, 402-414, 416-443, 445-459
+
+| Epic | Status | On the guide | Skipped issues |
+|---|---|---|---|
+| Thor Epic 01 - The God of Thunder | owned, read | 21 of 27 | Journey into Mystery #89, 94-96, 104, 109 |
+| Thor Epic 02 - When Titans Clash | covered, read | 21 of 21 | none |
+| Thor Epic 03 - The Wrath of Odin | covered, read | 23 of 23 | none |
+| Thor Epic 04 - To Wake the Mangog | covered, read | 16 of 21 | Thor #158, 171-174 |
+| Thor Epic 05 - The Fall of Asgard | covered, read | 18 of 20 | Thor #182-183 |
+| Thor Epic 06 - Into the Dark Nebula | incoming | 18 of 22 | Thor #204-205, 208-209 |
+| Thor Epic 07 - Ulik Unchained | partial | 25 of 25 | none |
+| Thor Epic 08 - War of the Gods | wanted | 11 of 18 | Thor #246-247, 254, 256-259 |
+| Thor Epic 09 - Even an Immortal Can Die | wanted | 14 of 21 | Thor #269-273, 279-280 |
+| Thor Epic 10 - The Eternals Saga | wanted | 20 of 22 | Thor #281-282 |
+| Thor Epic 11 - A Kingdom Lost | wanted | 7 of 17 | Thor #307-310, 314-319 |
+| Thor Epic 12 - Runequest | wanted | 5 of 17 | Thor #320-331 |
+| Thor Epic 13 - The Surtur War | wanted | 19 of 20 | Thor #356 |
+| Thor Epic 16 - War of the Pantheons | wanted | 11 of 18 | Thor #383-389 |
+| Thor Epic 17 - In Mortal Flesh | wanted | 16 of 18 | Thor #401, 415 |
+| Thor Epic 18 - The Black Galaxy | wanted | 18 of 18 | none |
+| Thor Epic 19 - The Thor War | wanted | 13 of 14 | Thor #444 |
+| Thor Epic 20 - The Final Gauntlet | wanted | 9 of 9 | none |
+
+### Doctor Strange
+**Route:** Strange Tales (1951) #101-102, 104-106, 110-115, 117-121, 123-127, 130-168, 178-181; Marvel Premiere (1972) #1, 4-22, 24-25, 47-48; Doctor Strange, Sorcerer Supreme (1988) #1-36, 42-51, 54-56; Doctor Strange (1974) #1-9, 14-19, 30, 35-44, 59-62, 68-69, 71-81; Doctor Strange (1968) #171-178, 180-183
+
+| Epic | Status | On the guide | Skipped issues |
+|---|---|---|---|
+| DS Epic 01 - Master of the Mystic Arts | owned, read | 31 of 35 | Strange Tales #116, 122, 128-129 |
+| DS Epic 02 - I, Dormammu | owned, read | 30 of 33 | Doctor Strange #169-170, 179 |
+| DS Epic 03 - A Separate Reality | owned, read | 20 of 21 | Marvel Premiere #3 |
+| DS Epic 04 - Alone Against Eternity | covered, read | 10 of 23 | Doctor Strange (vol. 2) #10-13, 20-28 |
+| DS Epic 05 - The Reality War | owned, read | 11 of 23 | Doctor Strange (vol. 2) #29, 31-34, 45-51 |
+| DS Epic 06 - Not yet released | unreleased | 9 of 22 | Doctor Strange (1974) #52-58, 63-67, 70 |
+| DS Epic 08 - Triumph and Torment | owned | 13 of 13 | none |
+| DS Epic 09 - The Vampiric Verses | wanted | 20 of 20 | none |
+| DS Epic 10 - Infinity War | wanted | 9 of 14 | Doctor Strange, Sorcerer Supreme #37-41 |
+
+### Spider-Man
+**Route:** Amazing Spider-Man (1963) #1-81, 83-98, 100-115, 119-164, 172-180, 182-200, 203-205, 210-218, 226-230, 233-236, 238-239, 242-245, 247-253, 256-261, 265, 268-270, 272-294, 298-309, 311-380, 386-389
+
+| Epic | Status | On the guide | Skipped issues |
+|---|---|---|---|
+| SM Epic 01 - Great Power | owned, read | 17 of 17 | none |
+| SM Epic 02 - Great Responsibility | owned, read | 21 of 21 | none |
+| SM Epic 03 - Spider-Man No More! | owned, read | 14 of 14 | none |
+| SM Epic 04 - The Goblin Lives | owned, read | 15 of 15 | none |
+| SM Epic 05 - The Secret of the Petrified Tablet | covered, read | 17 of 18 | #82 |
+| SM Epic 06 - The Death of Captain Stacy | covered | 18 of 19 | #99 |
+| SM Epic 07 - The Goblin's Last Stand | owned | 16 of 19 | #116-118 |
+| SM Epic 08 - Man-Wolf at Midnight | wanted | 19 of 19 | none |
+| SM Epic 09 - Spider-Man or Spider-Clone | wanted | 22 of 22 | none |
+| SM Epic 10 - Big Apple Battleground | wanted | 13 of 21 | #165-171, 181 |
+| SM Epic 11 - Nine Lives Has the Black Cat | wanted | 18 of 21 | #201-202, 206 |
+| SM Epic 12 - Spider-Man Threat or Menace | wanted | 9 of 17 | #207-209, 219-223 |
+| SM Epic 13 - Nothing Can Stop the Juggernaut | owned | 11 of 18 | #224-225, 231-232, 237, 240-241 |
+| SM Epic 15 - Ghosts of the Past | wanted | 8 of 14 | #262-264, 266-267, 271 |
+| SM Epic 17 - Kraven's Last Hunt | owned | 6 of 6 | none |
+| SM Epic 18 - Venom | owned | 12 of 16 | #295-297, 310 |
+| SM Epic 19 - Assassin Nation | wanted | 15 of 15 | none |
+| SM Epic 20 - Cosmic Adventures | wanted | 8 of 8 | none |
+| SM Epic 21 - Return of the Sinister Six | wanted | 17 of 17 | none |
+| SM Epic 22 - Round Robin | wanted | 10 of 10 | none |
+| SM Epic 23 - The Hero Killers | wanted | 7 of 7 | none |
+| SM Epic 24 - Invasion of the Spider-Slayers | wanted | 10 of 10 | none |
+| SM Epic 25 - Maximum Carnage | wanted | 3 of 3 | none |
+| SM Epic 26 - Lifetheft | wanted | 4 of 9 | #381-385 |
+
+### Daredevil
+**Route:** Daredevil (1964) #1-4, 7-8, 10-14, 16-27, 35-58, 63, 69, 73, 77-101, 103-115, 118, 120-128, 131-138, 146-154, 163-164, 168-192, 220-221, 223, 226-236, 238, 247-257, 259-263, 265-276, 278-291, 297-300, 304, 319-325
+
+| Epic | Status | On the guide | Skipped issues |
+|---|---|---|---|
+| DD Epic 01 - The Man Without Fear | owned, read | 17 of 21 | #5-6, 9, 15 |
+| DD Epic 02 - Mike Murdock Must Die! | owned, read | 13 of 20 | #28-34 |
+| DD Epic 03 - Brother, Take My Hand | covered, read | 18 of 22 | #59-62 |
+| DD Epic 04 - A Woman Called Widow | partial | 12 of 23 | #64-68, 70-72, 74-76 |
+| DD Epic 05 - Going Out West | wanted | 20 of 21 | #102 |
+| DD Epic 06 - Watch Out for Bullseye | wanted | 20 of 25 | #116-117, 119, 129-130 |
+| DD Epic 07 - The Concrete Jungle | wanted | 15 of 22 | #139-145 |
+| DD Epic 08 - To Dare The Devil | wanted | 11 of 22 | #155-162, 165-167 |
+| DD Epic 09 - Resurrection | incoming | 16 of 17 | #193 |
+| DD Epic 10 - Redemption | incoming | 0 of 22 | #194-215 |
+| DD Epic 12 - It Comes with the Claws | wanted | 10 of 19 | #237, 239-246 |
+| DD Epic 13 - A Touch of Typhoid | wanted | 16 of 18 | #258, 264 |
+| DD Epic 14 - Heart of Darkness | wanted | 11 of 12 | #277 |
+| DD Epic 15 - Last Rites | wanted | 13 of 18 | #292-296 |
+| DD Epic 16 - Dead Man's Hand | wanted | 1 of 11 | #301-303, 305-311 |
+| DD Epic 17 - Into the Fire | wanted | 0 of 7 | #312-318 |
+| DD Epic 18 - Fall from Grace | wanted | 7 of 7 | none |
+
+### Avengers
+**Route:** #1-11, 13-17, 19-72, 75-100, 102-118, 120-125, 127-135, 137-144, 147-159, 161-177, 181-187, 194-200, 209, 211-217, 219-221, 224, 227-261, 263, 265-277, 286-339, 341-375. It skips #12, #18, #73-74, #101, #119, #126 and #136 in the early Epics, so Epics 2 to 4 are nearly whole. Unlike comicbookreadingorders.com, it uses all of Epic 2 and keeps going past #288.
+
 ## What this changes in the buying plan
+**With both guides (2026-12-26):**
+- **Daredevil:** Omnibus 3 and 4 stay. The Continuity Guide uses most of Epics 5 to 7, though comicbookreadingorders.com skips to #158. Epic 10 (#194-215) is skipped by the Continuity Guide.
+- **Thor:** Omnibus 5 stays (Epic 7 whole on the Continuity Guide). Epic 12 *Runequest* is the first to drop (5 of 17).
+- **Iron Man:** Epic 16 matters (18 of 20): of the five missing singles, #267-269 are on the guide and #276-277 are not.
+- **Spider-Man:** Epics 6 to 9 are nearly whole on the guide.
+- **Avengers:** Epics 2 to 4 are nearly whole on the guide.
+
+**From 2026-11-06, comicbookreadingorders.com only (older view):**
 1. **Daredevil:** ask for the price of Epic 8 and the Miller omnibus. Omnibus 3 and 4 are the first DD books to drop.
 2. **Thor:** Omnibus 4 and 5 are the first Thor books to drop; the checkpoint after Omnibus 4 should decide Omnibus 5.
 3. **Avengers:** stop at Epic 17. The plan's Avengers Epics 2 and 3 are correct; Epics 18 to 28 can be taken off the list.
