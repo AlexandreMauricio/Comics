@@ -56,6 +56,12 @@ The plan was changing too often, each time for a different reason. From now on:
 - [[Daredevil The Assassin Elektra (Marvel Brick)]] (about 43, out Aug 3, 2027): the best way to Daredevil Epic 8. **The user wants to pre-order it (2026-12-23):** order it in the last cart before its FOC, first in line for the extras. **Watch its FOC from February on: it may close before the May cart.** Natural place: the May Walt's order with Strange Epic 6. It would use the room kept for Spider-Man Epic 14, or add about 43 to the debt.
 - [[Uncanny X-Men All-New, All-Different (Marvel Brick 1)]] (about 43, out Jul 20, 2027): the best start for X-Men. **Decided 2026-12-23: wait.** First see how the Daredevil Brick is (paper, binding, size), then decide. Accepted risk: the pre-order price ends before that. Adds about 43 to the debt unless something leaves.
 
+- **In-between books (user, 2026-12-26):** cheap early-years stories to read between Epics. No gift money this year, so they come out of the allowance: **at most one a month, in light months**, fitted at a monthly check. Prices are Vinted, seen 2026-12-26, all in English:
+  - [*Avengers: Season One*](https://www.vinted.pt/items/7325627616-marvel-avengers-season-one): 7.00 + 3.59 shipping.
+  - [*Iron Man: Enter the Mandarin* TPB](https://www.vinted.pt/items/6685404563-iron-man-enter-the-mandarin-trade-paperback-marvel-comics): 9.10 + shipping (not seen). Cheaper than the 15.40 singles.
+  - [*Iron Man: The Iron Age* #1-2](https://www.vinted.pt/items/5088125917-iron-man-iron-age-1-2-miniserie-completa): 5.95 + 4.99 shipping. Cheaper than the 15.40 copy.
+  - *Thor: Son of Asgard*: the [8.58 copy](https://www.vinted.pt/items/8276411183-thor-son-of-asgard-tpb) has the ISBN of the UK *Worthy*, probably **only #7-12**. Look for one book with #1-12 (ISBN 9780785141563), or ask the seller.
+
 **Decided:** Armor Wars (March) and Dragon Seed (August) stay, even with Epic 16 five issues short. The routine keeps looking for a used Epic 16, and for #267-269 and #276-277.
 
 ## v16 (2026-12-22): a book only counts if it completes a whole Epic
@@ -80,7 +86,7 @@ The plan was changing too often, each time for a different reason. From now on:
 ## v15 (2026-12-22): cheaper, and less debt (totals replaced by v16)
 Reorganised after the price check (Armor Wars 125 at Walt's, 85 at Cheap-Comics). Debt ends the year at about **24** (v14: 198) and peaks at about **533** (v14: 576).
 - **Armor Wars** to March, at Cheap-Comics.
-- **[Daredevil by Miller & Janson Omnibus](https://www.vinted.pt/items/10850730175-omnibus-by-frank-miller-and-klaus-jason-daredevil-first-printing-2007-marvel)** (110.95) leaves 2027: it starts at #158, after Omnibus 4, which only arrives in July. Good use of gift money if it is still there.
+- **[Daredevil by Miller & Janson Omnibus](https://www.vinted.pt/items/10850730175-omnibus-by-frank-miller-and-klaus-jason-daredevil-first-printing-2007-marvel)** (110.95) leaves 2027: it starts at #158, after Omnibus 4, which only arrives in July.
 - **[Thor Epic 12, *Runequest*](https://www.cheap-comics.com/shop/thor-epic-collection-tp-runequest/)** (35, sale) leaves 2027: Thor #320, far ahead (Omnibus 5 ends at #266).
 - *Venom* and the singles to April; *Gorr* to June.
 - **Light months (June, September, November) are room, not gaps.** The user's first priority is reading each story from the start, in order, so they are filled, if at all, by the book a line needs next: Spider-Man Omnibus 4 (after Epic 7), Daredevil by Miller & Janson (after Omnibus 4), Thor after Omnibus 5. Decide in the monthly check from what was read; otherwise the month pays debt.
@@ -188,9 +194,9 @@ Strange Epic 6 therefore moves from September to **May**. *Gorr* fills September
 | Book | Where, price | Verdict |
 |---|---|---|
 | Thor Omnibus 4 | Vinted 74.20, still listed | **Buy now** (December cart). |
-| *Thor: Son of Asgard* TPB | Vinted 8.58 | Gift money: Thor side read, goes before Omnibus 4. |
-| *Iron Man: The Iron Age* #1-2 | Vinted 15.35 | Gift money: Iron Man side read. |
-| *Iron Man: Enter the Mandarin* #1-6 | Vinted 15.40 | Gift money: a flashback, readable now while Iron Man waits. |
+| *Thor: Son of Asgard* TPB | Vinted 8.58 | In-between book; this copy is probably only #7-12. |
+| *Iron Man: The Iron Age* #1-2 | Vinted 5.95 | In-between book. |
+| *Iron Man: Enter the Mandarin* #1-6 | Vinted 9.10 (TPB) | In-between book. |
 | Doctor Strange by Aaron & Bachalo Omnibus | Vinted 79.45 (Walt's: out of print, 139) | Good price; modern Strange keeps the line moving during the pause. Not in the plan. |
 | Iron Man Modern Era Epics 3-6 | Vinted 203.61 (bundle, about new price) | Skip: Walt's has Vol 3 at 36.99 and Vol 6 at 40.99; only Vol 4 is out there. |
 | *Daredevil: Season One* | Vinted 18.55 | Optional, low. |

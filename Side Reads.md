@@ -1,5 +1,7 @@
 # Side Reads
 
+**Current list, prices and links: the in-between books in [[Year Plan]] (2026-12-26). There is no gift money this year.**
+
 Add-ons found on comicbookreadingorders.com (2026-11-06), plus what I checked. These are **not** in the Epic order: they are retellings and gap-fillers. They never replace the Epic Collections, which stay the main path because you want every story. They are bought only after the line books (see [[Year Plan]]), and the cheap ones can go inside the December birthday money, since that is outside the 150. Prices are what you saw on Vinted; shipping is usually about 4 each.
 
 | Line | Side read | Price seen | What it is | Verdict |
@@ -10,7 +12,7 @@ Add-ons found on comicbookreadingorders.com (2026-11-06), plus what I checked. T
 | Spider-Man | *Untold Tales of Spider-Man* omnibus (Busiek, issues 1-25 and extras, 808 pages) | 93.10 on Vinted; 149 new at Walt's | New stories set in the early Lee and Ditko years, so they fit between your Epics 1 and 2. The cover price is $99.99. | **Wait.** It is big money for a line that is scoring 6-7. Reconsider when the debt is cleared. |
 | Spider-Man | *Spider-Man: Season One* (2012, Cullen Bunn) | 17.50 | A standalone retelling of the origin. It is not part of Untold Tales. | **Moderate, not low** (you liked the Strange Season One much more than the original run, which felt like "we forgot to tell you how he got his powers"). About 17.50 on Vinted. |
 | Avengers | *Avengers: Earth's Mightiest Heroes* #1-8 (2004, Joe Casey, art Scott Kolins) | not found | A retelling of the Avengers' first year. Look for it as **Avengers: Earth's Mightiest Heroes (2005)**, or in the Ultimate Collection trade, which also has the second series. Not to be mixed up with Epic 1, which has the same title. | **Optional.** You said you will read Avengers from Epic 2 anyway. |
-| Avengers | *Avengers: Season One* | 7 | A standalone retelling of the origin. | **Cheap and worth it for the same reason as the Strange one.** [Vinted](https://www.vinted.pt/items/7325627616-marvel-avengers-season-one): English, condition 'Bom', 7.00 + 3.59 shipping (2026-12-26), listed 14 months. The site puts it right before Avengers #34, so it fits after Epic 1. Waiting for the user's yes. |
+| Avengers | *Avengers: Season One* | 7 | A standalone retelling of the origin. | **Cheap and worth it for the same reason as the Strange one.** [Vinted](https://www.vinted.pt/items/7325627616-marvel-avengers-season-one): English, condition 'Bom', 7.00 + 3.59 shipping (2026-12-26), listed 14 months. The site puts it right before Avengers #34, so it fits after Epic 1. On the in-between list in [[Year Plan]]. |
 | Daredevil | *Daredevil: The Man Without Fear* #1-5 (1993, Miller and Romita Jr) | 11.15 | Frank Miller's origin of Daredevil. A different book from your Epic 1 of the same name, and it is **inside Daredevil Epic 17**. | **Don't buy the issues; buy Epic 17 early instead** (February, 44.90) and read the miniseries first, see [[Year Plan]]. |
 | Daredevil | *Daredevil: Season One* | not found | A standalone retelling of the origin. | Skip. |
 | Strange | none new | | | Keep reading. |
