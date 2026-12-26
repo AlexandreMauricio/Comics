@@ -34,7 +34,8 @@ def rows(folder):
         except ValueError:
             order = 999
         found.append((order, name, status, field(text, "price_seen"), field(text, "store"),
-                      field(text, "price_checked"), field(text, "cart")))
+                      field(text, "price_checked"), field(text, "cart"),
+                      field(text, "purpose") == "modern" or order >= 1000))
     return sorted(found)
 
 
@@ -44,13 +45,13 @@ def avengers():
     for line in text.splitlines():
         c = [x.strip() for x in re.split(r"(?<!\\)\|", line)]
         if len(c) >= 6 and c[2] in ("wanted", "Not released"):
-            out.append((0, c[1], c[2], c[3].replace("<br>", " "), c[4], "", ""))
+            out.append((0, c[1], c[2], c[3].replace("<br>", " "), c[4], "", "", False))
     return out
 
 
 def table(items, link=True):
     out = ["| Book | Status | Last price seen | Shop | Checked on | Cart |", "|---|---|---|---|---|---|"]
-    for _, name, status, price, store, checked, cart in items:
+    for _, name, status, price, store, checked, cart, _modern in items:
         label = f"[[{name}]]" if link else name
         out.append(f"| {label} | {cell(status)} | {cell(price)} | {cell(store)} | {checked or '**not yet**'} | {cell(cart)} |")
     return out
@@ -66,7 +67,11 @@ for line in LINES:
     items = rows(line)
     total += len(items)
     summary.append((line, len(items)))
-    out += [f"## {line} ({len(items)})", *table(items), ""]
+    classic = [i for i in items if not i[7]]
+    modern = [i for i in items if i[7]]
+    out += [f"## {line} ({len(items)})", "", "### Classic", *table(classic), ""]
+    if modern:
+        out += ["### Modern", *table(modern), ""]
 items = avengers()
 total += len(items)
 summary.append(("Avengers", len(items)))
