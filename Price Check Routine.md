@@ -14,7 +14,7 @@ type: routine
 
 ## What to check
 0. **Ask what was read since last time** (and how it went); update `read:`, the Reading Log and each line's state. Reading speed changes what each line needs next.
-1. **Go through every line in full** (Series/*.md): next read, books owned ahead, gaps, and the formats that cover each gap (Epic, omnibus, Masterworks, Premier, Renown, TP), comparing issue lists.
+1. **Go through every line in full (user, 2026-12-26):** run `python Tools/line_check.py` and search **every row** of [[Line Check]] in the shops: the six lines every month; parked lines and extras when a shop search already shows them, and all of them each quarter. Write `price_seen`, `store` and `price_checked` in each note, run it again, and say plainly which rows were not checked. For each line look at next read, books owned ahead, gaps, and the formats that cover each gap (Epic, omnibus, Masterworks, Premier, Renown, TP), comparing issue lists.
 - Every book with a `cart:` tag in the next 3 months: still in stock, same price.
 - Every **out-of-print** gap in the lines: any new copy or reprint.
 - **Quarterly pre-orders, before the FOC:** November for Jan-Mar, February for Apr-Jun, May for Jul-Sep, August for Oct-Dec. In those months read the "Recent and upcoming releases" lists on Wikipedia (Marvel Epic Collection, Marvel Omnibus) and compare them with every line.
