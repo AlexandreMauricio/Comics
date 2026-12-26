@@ -114,11 +114,11 @@ Sorted by purpose, then by how short the line's runway is, then by the first com
 - **future**: not urgent, far from your position.
 - **modern / event**: palate cleansers.
 
-## 3. Current cart (2026-12)
+## 3. Current cart (2027-01)
 
 | Book | Store | Price | Purpose |
 |---|---|---|---|
-| [[Avengers by Jonathan Hickman Omnibus Vol 1]] | Walt's | 83.99 |  |
-| [[The Mighty Thor Omnibus Vol 4]] | Vinted | 77.95 |  |
+| [[Daredevil Omnibus Vol 3]] | Walt's | 105 | reading |
+| [[Iron Man (2024) Vol 1 The Stark-Roxxon War]] | Walt's | 16.19 | modern |
 
-Subtotal of listed books: **161.94 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.
+Subtotal of listed books: **121.19 EUR**. Add shipping by store (Walt's about 9 below 150, free above; Cheap-Comics about 20 flat). Planning default 150 (tiers 170/220/290), no advances; quarterly pre-orders count inside it.
