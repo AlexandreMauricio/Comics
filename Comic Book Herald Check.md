@@ -6,6 +6,15 @@ Compared on 2026-11-08 against seven pages on comicbookherald.com (Iron Man, Doc
 - **comicbookreadingorders.com** gave a short route for a first-time reader (it skips most of the early runs).
 - **Comic Book Herald** gives a **fuller route that names the collected editions**, including the Epic Collections you collect. For Thor and Daredevil it lists the whole classic Epic route (Thor Epics 1 to 12 and onward, Daredevil Epics 1 to 7, then Miller). So it supports your plan to read every book in order, and it contradicts the shorter site on what is "skippable". Both views are in the vault, and the plan follows yours.
 
+## How fresh each page is (last change on the page, checked 2026-12-26)
+| Page | Last changed | Trust it for |
+|---|---|---|
+| [Spider-Man](https://www.comicbookherald.com/amazing-spider-man-reading-order-modern-marvel-era/) | 2026-05-20 | current books |
+| [Daredevil](https://www.comicbookherald.com/daredevil-reading-order/) | 2026-05-05 | current books |
+| [Thor](https://www.comicbookherald.com/thor-reading-order/) | 2024-02-15 | order; newer books missing |
+| [Iron Man](https://www.comicbookherald.com/iron-man-reading-order/) | 2024-01-31 | order only; it names no Epic Collections |
+| [Doctor Strange](https://www.comicbookherald.com/doctor-strange-reading-order/) | 2024-01-30 | order; newer books missing |
+
 ## What it confirms in your plan
 - **Iron Man:** Tales of Suspense #39 to #99, the original run #1 to #115, Michelinie's #116 to #157 (the omnibus you ordered), O'Neil's #160 to #200 (Epics 10 to 12), Armor Wars (#215 to #234) and Armor Wars II (#258 to #266), the Dragon Seed Saga (#270 to #275) and #278 to #291 (the Epic 16 to 17 stretch).
 - **Daredevil:** the Epics 1 to 7 as written, Battlin' Jack Murdock before them, then the Miller era, Born Again (#226 to #233), Epics 12 to 19.
