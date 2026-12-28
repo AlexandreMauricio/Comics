@@ -1,13 +1,13 @@
 # Thor
 
-Read Epics 1-5 (Omnibus 1-3). Omnibus 4 next (bought Dec 23, on its way). Competing with Strange for 2nd place since *Doomsday*.
+Read Epics 1-5 (Omnibus 1-3). Now reading Epic 6 in Omnibus 4 (arrived by Dec 28). Competing with Strange for 2nd place since *Doomsday*.
 
 ## Why I read it
 I love mythologies. I didn't like him always asking his father for help, and I still don't like the 60-second rule (let go of the hammer for a minute and he turns back into Don Blake), but it's better now.
 
 ## Plan and status
 
-- **Classic:** read Epics 1-5 (Omnibus 1-3; Epic 5 is the end of Omnibus 3). Next: **Omnibus 4** (#195-228, bought Dec 23, on its way), then Epics 7 and 8 (Jun, Cheap-Comics). **Secured ahead:** Epic 10 (Feb, out of print at Walt's). Missing: Epic 9 (Cheap-Comics 75), 11, 12, and Epic 13 or the Simonson omnibus; Epic 14 (Simonson, *Into the Valley of Death*) announced for Aug 2027. Omnibus 5 is out of stock.
+- **Classic:** read Epics 1-5 (Omnibus 1-3; Epic 5 is the end of Omnibus 3). Next: **Omnibus 4** (#195-228, owned), then Epics 7 and 8 (Jun, Cheap-Comics). **Secured ahead:** Epic 10 (Feb, out of print at Walt's). Missing: Epic 9 (Cheap-Comics 75), 11, 12, and Epic 13 or the Simonson omnibus; Epic 14 (Simonson, *Into the Valley of Death*) announced for Aug 2027. Omnibus 5 is out of stock.
 - **Modern:** *Gorr the God Butcher* Premier (Mar). *Thor: Son of Asgard* (Vinted 8.58) is a side read for before Omnibus 4.
 - Since *Avengers: Doomsday* (2026-12-19) Thor and Strange compete for 2nd place.
 
@@ -25,8 +25,8 @@ I love mythologies. I didn't like him always asking his father for help, and I s
 | [[The Mighty Thor Omnibus Vol 3\|The Mighty Thor Omnibus Vol 3]] | owned | 85.23 paid | Vinted | read; Part of a Vinted bundle: Thor Omnibus 1-3 + Absolute Carnage for 345.70 with shipping, about... |
 | [[Thor Epic 04 - To Wake the Mangog\|Epic 4: To Wake the Mangog]] | covered | - | - | read, 7/10; in The Mighty Thor Omnibus Vol 3 |
 | [[Thor Epic 05 - The Fall of Asgard\|Epic 5: The Fall of Asgard]] | covered | - | - | read, 6/10; in The Mighty Thor Omnibus Vol 3 |
-| [[Thor Epic 06 - Into the Dark Nebula\|Epic 6: Into the Dark Nebula]] | incoming | 50 seen | Cheap-Comics | Fallback if Omnibus 4 on Vinted is gone: Cheap-Comics Epics 6 (50) and 7 (60) |
-| [[The Mighty Thor Omnibus Vol 4\|The Mighty Thor Omnibus Vol 4]] | incoming | 77.95 paid | Vinted | Vinted, 77.95 with shipping. |
+| [[Thor Epic 06 - Into the Dark Nebula\|Epic 6: Into the Dark Nebula]] | covered | 50 seen | Cheap-Comics | in The Mighty Thor Omnibus Vol 4; In Omnibus 4, owned |
+| [[The Mighty Thor Omnibus Vol 4\|The Mighty Thor Omnibus Vol 4]] | owned | 77.95 paid | Vinted | Vinted, 77.95 with shipping. |
 | [[Thor Epic 07 - Ulik Unchained\|Epic 7: Ulik Unchained]] | partial | 60 seen | Cheap-Comics | in The Mighty Thor Omnibus Vol 4; Fallback if Omnibus 4 on Vinted is gone: Cheap-Comics Epics 6 (50) and 7 (60) |
 | [[The Mighty Thor Omnibus Vol 5\|The Mighty Thor Omnibus Vol 5]] | oop | 104.99 seen | Walt's | Out of stock at Walt's (checked 2026-12-06); not in the plan |
 | [[Thor Epic 08 - War of the Gods\|Epic 8: War of the Gods]] | wanted | 75 seen | Cheap-Comics | Fallback if Omnibus 4 on Vinted is gone: Cheap-Comics Epics 6 (50) and 7 (60) |

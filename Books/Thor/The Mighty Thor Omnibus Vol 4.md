@@ -3,8 +3,8 @@ line: "Thor"
 type: "Omnibus"
 number: 4
 title: "The Mighty Thor Omnibus Vol 4"
-price_note: "Vinted, 77.95 with shipping. New, still sealed."
-status: "incoming"
+price_note: "Vinted, 77.95 with shipping. Arrived by 2026-12-28."
+status: "owned"
 price_paid: 77.95
 ordered: 2026-12-23
 budget_month: "2026-12"
@@ -34,7 +34,7 @@ tags: ["comics", "line/thor"]
 **Collects:** Thor #195-228; Marvel Treasury Edition #3
 
 ## Status
-- **incoming**: bought on Vinted on 2026-12-23, 77.95 with shipping, new and sealed.
+- **owned**: bought on Vinted on 2026-12-23 (77.95 with shipping, new and sealed), arrived by 2026-12-28.
 - Sheet note: Epic 6 (#195-216) whole, plus #217-228 of Epic 7 (Epic 7 is #217-241 + Marvel Premiere #26).
 - Covers: [[Thor Epic 06 - Into the Dark Nebula]], [[Thor Epic 07 - Ulik Unchained]]
 
