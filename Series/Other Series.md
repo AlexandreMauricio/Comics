@@ -14,15 +14,20 @@
 
 | Book | Status | Price | Where | Note |
 |---|---|---|---|---|
-| [[Bad Moon Rising\|Epic 1: Bad Moon Rising]] | owned | 41.3 paid | Vinted | read, 4/10; 41.30 with shipping on Vinted. |
+| [[Bad Moon Rising\|Epic 1: Bad Moon Rising]] | owned | 41.3 paid | Vinted | 41.30 with shipping on Vinted. |
 | [[Man or Monster\|Epic 1: Man or Monster?]] | owned | 24.99 paid | Cheap-Comics | read, 5/10 |
 | [[Marvel Super Heroes Secret Wars Omnibus\|Marvel Super Heroes Secret Wars Omnibus]] | wanted | - | - | - |
 | [[The Man in the Ant Hill\|Epic 1: The Man in the Ant Hill]] | owned | 39.99 paid | Walt's | read, 3/10 |
+| [[Moon Knight Omnibus Vol 1\|Moon Knight Omnibus Vol 1]] | parked | 95.2 seen | Vinted | Vinted 95.20 plus shipping (English, very good); a new copy 105.70 + 3.79. |
+| [[Moon Knight Omnibus Vol 2\|Moon Knight Omnibus Vol 2]] | parked | 169 seen | Walt's | Walt's 169 (Miller DM, in stock). |
+| [[Moon Knight Marc Spector Omnibus Vol 1\|Moon Knight Marc Spector Omnibus Vol 1]] | parked | 105 seen | Walt's | In stock at Walt's, marked OOP. |
+| [[Moon Knight Marc Spector Omnibus Vol 2\|Moon Knight Marc Spector Omnibus Vol 2]] | parked | 105 seen | Walt's | In stock at Walt's. |
 
 ### Modern and events
 
 | Book | Status | Price | Where | Note |
 |---|---|---|---|---|
+| [[Moon Knight by Jed MacKay Omnibus\|Moon Knight by Jed MacKay Omnibus]] | parked | 69.99 seen | Walt's | Pre-order, list 100. |
 | [[Secret Wars (1984) Renown\|Marvel Super Heroes Secret Wars (Marvel Renown)]] | planned | 20 seen | Walt's | Price is a guess; not listed yet on 2026-12-22. |
 | [[Secret Wars (2015)\|Secret Wars (2015)]] | planned | 28.99 seen | Walt's | Sold out: buy as soon as it is back. Premier 12.79 (ISBN 9781302970291). |
 

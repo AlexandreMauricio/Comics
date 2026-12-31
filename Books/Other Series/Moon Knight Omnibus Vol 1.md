@@ -13,7 +13,6 @@ price_checked: 2026-12-31
 cart: ""
 order: 2
 seq: 2
-purpose: "reading"
 source: "Walt's, Vinted and Wikipedia Marvel Omnibus (2026-12-31)"
 verified: true
 tags: ["comics", "line/moon-knight"]
