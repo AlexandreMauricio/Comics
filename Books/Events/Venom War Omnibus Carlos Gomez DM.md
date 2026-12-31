@@ -7,7 +7,7 @@ status: "incoming"
 read: false
 budget: "quarterly"
 release_date: "2026-12-22"
-price_note_delay: "Delayed to Dec 22 (user, 2026-12-19); may not arrive before Christmas."
+price_note_delay: "Delayed. Walt\'s told the user (by 2026-12-30) they expect it within 1-2 weeks, then ship the whole order."
 price_paid: 78.99
 store: "Walt's"
 seq: 4

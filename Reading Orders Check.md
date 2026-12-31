@@ -319,6 +319,32 @@ Read on 2026-12-26 from [chapters 1 to 10](https://www.continuityguide.net/assem
 4. **Iron Man:** the plan is confirmed (omnibus, Epic 12, Armor Wars, Dragon Seed). Epics 18-22 are the cheapest to give up.
 5. **Spider-Man:** Omnibus 4, then Epic 9, then Epics 10-12, then 13: unchanged.
 
+## Marvel Event Timeline: where your books sit (2026-12-31)
+The user wants events to follow the [site's timeline](https://comicbookreadingorders.com/marvel/event-timeline/) (168 events, 1965 to 2026). The order is a guide between lines; inside a line the Epics still go in order.
+
+| Year | Event | In your books or plan |
+|---|---|---|
+| 1971 | Kree-Skrull War | Avengers Epic 5 (wanted) |
+| 1973 | Amazing Spider-Man #121-122 | Spider-Man Epic 7 (owned) |
+| 1973 | Avengers/Defenders War | Avengers Epic 7 (wanted) |
+| 1973 | Original Clone Saga (#139-151) | Spider-Man Epics 8 and 9 (wanted) |
+| 1984 | Secret Wars | Renown edition (February cart) |
+| 1987 | Kraven's Last Hunt | Spider-Man Epic 17 (owned) |
+| 1989 | Acts of Vengeance | parts in Iron Man Epic 15 and Strange Epic 8 (owned) |
+| 1992 | Operation: Galactic Storm | Iron Man #278-279 in Epic 17 (owned) |
+| 1993 | Maximum Carnage | Spider-Man Epic 25 (wanted) |
+| 1994 | Second Clone Saga | Spider-Man Epics 29 and 30 (ordered), 27 and 28 (wanted) |
+| 2005 | Extremis | June cart |
+| 2006 | Civil War | read |
+| 2011 | Spider-Island | owned |
+| 2013 | Infinity | Avengers by Hickman Omnibuses |
+| 2015 | Secret Wars | October cart |
+| 2019 | Absolute Carnage | read |
+| 2020 | King in Black | wanted; it sits **between** *Absolute Carnage* and *Venom War* |
+| 2024 | Blood Hunt | wanted |
+| 2024 | Venom War | ordered |
+| 2025 | One World Under Doom | wanted |
+
 ## Events on the character pages, mapped (read from the event pages, 2026-11-07)
 Each character page has event rows that link to a reading-order page for that event. I read all of those pages (about 50 events). The issue counts are the issue lists on the event pages, which list the core issues (the page's own "issues" number can be larger because it counts tie-ins). "After" is where the site puts the event in that character's route. "In your books" comes from matching the event's issues to the `issues` field of your book notes, plus the omnibuses and Premier Collections already in the vault.
 

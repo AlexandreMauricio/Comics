@@ -17,7 +17,7 @@ Rewritten **2026-11-10** around one idea: **all five lines move at the same pace
 | **Spider-Man** | Epic 6 (Omnibus 3), then Epic 7 | waits for Omnibus 4 (2028, or a light month) |
 | **Daredevil** | waiting for Omnibus 3 | Epics 4 and 5 from the January cart, 6 and 7 from the July cart |
 
-**Next (user, 2026-12-28):** reading **Thor Epic 6** (Omnibus 4 arrived). Then *Venom War* if it has arrived, otherwise Spider-Man Epic 6.
+**Next (user, 2026-12-28):** reading **Thor Epic 6** (about 14 issues left on 2026-12-30). Then *Venom War* if it has arrived, otherwise Spider-Man Epic 6. Also wants to finish **Moon Knight Epic 1**.
 
 Hickman: Fantastic Four from the March cart, Avengers from July ([[Road to Secret Wars]]).
 

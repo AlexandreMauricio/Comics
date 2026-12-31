@@ -4,7 +4,7 @@ type: "Epic Collection"
 number: 1
 title: "Bad Moon Rising"
 status: "owned"
-read: true
+read: false
 years: "1975-1981"
 issues: "Werewolf by Night #32–33, Marvel Spotlight #28–29, Defenders #47–50, Peter Parker, the Spectacular Spider-Man #22–23, Marvel Two-in-One #52, Moon Knight #1–4; material from The Hulk! #11–15, 17–18, 20, Marvel Preview #21"
 writers: "Doug Moench, David Anthony Kraft, Bill Mantlo"
@@ -34,7 +34,7 @@ tags: ["comics", "line/moon-knight"]
 **Years:** 1975-1981
 
 ## Status
-- **owned** (read)
+- **owned**, started, not finished (2026-12-31: wants to finish it). The 4/10 is from the first try.
 - Sheet note: Mostly appearances; got lost. Girlfriend wants to try it. Ownership assumed, verify.
 
 ## Check / look up
